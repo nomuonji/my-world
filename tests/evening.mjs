@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';import fs from 'node:fs';import {makeEvening} from '../scenes/evening.mjs';import {createNavigation} from '../navigation.mjs';
+const w=makeEvening(),nav=createNavigation(w);
+const catalog=fs.readFileSync(new URL('../docs/DETAIL_CATALOG.md',import.meta.url),'utf8');
+const ids=[...catalog.matchAll(/^\| ([FTRCLMH]\d{2}) \|/gm)].map(m=>m[1]);
+assert.equal(new Set(ids).size,60);
+for(const id of ids)assert(w.objects.some(o=>o.catalog===id),'missing '+id);
+for(const o of w.objects){assert(o.pos.every(Number.isFinite)&&o.size.every(Number.isFinite));assert(o.size[0]>0&&o.size[1]>0&&(o.kind==='torus'||o.size[2]>0));if(o.kind==='graphic')assert(fs.existsSync(new URL('../assets/graphics/'+o.graphic+'.svg',import.meta.url)));}
+const seen=new Set(),q=[];const key=(x,y)=>x+','+y;const start=nav.spawn(w.views[0].walk).map(n=>Math.round(n*2));q.push(start.slice(0,2));seen.add(key(...q[0]));
+for(let i=0;i<q.length;i++){const [x,y]=q[i];for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){const nx=x+dx,ny=y+dy,k=key(nx,ny);if(seen.has(k)||!nav.canStep(x/2,y/2,nx/2,ny/2))continue;seen.add(k);q.push([nx,ny]);}}
+for(const view of w.views){const p=nav.spawn(view.walk);const x=Math.round(p[0]*2),y=Math.round(p[1]*2);let ok=false;for(let i=-2;i<=2;i++)for(let j=-2;j<=2;j++)if(seen.has(key(x+i,y+j))&&nav.canStep((x+i)/2,(y+j)/2,p[0],p[1]))ok=true;assert(ok,'unreachable '+view.id);}
+assert(!nav.clear(-7.2,-3.9),'counter collision');assert(!nav.clear(0,18.5),'canal boundary');assert(w.objects.some(o=>o.interactive==='gameBall'));console.log('Evening: 60 catalog IDs represented; '+w.views.length+' connected viewpoints, '+seen.size+' reachable cells');

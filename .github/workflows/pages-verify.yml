@@ -8,6 +8,7 @@ on:
       - navigation.mjs
       - world.json
       - scenes/**
+      - assets/graphics/**
       - .github/workflows/pages-verify.yml
   workflow_dispatch:
 permissions:
@@ -23,7 +24,7 @@ jobs:
           python3 - <<'PY'
           import pathlib, urllib.request, hashlib, time
           base="https://nomuonji.github.io/my-world/"
-          files=["index.html","viewer.js","world.json","scenes/concepts.mjs","scenes/polish.mjs","navigation.mjs"]
+          files=["index.html","viewer.js","world.json","scenes/concepts.mjs","scenes/polish.mjs","navigation.mjs","scenes/evening.mjs"]+[str(p) for p in pathlib.Path("assets/graphics").glob("*.svg")]
           for attempt in range(12):
               bad=[]
               for path in files:

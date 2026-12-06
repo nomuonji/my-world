@@ -20,6 +20,11 @@ for(const [name,opts] of [['desktop',{viewport:{width:1440,height:900}}],['mobil
    await p.locator('#walk').click();await p.waitForTimeout(200);const before=await p.locator('html').getAttribute('data-camera');if(name==='desktop'){await p.keyboard.down('KeyW');await p.waitForTimeout(700);await p.keyboard.up('KeyW');await p.waitForTimeout(300);const after=await p.locator('html').getAttribute('data-camera');assert.notEqual(before,after,'camera must move in '+id);}
    await p.locator('#reviewOpen').click();await p.locator('#fitRating').selectOption('2');await p.locator('#visualRating').selectOption('4');await p.locator('#reviewNote').fill('local review '+id);await p.reload();await p.waitForFunction(()=>document.documentElement.dataset.ready==='true',{},{timeout:60000});await p.locator('#reviewOpen').click();assert.equal(await p.locator('#fitRating').inputValue(),'2');assert.equal(await p.locator('#visualRating').inputValue(),'4');assert.equal(await p.locator('#reviewNote').inputValue(),'local review '+id);await p.locator('#reviewClose').click();
  }
+ await p.goto('http://127.0.0.1:8000/?concept=evening&test=1',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>document.documentElement.dataset.ready==='true',{},{timeout:60000});
+ assert.equal(await p.locator('html').getAttribute('data-concept'),'evening');
+ for(const id of ['study','market','forum','repair','stage','quay','game','overlook','label','food','archive']){await p.locator('[data-id="'+id+'"]').click();await p.waitForTimeout(300);await p.screenshot({path:'dist/browser/'+name+'-evening-'+id+'.png'});}
+ await p.locator('#gamePlay').click();await p.waitForFunction(()=>document.getElementById('gamePlay').textContent==='もう一度回す',{},{timeout:30000});
+ await p.locator('#walk').click();await p.locator('[data-id="overlook"]').click();const before=await p.locator('html').getAttribute('data-camera');if(name==='desktop'){await p.keyboard.down('KeyW');await p.waitForTimeout(700);await p.keyboard.up('KeyW');await p.waitForTimeout(200);assert.notEqual(before,await p.locator('html').getAttribute('data-camera'));}
  assert.deepEqual(errors,[]);await p.locator('#concept').selectOption('nature');await p.waitForFunction(()=>document.documentElement.dataset.ready==='true'&&document.documentElement.dataset.concept==='nature');await ctx.close();
 }
 await browser.close();

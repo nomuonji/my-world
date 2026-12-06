@@ -1,12 +1,15 @@
+import {evening,makeEvening} from './evening.mjs';
 import {polish} from './polish.mjs';
 // Three provisional spatial studies. Units: metres, Z-up. No private model data.
 export const concepts=[
+ evening,
  {id:'nature',name:'A · 水と岩の街',summary:'岩壁と水路の間に、人間の小さな営みが続く。',sky:[0x466d8d,0xc1d6cf],fog:0x91a9ad,sun:0xffe1bd,water:0x7fbbc0,ground:'#84938a'},
  {id:'festival',name:'B · 祝祭の街',summary:'真剣な舞台と奇妙な遊びが、同じ街路に並ぶ。',sky:[0x3b4169,0xe6a78a],fog:0x9c8f99,sun:0xffbf84,water:0xc7a294,ground:'#9e8e7f'},
  {id:'memory',name:'C · 時間の街',summary:'古い構造を使い直し、今の生活を重ねる。',sky:[0x505d76,0xcbb8a0],fog:0xa29f9c,sun:0xf4d0a2,water:0xa09c8e,ground:'#8b8176'},
  {id:'baseline',name:'旧版 · District 01',summary:'従来の比較用模型。'}
 ];
 export function makeWorld(id){
+ if(id==='evening')return makeEvening();
  const p=concepts.find(c=>c.id===id);if(!p||id==='baseline')throw Error('unknown concept');
  const O=[],V=[];let seed=131+concepts.indexOf(p)*111;
  const rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);

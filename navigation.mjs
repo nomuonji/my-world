@@ -6,6 +6,7 @@ export function createNavigation(w){
  if(!w.walkBounds)throw Error('concept navigation requires walkBounds');
  const bounds=w.walkBounds, grid=new Map(), obstacles=[];
  const floor=(x,y)=>{
+  if(w.concept==='evening'){if(Math.abs(x)<5&&y>-19&&y<-13)return .12;if(x>=11.5&&x<=16.5&&y>=6.25&&y<=9.75)return .25;if(x>=8.5&&x<11.5&&Math.abs(y-8)<.75)return (x-8.5)/12;return 0;}
   if(Math.abs(x)<5&&y>-33.5&&y<-26.5)return .24;
   if(w.concept==='festival'&&Math.hypot(x,y-4)<6)return .56;
   if(w.concept==='memory'&&Math.hypot(x,y-4)<7.5)return .24;

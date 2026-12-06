@@ -5,6 +5,8 @@ on:
       - world.json
       - scenes/**
       - blender/**
+      - assets/graphics/**
+      - tests/evening.mjs
       - tests/check_world.py
       - tests/compare_world.py
       - tests/concepts.mjs
@@ -15,7 +17,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Validate shared scene
@@ -25,13 +27,20 @@ jobs:
           python3 tests/compare_world.py /tmp/world-original.json world.json
           python3 tests/check_world.py
           node tests/concepts.mjs
+          node tests/evening.mjs
           node scenes/export-concepts.mjs
           node --input-type=module --check < viewer.js
           python3 -m py_compile blender/build_world.py
       - name: Install Blender
-        run: sudo apt-get update -qq && sudo apt-get install -y blender python3-numpy
+        run: sudo apt-get update -qq && sudo apt-get install -y blender python3-numpy python3-cairosvg
       - name: Verify Blender Python export dependency
         run: blender --background --python-exit-code 1 --python-expr "import numpy; print(numpy.__version__)"
+      - name: Rasterize shared vector artwork
+        run: |
+          mkdir -p dist/graphics
+          for f in assets/graphics/*.svg; do cairosvg "$f" -o "dist/graphics/$(basename "$f" .svg).png"; done
+      - name: Generate integrated district
+        run: MY_WORLD_CONCEPT=evening blender --background --python-exit-code 1 --python blender/build_world.py
       - name: Generate editable model and render
         run: blender --background --python-exit-code 1 --python blender/build_world.py
       - name: Build comparative concepts
@@ -41,6 +50,10 @@ jobs:
           done
       - name: Verify actual outputs
         run: |
+          test -s dist/evening/district-01.blend
+          test -s dist/evening/district-01.glb
+          test -s dist/evening/label.png
+          test -s dist/evening/food.png
           test -s dist/district-01.blend
           test -s dist/district-01.glb
           test -s dist/district-01.png

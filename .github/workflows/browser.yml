@@ -2,7 +2,7 @@ name: Browser world test
 on:
   push:
     branches: [main]
-    paths: [index.html, viewer.js, navigation.mjs, world.json, scenes/**, tests/browser.mjs, tests/navigation.mjs, .github/workflows/browser.yml]
+    paths: [index.html, viewer.js, navigation.mjs, world.json, scenes/**, assets/graphics/**, tests/evening.mjs, tests/browser.mjs, tests/navigation.mjs, .github/workflows/browser.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,6 +16,7 @@ jobs:
         with:
           node-version: 22
       - run: node tests/navigation.mjs
+      - run: node tests/evening.mjs
       - run: npm install --no-save playwright@1.51.1
       - run: npx playwright install --with-deps chromium
       - run: |

@@ -3,7 +3,7 @@ from pathlib import Path
 from mathutils import Vector
 root=Path(__file__).resolve().parents[1]
 concept=os.environ.get("MY_WORLD_CONCEPT","baseline")
-assert concept in ("baseline","nature","festival","memory")
+assert concept in ("baseline","nature","festival","memory","evening")
 out=root/"dist" if concept=="baseline" else root/"dist"/concept;out.mkdir(parents=True,exist_ok=True)
 data=json.loads((root/("world.json" if concept=="baseline" else "dist/concepts/"+concept+".json")).read_text(encoding="utf-8"))
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -27,6 +27,15 @@ def mat(o):
     return materials[key]
 for o in data["objects"]:
     a,b,c=o["size"];pos=o["pos"];kind=o["kind"]
+    if kind=="graphic":
+        bpy.ops.mesh.primitive_plane_add(size=1,location=pos)
+        obj=bpy.context.object;obj.name=o["catalog"]+" "+o["name"];obj.scale=(a,b,1);obj.rotation_euler=tuple(o["rot"])
+        key=("graphic",o["graphic"])
+        if key not in materials:
+            m=bpy.data.materials.new(o["graphic"]);m.use_nodes=True;nodes=m.node_tree.nodes
+            tex=nodes.new("ShaderNodeTexImage");tex.image=bpy.data.images.load(str(root/"dist"/"graphics"/(o["graphic"]+".png")));tex.image.pack()
+            m.node_tree.links.new(tex.outputs["Color"],nodes.get("Principled BSDF").inputs["Base Color"]);materials[key]=m
+        obj.data.materials.append(materials[key]);continue
     if kind=="mesh":
         mesh=bpy.data.meshes.new(o["name"])
         mesh.from_pydata(o["vertices"],[],o["faces"]);mesh.update()
@@ -48,7 +57,7 @@ for o in data["objects"]:
     elif kind=="rock": bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2,radius=1,location=pos)
     elif kind=="torus": bpy.ops.mesh.primitive_torus_add(major_segments=96,minor_segments=8,major_radius=a,minor_radius=b,location=pos)
     else: raise ValueError(kind)
-    obj=bpy.context.object;obj.name=o["name"]
+    obj=bpy.context.object;obj.name=(o.get("catalog","")+" "+o["name"]).strip()
     if kind!="torus": obj.scale=(a,b,c)
     obj.rotation_euler=tuple(o.get("rot",[0,0,0]))
     obj.data.materials.append(mat(o))
@@ -79,7 +88,7 @@ scene.render.image_settings.file_format="PNG";scene.render.filepath=str(out/"dis
 bpy.ops.wm.save_as_mainfile(filepath=str(out/"district-01.blend"))
 bpy.ops.export_scene.gltf(filepath=str(out/"district-01.glb"),export_format="GLB",export_cameras=False,export_lights=False)
 bpy.ops.render.render(write_still=True)
-for name in ("study","forum"):
+for name in (("study","forum","market","repair","game","label","food") if concept=="evening" else ("study","forum")):
     scene.camera=bpy.data.objects[name]
     scene.render.filepath=str(out/(name+".png"))
     bpy.ops.render.render(write_still=True)

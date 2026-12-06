@@ -14,7 +14,7 @@ Generate matching Blender scene input: `node scenes/export-concepts.mjs`. Then r
 
 ## New design contract (2026-12-07)
 
-The earlier prototypes are retained for comparison, not treated as the visual direction. Read [integrated world design](docs/WORLD_DESIGN.md) and [detailed object catalog](docs/DETAIL_CATALOG.md) before changing geometry. They define concrete fictional scenes, building sections, props, commercial graphics, human poses and close-up acceptance. The redesign is specified but not yet implemented.
+The earlier prototypes are retained for comparison, not treated as the visual direction. Read [integrated world design](docs/WORLD_DESIGN.md) and [detailed object catalog](docs/DETAIL_CATALOG.md) before changing geometry. They define concrete fictional scenes, building sections, props, commercial graphics, human poses and close-up acceptance. The first integrated scene is implemented as `?concept=evening` (default). It uses the 60 catalog IDs as traceable prototype assets, with vector graphics shared by the browser and Blender. The other concepts are historical prototypes. The new scene is not a validated finished world; material, character and social detail remain subject to close-up review.
 
 ## Quality and acceptance
 
