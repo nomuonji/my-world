@@ -18,3 +18,6 @@ Local deterministic checks of actual navigation: 11 viewpoints reachable, 6152 h
 
 ## V8 finish pass
 V6 Blender artifact 15997415873 contains editable blend, GLB and eight actual render PNGs. Inspection shows dark food/repair interiors despite emissive fixtures; add nine shared practical lights. Additional V8 work joins dispatch lots, street displays, repairs and seating, with a shared graphic for return/reuse. Legacy Blender scenes no longer rebuild on each evening change. V8 technical and visual acceptance are still separate; no owner scores inferred.
+
+## V7 actual review → V9 visibility correction
+V7 browser run 47671957738 passed, but screenshots (artifact 15996958974) show the lending opening blocked by a wall and the lower sign obscured by awnings. Fixed reversed north/south shell condition, moved restaurant and repair signs above and outward from awnings with supports, and added box-ray tests for the lending opening and nine sample points on the restaurant sign. All ten sampled rays passed in the local deterministic geometry check. Render and owner acceptance remain separate.

@@ -1,4 +1,4 @@
-import assert from 'node:assert/strict';import fs from 'node:fs';import {makeEvening} from '../scenes/evening.mjs';import {createNavigation} from '../navigation.mjs';
+import assert from 'node:assert/strict';import {blockers} from './sightlines.mjs';import fs from 'node:fs';import {makeEvening} from '../scenes/evening.mjs';import {createNavigation} from '../navigation.mjs';
 const w=makeEvening(),nav=createNavigation(w);
 const catalog=fs.readFileSync(new URL('../docs/DETAIL_CATALOG.md',import.meta.url),'utf8');
 const ids=[...catalog.matchAll(/^\| ([FTRCLMH]\d{2}) \|/gm)].map(m=>m[1]);
@@ -15,3 +15,8 @@ assert(w.objects.filter(o=>o.finish==='glass').length===2);assert(w.objects.filt
 const archive=w.views.find(v=>v.id==='archive');assert(nav.clear(archive.eye[0],archive.eye[1]),'archive camera must not start inside a wall');assert(w.objects.some(o=>o.name==='Freight hull'));assert(w.objects.some(o=>o.name==='Repaired shoe upper'));
 
 assert(w.lights.length===9);assert(w.lights.every(l=>l.pos.length===3&&l.target.length===3&&l.power>0));assert(w.objects.some(o=>o.name==='Dispatch lot card'));assert(w.objects.some(o=>o.name==='Repair seam'));
+
+// Regression: open lending aperture and visible sign corners.
+const labelView=w.views.find(v=>v.id==='label'), sign=w.objects.find(o=>o.name==='House Burger sign');
+for(const y of [-.98,0,.98])for(const z of [-.36,0,.36])assert.deepEqual(blockers(w,labelView.eye,[sign.pos[0]+.006,sign.pos[1]+y,sign.pos[2]+z],o=>o.catalog==='F01'),[],'sign visible at nine sample points');
+assert.deepEqual(blockers(w,archive.eye,[17,-2.5,1.8],o=>o.catalog==='M03'||o.catalog==='M04'),[],'lending aperture visible');

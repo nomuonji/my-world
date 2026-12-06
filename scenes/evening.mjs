@@ -30,7 +30,7 @@ export function makeEvening(){
  function shell(id,x,y,w,d,opening,roof){const x0=x-w/2,x1=x+w/2,y0=y-d/2,y1=y+d/2;const h=3.3;
   B(id,'Interior floor',x,y,.035,w,d,.07,'#b6b1a3');for(const xx of [x0+.15,x1-.15])for(const yy of [y0+.15,y1-.15])column(xx,yy,h);
   const wall=(n,xx,yy,a,b)=>B(id,n,xx,yy,h/2,a,b,h,P.brick,solid);
-  if(opening!=='east')wall('West-facing side',x1-.15,y,.3,d);if(opening!=='west')wall('East-facing side',x0+.15,y,.3,d);if(opening!=='north')wall('South rear',x,y0+.15,w,.3);if(opening!=='south')wall('North rear',x,y1-.15,w,.3);
+  if(opening!=='east')wall('West-facing side',x1-.15,y,.3,d);if(opening!=='west')wall('East-facing side',x0+.15,y,.3,d);if(opening!=='south')wall('South rear',x,y0+.15,w,.3);if(opening!=='north')wall('North rear',x,y1-.15,w,.3);
   B(id,'Roof membrane',x,y,h+.16,w+.45,d+.45,.32,roof);
   for(let j=0;j<Math.ceil(d/1.5);j++)B('M02','Exposed timber joist',x,y0+.5+j*1.5,h-.12,w,.13,.24,P.darkwood);
   // Lintel at the open front, but no invisible collision across the entrance.
@@ -65,8 +65,9 @@ export function makeEvening(){
  }
  // P01: open shop on the eastern side. Ordinary commercial appeal and production in one view.
  shell('P01',-8,-3,10,10,'east',P.red);
- B('F01','Enamel sign support',-2.83,-5.2,2.85,.055,2.2,.85,P.cream);graphic('F01','House Burger sign',-2.795,-5.2,2.85,2.2,.85,'burger',frontE);
- for(let s of [-1,1])for(let t of [-1,1])C('F01','Sign bolt',-2.78,-5.2+s*1.01,2.85+t*.34,.023,.025,P.steel,{rot:[0,Math.PI/2,0]});
+ B('F01','Enamel sign support',-2.72,-5.2,3.56,.055,2.2,.85,P.cream);graphic('F01','House Burger sign',-2.685,-5.2,3.56,2.2,.85,'burger',frontE);
+ for(let s of [-1,1])for(let t of [-1,1])C('F01','Sign bolt',-2.67,-5.2+s*1.01,3.56+t*.34,.023,.025,P.steel,{rot:[0,Math.PI/2,0]});
+ for(const y of [-6.15,-4.25])B('M02','Roof sign support',-2.89,y,3.53,.32,.08,1.0,P.steel);
  beam('F02','Hanging bracket',[-3,-7.5,3.1],[-2.3,-7.5,3.1],.035,P.steel);B('F02','Hanging sign body',-2.55,-7.5,2.7,.48,.055,.58,P.cream);graphic('F02','Hanging sign',-2.55,-7.534,2.7,.48,.58,'burger',frontS);
  B('F06','Counter tiled body',-7.2,-3.9,.49,.7,3.8,.98,'#d0c6ab',solid);B('F06','Counter wood top',-7.2,-3.9,1.02,.78,3.9,.09,P.wood);
  for(let j=0;j<15;j++)B('F06','Tile grout',-6.844,-5.75+j*.25,.49,.004,.008,.87,'#a69c88');
@@ -90,7 +91,8 @@ export function makeEvening(){
  }
  // P02: real open repair shop, the product is a repair rather than a new purchase.
  shell('P02',8.5,-3.5,9,9,'west',P.green);
- B('R01','Repair sign body',3.83,-5.1,2.85,.055,1.4,.48,P.lime);graphic('R01','Repair sign',3.795,-5.1,2.85,1.4,.48,'repair',frontW);
+ B('R01','Repair sign body',3.71,-5.1,3.55,.055,1.4,.48,P.lime);graphic('R01','Repair sign',3.675,-5.1,3.55,1.4,.48,'repair',frontW);
+ for(const y of [-5.65,-4.55])B('M02','Repair roof sign support',3.89,y,3.48,.32,.075,.85,P.steel);
  table('R02',7.7,-4,.7,1.8,.88);B('R02','Vise base',7.7,-4.72,.94,.19,.17,.12,P.steel);
  for(let j=0;j<2;j++){const y=-3.8+j*.38;S('R03','Leather upper',7.7,y,.95,.14,.055,.07,'#654d3e');B('R03','Replaced sole',7.7,y,.895,.28,.11,.025,j?P.dark:'#a47c4c');}
  for(let j=0;j<6;j++){C('R05','Thread spool',7.85,-4.65+j*.12,.92,.023,.07,[P.red,P.blue,P.green,P.cream][j%4])}
@@ -241,15 +243,15 @@ export function makeEvening(){
  ];
 
  camera('study','書斎',[0,-17.03,1.47],[0,-.5,.85],[0,-17.25,1.65]);
- camera('market','食堂',[.3,-6.8,1.85],[-6.6,-4.3,2.25],[-.7,-6.1,1.65]);
+ camera('market','食堂',[2.3,-6.8,1.85],[-5.2,-4.3,2.65],[-.7,-6.1,1.65]);
  camera('forum','共同食卓',[.1,2.6,1.65],[-3.4,6,1.1],[.1,2.6,1.65]);
- camera('repair','修理店',[.9,-5.7,1.75],[7,-4.1,2.0],[1.2,-5,1.65]);
+ camera('repair','修理店',[-.2,-5.7,1.75],[6.8,-4.1,2.55],[1.2,-5,1.65]);
  camera('stage','稽古場',[8,3.9,1.65],[14,8,1.6],[8,3.9,1.65]);
  camera('quay','荷場と水辺',[-7,14.5,1.75],[-13.5,12.9,1.5],[.1,15,1.65]);
  camera('game','路地の遊具',[5,10.6,1.5],[6.5,12,.85],[5,10.6,1.65]);
  camera('overlook','街の全景',[30,-34,24],[0,0,2.5],[0,-11,1.65]);
- camera('label','看板近景',[-.55,-5.2,2.75],[-2.795,-5.2,2.85],[-1.3,-5.2,1.65]);
+ camera('label','看板近景',[-.35,-5.2,3.56],[-2.685,-5.2,3.56],[-1.3,-5.2,1.65]);
  camera('food','商品近景',[-6.1,-5.1,1.5],[-7.15,-4.9,1.09],[-5.8,-5.1,1.65]);
  camera('archive','貸出窓',[17,2.8,1.7],[17,-3,1.45],[17,2.8,1.65]);
- return {schema:1,version:8,concept:'evening',title:evening.name,palette:{sky:'#718895',fog:'#9ba5a4'},atmosphere:evening,walkBounds:{x:23.5,minY:-20.5,maxY:16.5},views,objects,lights};
+ return {schema:1,version:9,concept:'evening',title:evening.name,palette:{sky:'#718895',fog:'#9ba5a4'},atmosphere:evening,walkBounds:{x:23.5,minY:-20.5,maxY:16.5},views,objects,lights};
 }
