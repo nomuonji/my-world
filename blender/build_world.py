@@ -10,14 +10,19 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 scene=bpy.context.scene
 materials={}
 def mat(o):
-    key=(o["color"],o.get("emission",0))
+    key=(o["color"],o.get("emission",0),o.get("finish",""))
     if key not in materials:
         rgb=tuple(int(key[0][i:i+2],16)/255 for i in (1,3,5))
         rgb=tuple(c/12.92 if c<=.04045 else ((c+.055)/1.055)**2.4 for c in rgb)
         m=bpy.data.materials.new(str(key));m.diffuse_color=(*rgb,1);m.use_nodes=True
         p=m.node_tree.nodes.get("Principled BSDF")
         p.inputs["Base Color"].default_value=(*rgb,1)
-        p.inputs["Roughness"].default_value=.72
+        p.inputs["Roughness"].default_value={"glass":.12,"liquid":.19,"ceramic":.42,"paper":.95}.get(key[2],.72)
+        if key[2]=="glass":
+            p.inputs["Alpha"].default_value=.22
+            m.diffuse_color=(*rgb,.22)
+            if hasattr(m,"surface_render_method"):m.surface_render_method="DITHERED"
+            elif hasattr(m,"blend_method"):m.blend_method="BLEND"
         if key[1]:
             emission=p.inputs.get("Emission Color") or p.inputs.get("Emission")
             if emission is not None: emission.default_value=(*rgb,1)
@@ -46,7 +51,7 @@ for o in data["objects"]:
         m=bpy.data.materials.new("Terrain vertex colors");m.use_nodes=True
         nodes=m.node_tree.nodes;node=nodes.new("ShaderNodeVertexColor");node.layer_name="TerrainColor"
         m.node_tree.links.new(node.outputs["Color"],nodes.get("Principled BSDF").inputs["Base Color"])
-        nodes.get("Principled BSDF").inputs["Roughness"].default_value=.92
+        nodes.get("Principled BSDF").inputs["Roughness"].default_value=.42 if o.get("finish")=="ceramic" else .92
         obj.data.materials.append(m)
         for p in mesh.polygons:p.use_smooth=True
         continue

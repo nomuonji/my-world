@@ -43,15 +43,22 @@ export function makeEvening(){
  }
  function table(id,x,y,w,d,h=.74){for(let i=0;i<4;i++)B(id,'Joined tabletop',x-w/2+(i+.5)*w/4,y,h-.04,w/4-.009,d,.08,i===2?'#b28d62':P.wood,solid);for(let a of [-1,1])for(let b of [-1,1])B(id,'Table leg',x+a*(w/2-.18),y+b*(d/2-.15),(h-.08)/2,.10,.10,h-.08,P.steel)}
  function chair(x,y,a=0,id='T02'){const f=(u,v)=>[x+u*Math.cos(a)-v*Math.sin(a),y+u*Math.sin(a)+v*Math.cos(a)];B(id,'Seat',x,y,.44,.43,.45,.075,P.wood,{solid:true,rot:[0,0,a]});for(let u of [-.16,.16])for(let v of [-.16,.16]){const p=f(u,v);B(id,'Chair leg',...p,.2,.05,.05,.4,u<0?P.steel:P.darkwood)}const p=f(0,-.19);B(id,'Chair back',...p,.69,.43,.07,.26,P.wood,{rot:[0,0,a]})}
- function plate(x,y,z){C('T03','Plate',x,y,z+.012,.12,.024,P.cream);T('T03','Green glazed rim',x,y,z+.023,.104,.006,P.green);C('T03','Maker mark',x,y,z+.026,.018,.001,P.red)}
+ // Revolved ceramic profiles include actual interior and foot; not a solid cylinder.
+ function vessel(id,name,x,y,z,profile,col,rim){const vertices=[],faces=[],colors=[],N=40;
+ const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);
+ for(let j=0;j<profile.length;j++)for(let k=0;k<N;k++){const a=k*2*Math.PI/N;vertices.push([profile[j][0]*Math.cos(a),profile[j][0]*Math.sin(a),profile[j][1]]);colors.push(rgb(rim&&j===profile.length-2?rim:col))}
+ for(let j=0;j<profile.length-1;j++)for(let k=0;k<N;k++){const a=j*N+k,b=j*N+(k+1)%N,c=(j+1)*N+k,d=(j+1)*N+(k+1)%N;faces.push([a,b,d],[a,d,c]);}
+ add(id,'mesh',name,[x,y,z],[1,1,1],col,{vertices,faces,colors,finish:'ceramic'});
+ }
+ function plate(x,y,z){vessel('T03','Thrown ceramic plate',x,y,z,[[.001,.006],[.045,.006],[.05,0],[.075,0],[.075,.006],[.10,.012],[.12,.024],[.12,.031],[.105,.024],[.075,.015],[.001,.015]],P.cream,P.green);T('T03','Glazed rim',x,y,z+.028,.115,.003,P.green);}
  function burger(x,y,z){S('F09','Bottom bun',x,y,z+.019,.06,.06,.021,'#c58b42');C('F09','Cooked filling',x,y,z+.039,.058,.022,'#67432e');C('F09','Greens',x,y,z+.053,.065,.009,'#66824b');S('F09','Upper bun',x,y,z+.075,.062,.062,.032,'#e4ab58');for(let k=0;k<7;k++){const a=k*2.4;S('F09','Sesame',x+Math.cos(a)*.034,y+Math.sin(a)*.034,z+.101,.004,.002,.0015,P.cream)}}
- function cup(x,y,z,id='T04'){C(id,'Cup body',x,y,z+.052,.041,.104,'#7b9e98');C(id,'Cup liquid',x,y,z+.101,.034,.002,'#b7b18c');T(id,'Cup rim',x,y,z+.104,.039,.003,P.cream)}
+ function cup(x,y,z,id='T04'){vessel(id,'Hollow glazed cup',x,y,z,[[.001,.004],[.030,.004],[.032,0],[.034,.006],[.039,.09],[.041,.104],[.036,.104],[.034,.09],[.029,.012],[.001,.012]],'#779b91',P.cream);C(id,'Visible drink surface',x,y,z+.077,.033,.002,'#a8936b',{finish:'liquid'});T(id,'Ceramic handle',x+.049,y,z+.058,.024,.005,'#779b91',{rot:[Math.PI/2,0,0]});}
  function crate(x,y,z=.0){for(let s of [-1,1]){B('F11','Crate side',x+s*.26,y,z+.14,.025,.35,.28,P.wood);B('F11','Crate end',x,y+s*.16,z+.14,.55,.025,.28,P.wood)}B('F11','Crate floor',x,y,z+.018,.55,.35,.036,P.darkwood);for(let j=0;j<5;j++)S('F11','Produce',x-.18+j*.09,y,z+.15,.04,.05,.05,['#d2a350','#708451'][j%2]);}
  function lamp(x,y,h=2.9,id='L08'){C(id,'Lamp pole',x,y,h/2,.055,h,P.steel,solid);S(id,'Milk glass',x,y,h-.12,.115,.115,.15,'#ffe1ad',{emission:1.4,glow:true});C(id,'Shade',x,y,h+.04,.20,.05,P.steel)}
  // Articulated stylized figures: actual seated/standing pose and hand targets.
  function person(id,x,y,{angle=0,seat=false,coat=P.blue,skin='#bf9577',reach,apron=false,scale=1,baseZ=0}={}){const tr=(u,v,z)=>[x+(u*Math.cos(angle)-v*Math.sin(angle))*scale,y+(u*Math.sin(angle)+v*Math.cos(angle))*scale,z*scale+baseZ];const hip=seat?.53:.86,shoulder=hip+.43;
   const e=(n,u,v,z,a,b,c,col)=>{const p=tr(u,v,z);S(id,n,...p,a*scale,b*scale,c*scale,col,{rot:[0,0,angle]})};
-  e('Pelvis',0,0,hip,.16,.11,.12,coat);e('Torso',0,0,hip+.24,.19,.115,.27,coat);e('Neck',0,0,shoulder+.09,.065,.065,.075,skin);e('Head',0,0,shoulder+.23,.108,.095,.135,skin);e('Hair',0,-.018,shoulder+.30,.111,.094,.075,'#393430');e('Nose',0,.094,shoulder+.22,.024,.028,.029,skin);
+  e('Pelvis',0,0,hip,.16,.11,.12,coat);e('Torso',0,0,hip+.24,.19,.115,.27,coat);e('Neck',0,0,shoulder+.09,.065,.065,.075,skin);e('Head',0,0,shoulder+.23,.108,.095,.135,skin);e('Hair',0,-.018,shoulder+.30,.111,.094,.075,'#393430');e('Nose',0,.094,shoulder+.22,.024,.028,.029,skin);for(const side of [-1,1]){e('Eye',side*.043,.084,shoulder+.258,.018,.010,.008,'#3b3430');e('Ear',side*.104,0,shoulder+.235,.019,.026,.039,skin)}e('Mouth',0,.085,shoulder+.178,.029,.009,.006,'#8e6053');
   for(const s of [-1,1]){const knee=tr(s*.105,seat?.33:.04,seat?.43:.46),foot=tr(s*.105,seat?.38:.10,.055);beam(id,'Thigh',tr(s*.09,0,hip),knee,.08*scale,P.dark);beam(id,'Shin',knee,foot,.062*scale,P.dark);e('Shoe',s*.105,seat?.43:.16,.055,.075,.13,.055,'#453c35');const hand=reach?reach(s,tr):tr(s*.24,seat?.39:.12,seat?.78:hip-.03);beam(id,'Upper sleeve',tr(s*.18,0,shoulder),tr(s*.25,.10,shoulder-.23),.068*scale,coat);beam(id,'Forearm',tr(s*.25,.10,shoulder-.23),hand,.048*scale,skin);S(id,'Hand',...hand,.048*scale,.066*scale,.038*scale,skin)}
   if(apron){const p=tr(0,.119,hip+.03);B('F12','Apron cloth',...p,.28*scale,.018,.48*scale,P.cream,{rot:[0,0,angle]});const q=tr(.07,.135,hip-.02);B('F12','Apron pocket',...q,.11*scale,.025,.13*scale,P.red,{rot:[0,0,angle]})}
  }
@@ -63,10 +70,10 @@ export function makeEvening(){
  B('F06','Counter tiled body',-7.2,-3.9,.49,.7,3.8,.98,'#d0c6ab',solid);B('F06','Counter wood top',-7.2,-3.9,1.02,.78,3.9,.09,P.wood);
  for(let j=0;j<15;j++)B('F06','Tile grout',-6.844,-5.75+j*.25,.49,.004,.008,.87,'#a69c88');
  graphic('F05','Menu board',-6.8,-5.5,1.75,.9,.65,'menu',frontE);B('F05','Menu frame',-6.84,-5.5,1.75,.05,.98,.73,P.darkwood);B('F05','Menu support',-6.84,-5.5,1.23,.04,.04,1.05,P.darkwood);
- for(let j=0;j<3;j++){const y=-4.9+j*.65;graphic('F03','Printed wrap',-7.15,y,1.068,.32,.32,'wrap',flat);burger(-7.15,y,1.07);B('F04','Takeaway box',-7.15,y+.29,1.105,.15,.15,.075,P.cream);graphic('F04','Printed lid',-7.15,y+.29,1.144,.14,.14,'burger',flat)}
+ for(let j=0;j<3;j++){const y=-4.9+j*.65;graphic('F03','Printed wrap',-7.15,y,1.068,.32,.32,'wrap',flat);burger(-7.15,y,1.07);B('F04','Takeaway box',-7.15,y+.29,1.105,.15,.15,.075,P.cream,{finish:'paper'});B('F04','Box fold seam',-7.15,y+.367,1.106,.145,.003,.005,P.darkwood);graphic('F04','Printed lid',-7.15,y+.29,1.144,.14,.14,'burger',flat)}
  // Low partition and open kitchen pass, physically accessible behind the counter.
- B('F07','Kitchen partition sill',-9.1,-4,.48,.15,2.8,.96,P.lime,solid);for(let j=0;j<3;j++)B('F07','Kitchen window frame',-9.1,-5.4+j*1.4,1.6,.08,.055,1.3,P.steel);B('F07','Window header',-9.1,-4,2.26,.12,2.8,.09,P.steel);
- table('F08',-10.7,-4,.75,2.1,.9);B('F08','Cutting board',-10.7,-4,.925,.3,.45,.05,P.darkwood);C('F08','Pot',-10.7,-3.4,1.01,.16,.22,P.metal);C('F08','Wash basin',-10.7,-4.7,.94,.22,.12,P.metal);
+ B('F07','Kitchen partition sill',-9.1,-4,.48,.15,2.8,.96,P.lime,solid);for(let j=0;j<3;j++)B('F07','Kitchen window frame',-9.1,-5.4+j*1.4,1.6,.08,.055,1.3,P.steel);B('F07','Window header',-9.1,-4,2.26,.12,2.8,.09,P.steel);for(const yy of [-4.7,-3.3])B('F07','Kitchen safety glazing',-9.1,yy,1.60,.018,1.34,1.26,'#b6ceca',{finish:'glass',solid:true});
+ table('F08',-10.7,-4,.75,2.1,.9);B('F08','Cutting board',-10.7,-4,.925,.3,.45,.05,P.darkwood);for(let j=0;j<7;j++)B('F08','Board use mark',-10.8+j*.032,-4,.951,.003,.21,.001,'#80654a',{rot:[0,0,.13]});C('F08','Pot',-10.7,-3.4,1.01,.16,.22,P.metal);vessel('F08','Stainless wash basin',-10.7,-4.7,.9,[[.001,.005],[.15,.005],[.21,.07],[.22,.09],[.205,.09],[.145,.018],[.001,.018]],P.metal);beam('F08','Tap riser',[-10.97,-4.7,.91],[-10.97,-4.7,1.23],.018,P.metal);beam('F08','Tap spout',[-10.97,-4.7,1.23],[-10.72,-4.7,1.23],.018,P.metal);
  for(let j=0;j<3;j++)crate(-11.6,-6.5+j*.5,.07);
  person('H02',-8.15,-4,{angle:-Math.PI/2,coat:'#d5c8aa',apron:true,reach:s=>[-7.59,-4+s*.14,1.08]});
  person('H02',-10.1,-4,{angle:Math.PI/2,coat:'#7d8a7a',apron:true,reach:s=>[-10.48,-4+s*.14,.95]});
@@ -102,7 +109,14 @@ export function makeEvening(){
  B('C01','Ramp',10.0,8,.12,3.05,1.5,.08,P.wood,{rot:[0,-Math.atan(.25/3),0]});
  for(let y of [7.3,8.7]){C('C03','Music stand pole',13.4,y,.8,.035,1.1,P.steel);B('C03','Music rest',13.4,y,1.38,.08,.5,.35,P.steel,{rot:[0,.4,0]});graphic('C03','Original practice sheet',13.34,y,1.38,.42,.28,'music',frontW)}
  C('C04','Drum',14,8.7,.72,.16,.42,P.wood);C('C04','Drum skin',14,8.7,.94,.165,.025,P.cream);for(let j=0;j<8;j++){const a=j*Math.PI/4;beam('C04','Tension cord',[14+.158*Math.cos(a),8.7+.158*Math.sin(a),.52],[14+.158*Math.cos(a+.3),8.7+.158*Math.sin(a+.3),.93],.009,P.cream)}
- person('H05',14.1,7.3,{baseZ:.25,angle:Math.PI/2,coat:P.red,reach:s=>[13.72,7.3+s*.12,1.22]});
+ person('H05',14.1,7.3,{baseZ:.25,angle:Math.PI/2,coat:'#a74c60',reach:s=>s===-1?[13.87,7.17,1.72]:[13.77,7.45,1.20]});
+ // A locally made performance costume, worn seriously rather than as a caricature.
+ B('H05','Cream sailor-style collar',13.972,7.3,1.61,.025,.29,.11,P.cream);
+ B('H05','Collar ribbon',13.948,7.3,1.53,.025,.14,.09,P.red);
+ for(let k=0;k<4;k++)B('H05','Costume seam stitching',13.943,7.19+k*.067,1.43,.007,.02,.008,P.cream);
+ beam('H05','Handheld microphone',[13.87,7.17,1.72],[13.80,7.17,1.84],.022,P.steel);
+ S('H05','Microphone grille',13.8,7.17,1.84,.031,.031,.035,P.metal);
+ graphic('C02','Local rehearsal poster',16.474,7.0,2.14,.72,.95,'rehearsal',frontW);
  person('H05',14.45,8.7,{baseZ:.25,angle:Math.PI/2,coat:P.blue,reach:s=>[14,8.7+s*.12,.98]});
  for(let y of [6.7,9.4]){B('C07','Observer bench',9.3,y,.43,.42,1.6,.10,P.wood,solid);for(let s of [-1,1])B('C07','Bench leg',9.3,y+s*.55,.2,.27,.1,.4,P.steel)}
  person('H05',9.3,6.7,{seat:true,angle:-Math.PI/2,coat:'#b7a17b'});
@@ -110,19 +124,19 @@ export function makeEvening(){
  // P06: hand-cranked game, balls and rail; interaction is added by viewer.
  table('C05',6.5,12,1.25,.7,.76);B('C05','Game base',6.5,12,.8,1.16,.62,.08,P.green);
  for(let j=0;j<13;j++){const a=j*Math.PI/12,b=(j+1)*Math.PI/12;beam('C05','Curved rail',[6.5+.48*Math.cos(a),11.87+.22*Math.sin(a),.9],[6.5+.48*Math.cos(b),11.87+.22*Math.sin(b),.9],.018,P.metal)}
- S('C05','Game ball',6.98,11.87,.925,.045,.045,.045,P.red,{interactive:'gameBall'});beam('C05','Crank shaft',[6.5,11.68,.87],[6.5,11.48,.87],.025,P.steel);beam('C05','Crank handle',[6.5,11.48,.87],[6.61,11.48,.98],.025,P.steel);S('C05','Wood grip',6.61,11.43,.98,.045,.055,.045,P.wood);
+ S('C05','Game ball',6.98,11.87,.925,.045,.045,.045,P.red,{interactive:'gameBall'});beam('C05','Crank shaft',[6.5,11.68,.87],[6.5,11.48,.87],.025,P.steel);beam('C05','Crank handle',[6.5,11.48,.87],[6.61,11.48,.98],.025,P.steel,{interactive:'gameCrank'});S('C05','Wood grip',6.61,11.43,.98,.045,.055,.045,P.wood,{interactive:'gameCrank'});
  B('C06','Score housing',6.5,12.23,1.04,.14,.08,.12,P.cream);graphic('C06','Score face',6.5,12.185,1.04,.12,.09,'score',frontS);
  person('H06',6.5,11.05,{scale:.78,coat:'#c5a34f',reach:s=>[6.5+s*.10,11.43,.98]});
  person('H06',6.5,12.72,{angle:Math.PI,coat:P.blue,reach:s=>[6.5+s*.2,12.3,.9]});
  B('C08','Prop repair box',7.4,12.7,.22,.55,.38,.44,P.wood);S('C08','Cloth bird body',7.4,12.7,.53,.18,.11,.12,P.cream);S('C08','Bird head',7.52,12.7,.66,.08,.07,.08,P.cream);S('C08','Bird patch',7.38,12.6,.54,.065,.018,.05,P.red);
  // P05: supply arriving by water, with actual tools.
  for(const x of [-17.8,-10.2])for(const y of [10.2,15.8])column(x,y,3.1);B('P05','Loading shelter',-14,13,3.25,8,6,.18,P.steel);
- for(let j=0;j<6;j++)crate(-16.8+j*.85,14.7,0);
- B('L01','Cart bed',-12,12,.42,1.25,.65,.12,P.wood,solid);for(let s of [-1,1])C('L01','Cart wheel',-12,12+s*.35,.18,.16,.08,P.steel,{rot:[Math.PI/2,0,0]});for(let s of [-1,1])beam('L01','Cart handle',[-12.6,12+s*.22,.44],[-13,12+s*.22,1],.035,P.steel);beam('L01','Handle grip',[-13,11.78,1],[-13,12.22,1],.04,P.darkwood);crate(-11.8,12,.48);person('H03',-13.45,12,{angle:-Math.PI/2,coat:P.green,reach:s=>[-13,12+s*.19,1]});
+ for(let j=0;j<6;j++)crate(-16.8+j*.85,14.7,0);for(let j=0;j<3;j++)graphic('F11','Receiving lot card',-16.8+j*.85,14.515,.15,.16,.10,'lot',frontS);
+ B('L01','Cart bed',-12,12,.42,1.25,.65,.12,P.wood,solid);for(let s of [-1,1])C('L01','Cart wheel',-12,12+s*.35,.18,.16,.08,P.steel,{rot:[Math.PI/2,0,0]});for(let s of [-1,1])beam('L01','Cart handle',[-12.6,12+s*.22,.44],[-13,12+s*.22,1],.035,P.steel);beam('L01','Handle grip',[-13,11.78,1],[-13,12.22,1],.04,P.darkwood);crate(-11.8,12,.48);graphic('F11','Cart lot card',-11.8,11.815,.63,.16,.10,'lot',frontS);person('H03',-13.45,12,{angle:-Math.PI/2,coat:P.green,reach:s=>[-13,12+s*.19,1]});
  table('L02',-15,13,.8,.7,.9);B('L02','Scale platform',-15,13,.95,.45,.35,.09,P.metal);B('L02','Scale dial',-15,13.14,1.1,.25,.08,.18,P.cream);graphic('L02','Scale dial face',-15,13.094,1.1,.2,.14,'scale',frontS);
  // Rainwater pipe ends in the surface drain, not an isolated ornament.
  for(const x of [-3.18,4.18]){beam('L04','Gutter downpipe',[x,-7.9,.12],[x,-7.9,3.2],.055,'#6c8a7c');beam('L04','Roof gutter',[x,-7.9,3.2],[x,-.4,3.2],.075,'#6c8a7c');for(let j=0;j<3;j++)T('L04','Pipe collar',x,-7.9,.65+j*.95,.06,.01,P.steel)}
- for(let j=0;j<4;j++)B('L06','Rain puddle',-1.7+j*.32,-9.3+(j%2)*.13,.033,.43,.32,.006,'#879fa1');
+ for(let j=0;j<4;j++)B('L06','Rain puddle',-1.7+j*.32,-9.3+(j%2)*.13,.033,.43,.32,.006,'#879fa1',{finish:'liquid'});
  for(let x=-22;x<23;x+=2){B('L07','Quay rail post',x,16.65,.55,.1,.1,1.1,P.steel,solid);B('L07','Handrail',x+1,16.65,1.08,2.02,.13,.10,P.wood);B('L07','Lower rail',x+1,16.65,.5,2.02,.06,.055,P.steel)}
  B('L03','Water-level plate',-12,16.97,-.05,.22,.035,1.2,P.dark);graphic('L03','Water-level marks',-12,16.946,-.05,.22,1.2,'watermark',frontS);
  for(const x of [-8,8])for(const y of [-10,2,15])lamp(x,y);
@@ -152,5 +166,5 @@ export function makeEvening(){
  camera('label','看板近景',[-.55,-5.2,2.75],[-2.795,-5.2,2.85],[-1.3,-5.2,1.65]);
  camera('food','商品近景',[-6.1,-5.1,1.5],[-7.15,-4.9,1.09],[-5.8,-5.1,1.65]);
  camera('archive','貸出窓',[12.1,-3.2,1.65],[16,-4,1.35],[12.1,-3.2,1.65]);
- return {schema:1,version:5,concept:'evening',title:evening.name,palette:{sky:'#718895',fog:'#9ba5a4'},atmosphere:evening,walkBounds:{x:23.5,minY:-20.5,maxY:16.5},views,objects};
+ return {schema:1,version:6,concept:'evening',title:evening.name,palette:{sky:'#718895',fog:'#9ba5a4'},atmosphere:evening,walkBounds:{x:23.5,minY:-20.5,maxY:16.5},views,objects};
 }

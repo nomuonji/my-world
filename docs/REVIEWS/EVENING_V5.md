@@ -5,3 +5,8 @@ The 60 catalog IDs are represented by geometry or graphic surfaces; this is cove
 Implementation deviations: the shop signs are positioned on the street-facing side of the header to prevent occlusion. The kitchen window is an open pass without transparent glazing; mirror and puddle use colored proxies, not physical reflections. Furniture uses primitive forms and articulated static figures, not production-quality characters. The game has a browser-triggered ball animation; crank rotation and score state are not implemented. Only one time-of-day activity arrangement is modeled; time controls change lighting, not resident schedules. Upper volumes are exterior-only; ground route is the supported navigation scope. The sign and printed wrappers are original vector drafts, not approved final art. Compare the actual screenshots against the specification before promoting any item to finished.
 
 Local deterministic checks of actual navigation: 11 viewpoints reachable, 6152 half-metre cells. CI and public deployment verification are separate.
+
+## V6 iteration
+- V5 Blender CI failure: executable cairosvg missing despite installed Python module. Changed to system Python module, verified rasterization step succeeds on ubuntu-24.04.
+- Added actual hollow vessel mesh profiles, glass partitions, distinct material properties, local task lighting, visual receiving lot continuity, serious rehearsal costume and microphone, working crank and score. These are design-directed improvements, pending actual screenshot and owner review.
+- Previous V5 browser startup failure came from the pre-XML-fix revision. New browser diagnostics save the failure screen and error text rather than reporting only a timeout. No aesthetic pass inferred from automated tests.
