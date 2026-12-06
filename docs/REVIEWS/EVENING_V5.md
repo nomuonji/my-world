@@ -10,3 +10,5 @@ Local deterministic checks of actual navigation: 11 viewpoints reachable, 6152 h
 - V5 Blender CI failure: executable cairosvg missing despite installed Python module. Changed to system Python module, verified rasterization step succeeds on ubuntu-24.04.
 - Added actual hollow vessel mesh profiles, glass partitions, distinct material properties, local task lighting, visual receiving lot continuity, serious rehearsal costume and microphone, working crank and score. These are design-directed improvements, pending actual screenshot and owner review.
 - Previous V5 browser startup failure came from the pre-XML-fix revision. New browser diagnostics save the failure screen and error text rather than reporting only a timeout. No aesthetic pass inferred from automated tests.
+
+- V5 post-rasterization failure: distro Blender 4.0.2 lacks OpenImageDenoiser. The .blend and .glb were generated successfully before render. The build now prefers the previously working Ubuntu runner and explicitly retries without denoising on this specific failure. New integrated district is tested before historical scenes and uploaded before legacy Blender builds.

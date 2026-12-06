@@ -92,8 +92,17 @@ scene.render.resolution_x=1280 if concept=="baseline" else 960;scene.render.reso
 scene.render.image_settings.file_format="PNG";scene.render.filepath=str(out/"district-01.png")
 bpy.ops.wm.save_as_mainfile(filepath=str(out/"district-01.blend"))
 bpy.ops.export_scene.gltf(filepath=str(out/"district-01.glb"),export_format="GLB",export_cameras=False,export_lights=False)
-bpy.ops.render.render(write_still=True)
+def render():
+    try:
+        bpy.ops.render.render(write_still=True)
+    except RuntimeError as exc:
+        if "OpenImageDenoiser" not in str(exc):raise
+        print("OIDN unavailable: retry with denoising disabled")
+        scene.cycles.use_denoising=False
+        scene.cycles.samples=max(24,scene.cycles.samples)
+        bpy.ops.render.render(write_still=True)
+render()
 for name in (("study","forum","market","repair","game","label","food") if concept=="evening" else ("study","forum")):
     scene.camera=bpy.data.objects[name]
     scene.render.filepath=str(out/(name+".png"))
-    bpy.ops.render.render(write_still=True)
+    render()

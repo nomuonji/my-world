@@ -16,7 +16,7 @@ permissions:
   contents: read
 jobs:
   build:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -48,6 +48,11 @@ jobs:
           PY
       - name: Generate integrated district
         run: MY_WORLD_CONCEPT=evening blender --background --python-exit-code 1 --python blender/build_world.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evening-preview
+          path: dist/evening/
       - name: Generate editable model and render
         run: blender --background --python-exit-code 1 --python blender/build_world.py
       - name: Build comparative concepts
