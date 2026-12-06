@@ -5,6 +5,7 @@ on:
     paths:
       - index.html
       - viewer.js
+      - navigation.mjs
       - world.json
       - scenes/**
       - .github/workflows/pages-verify.yml
@@ -22,7 +23,7 @@ jobs:
           python3 - <<'PY'
           import pathlib, urllib.request, hashlib, time
           base="https://nomuonji.github.io/my-world/"
-          files=["index.html","viewer.js","world.json","scenes/concepts.mjs","scenes/polish.mjs"]
+          files=["index.html","viewer.js","world.json","scenes/concepts.mjs","scenes/polish.mjs","navigation.mjs"]
           for attempt in range(12):
               bad=[]
               for path in files:
@@ -35,7 +36,7 @@ jobs:
                   except Exception as e:
                       bad.append(path+" "+str(e))
               if not bad:
-                  print("Public Pages serves all five committed assets byte-for-byte")
+                  print("Public Pages serves all committed assets byte-for-byte")
                   break
               print("Attempt",attempt+1,bad,flush=True)
               if attempt==11:raise SystemExit("Public Pages not verified")

@@ -4,10 +4,10 @@ on:
     paths:
       - world.json
       - scenes/**
-      - viewer.js
-      - index.html
       - blender/**
-      - tests/**
+      - tests/check_world.py
+      - tests/compare_world.py
+      - tests/concepts.mjs
       - .github/workflows/build-world.yml
   workflow_dispatch:
 permissions:
