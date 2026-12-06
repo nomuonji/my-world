@@ -22,7 +22,7 @@ jobs:
         run: |
           cp world.json /tmp/world-original.json
           node scenes/build.mjs
-          cmp world.json /tmp/world-original.json
+          python3 tests/compare_world.py /tmp/world-original.json world.json
           python3 tests/check_world.py
           node --input-type=module --check < viewer.js
           python3 -m py_compile blender/build_world.py
