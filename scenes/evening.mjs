@@ -137,7 +137,7 @@ export function makeEvening(){
  B('P07','Study roof',0,-16.5,3.28,10.3,5.1,.16,P.steel);for(let j=0;j<5;j++)B('M02','Study rafter',-4+j*2,-16.5,3.12,.14,5.1,.17,P.darkwood);
  for(let s of [-1,1]){B('M08','Window side frame',s*2.9,-13.15,1.5,.12,.13,3,P.wood);B('M08','Window low sill',s*3.85,-13.15,.5,1.75,.18,.13,P.wood)}
  table('M05',0,-15.6,1.4,.7,.72);chair(0,-16.36,0,'M05');graphic('M06','Open notebook',-.23,-15.65,.725,.24,.32,'notebook',flat);beam('M06','Pencil',[-.41,-15.82,.735],[-.22,-15.79,.735],.006,P.red);
- C('M07','Reading lamp base',.49,-15.42,.87,.085,.055,P.steel);beam('M07','Lamp joint',[.49,-15.42,.90],[.49,-15.42,1.25],.022,P.steel);beam('M07','Lamp arm',[.49,-15.42,1.25],[.26,-15.42,1.32],.021,P.steel);C('M07','Lamp shade',.26,-15.42,1.33,.115,.07,P.cream);S('M07','Lamp diffuser',.26,-15.42,1.28,.07,.07,.035,'#ffdda4',{emission:1.6});
+ C('M07','Reading lamp base',.49,-15.42,.7475,.085,.055,P.steel);beam('M07','Lamp joint',[.49,-15.42,.775],[.49,-15.42,1.25],.022,P.steel);beam('M07','Lamp arm',[.49,-15.42,1.25],[.26,-15.42,1.32],.021,P.steel);C('M07','Lamp shade',.26,-15.42,1.33,.115,.07,P.cream);S('M07','Lamp diffuser',.26,-15.42,1.28,.07,.07,.035,'#ffdda4',{emission:1.6});
  for(const s of [-1,1])for(let j=0;j<4;j++){B('M03','Study bookshelf',s*3,-18.5,.45+j*.5,2.6,.42,.075,P.wood);for(let k=0;k<12;k++){const h=.22+rand()*.16;B('M03','Study book',s*3-1.1+k*.19,-18.47,.49+j*.5+h/2,.16,.28,h,[P.cream,P.green,P.red,P.blue][k%4])}}
  // A figure writing at a side table, not occupying the user's initial chair.
  table('M05',-3,-16.2,1,.55,.8);chair(-3,-16.8,0,'M05');person('H08',-3,-16.8,{seat:true,coat:'#827966',reach:s=>[-3+s*.15,-16.25,.86]});
