@@ -12,6 +12,10 @@ Three alternative **3D prototypes**, each with its own geometry and atmosphere: 
 
 Generate matching Blender scene input: `node scenes/export-concepts.mjs`. Then run `MY_WORLD_CONCEPT=nature blender --background --python-exit-code 1 --python blender/build_world.py` (repeat for festival/memory). CI exports and renders each concept; browser CI captures actual views. V4 replaces the rectangular concept islands with shared terrain meshes and refines street surfaces, roof silhouettes, everyday objects and study framing. The visual studies are deliberately stylized, not final art or social simulations.
 
+## New design contract (2026-12-07)
+
+The earlier prototypes are retained for comparison, not treated as the visual direction. Read [integrated world design](docs/WORLD_DESIGN.md) and [detailed object catalog](docs/DETAIL_CATALOG.md) before changing geometry. They define concrete fictional scenes, building sections, props, commercial graphics, human poses and close-up acceptance. The redesign is specified but not yet implemented.
+
 ## Quality and acceptance
 
 Before any further expansion, use [the quality checklist](docs/QUALITY_CHECKLIST.md) as the single acceptance contract. Prioritize actual rendered quality and time spent contemplating the world, not geometry counts or feature counts. Record evidence and unresolved issues with the relevant change; do not claim completion from CI alone.
