@@ -27,3 +27,5 @@ V9 Pages verification passed (47673171476). Browser run 47673171330 reached read
 
 ## V10 architectural finish
 V8 actual browser run 47672820309 succeeded; the contact sheet still shows a generic blocky streetscape. Instead of adding unrelated props, V10 develops a reusable freight gantry, suspended practical lamps, real curved patched fabric panels, timber window depth and repair joints, and study rain chain. The older framework and living additions are simultaneously visible. Navigation and the ten sightline probes were checked in the generated geometry. Aesthetic acceptance is not inferred from these checks.
+
+- Browser run 47674047795 captured all eleven V9 desktop views but failed the movement assertion with the previous game camera coordinates. The test now waits for the rendered viewpoint and mode, and holds a real keyboard/touch input until horizontal displacement is measured, rather than sampling an arbitrary 700 ms window. This retains the movement acceptance condition and adds a real sustained touch test.
