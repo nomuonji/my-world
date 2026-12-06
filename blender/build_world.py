@@ -28,10 +28,12 @@ for o in data["objects"]:
     if kind=="box": bpy.ops.mesh.primitive_cube_add(size=1,location=pos)
     elif kind=="cylinder": bpy.ops.mesh.primitive_cylinder_add(vertices=24,radius=1,depth=1,location=pos)
     elif kind=="sphere": bpy.ops.mesh.primitive_uv_sphere_add(segments=16,ring_count=12,radius=1,location=pos)
+    elif kind=="cone": bpy.ops.mesh.primitive_cone_add(vertices=24,radius1=1,radius2=0,depth=1,location=pos)
     elif kind=="torus": bpy.ops.mesh.primitive_torus_add(major_segments=96,minor_segments=8,major_radius=a,minor_radius=b,location=pos)
     else: raise ValueError(kind)
     obj=bpy.context.object;obj.name=o["name"]
     if kind!="torus": obj.scale=(a,b,c)
+    obj.rotation_euler=tuple(o.get("rot",[0,0,0]))
     obj.data.materials.append(mat(o))
     if kind in ("sphere","torus"):
         for p in obj.data.polygons:p.use_smooth=True
@@ -50,9 +52,13 @@ for v in data["views"]:
     cam.rotation_euler=(Vector(v["target"])-cam.location).to_track_quat("-Z","Y").to_euler()
     if v["id"]=="overlook":scene.camera=cam
 # CPU Cycles works on hosted headless runners without a GPU or display.
-scene.render.engine="CYCLES";scene.cycles.device="CPU";scene.cycles.samples=16;scene.cycles.use_denoising=True
+scene.render.engine="CYCLES";scene.cycles.device="CPU";scene.cycles.samples=24;scene.cycles.use_denoising=True
 scene.render.resolution_x=1280;scene.render.resolution_y=800;scene.render.resolution_percentage=100
 scene.render.image_settings.file_format="PNG";scene.render.filepath=str(out/"district-01.png")
 bpy.ops.wm.save_as_mainfile(filepath=str(out/"district-01.blend"))
 bpy.ops.export_scene.gltf(filepath=str(out/"district-01.glb"),export_format="GLB",export_cameras=False,export_lights=False)
 bpy.ops.render.render(write_still=True)
+for name in ("study","forum"):
+    scene.camera=bpy.data.objects[name]
+    scene.render.filepath=str(out/(name+".png"))
+    bpy.ops.render.render(write_still=True)

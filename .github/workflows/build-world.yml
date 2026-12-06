@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - world.json
+      - scenes/**
       - viewer.js
       - index.html
       - blender/**
@@ -19,6 +20,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate shared scene
         run: |
+          cp world.json /tmp/world-original.json
+          node scenes/build.mjs
+          cmp world.json /tmp/world-original.json
           python3 tests/check_world.py
           node --input-type=module --check < viewer.js
           python3 -m py_compile blender/build_world.py

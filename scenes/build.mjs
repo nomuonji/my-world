@@ -1,0 +1,1 @@
+import fs from 'node:fs';import {enrich} from './enrich.mjs';const base=JSON.parse(fs.readFileSync(new URL('./base-v1.json',import.meta.url)));fs.writeFileSync(new URL('../world.json',import.meta.url),JSON.stringify(enrich(base))+'\n');
