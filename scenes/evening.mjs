@@ -1,0 +1,156 @@
+// District 01: an integrated evening, not a theme park. Z up, metres.
+export const evening={id:'evening',name:'夕食通り · 統合試作',summary:'食べる、働く、直す、遊ぶ、考える。ひとつの生活圏。',sky:[0x718895,0xd4c8b3],fog:0x9ba5a4,sun:0xffe0b2,water:0x819a95};
+export function makeEvening(){
+ const objects=[],views=[];let seed=752;const rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+ const P={steel:'#424947',lime:'#c9c2ad',brick:'#90644f',wood:'#a47c4c',darkwood:'#69503c',cream:'#e7d5ae',red:'#a73632',green:'#3e6658',blue:'#4e7585',stone:'#aaa69a',metal:'#919b99',dark:'#303c3b'};
+ const add=(id,kind,name,pos,size,color,e={})=>objects.push({catalog:id,kind,name,pos,size,color,...e});
+ const B=(i,n,x,y,z,a,b,c,col,e={})=>add(i,'box',n,[x,y,z],[a,b,c],col,e);
+ const C=(i,n,x,y,z,r,h,col,e={})=>add(i,'cylinder',n,[x,y,z],[r,r,h],col,e);
+ const S=(i,n,x,y,z,a,b,c,col,e={})=>add(i,'sphere',n,[x,y,z],[a,b,c],col,e);
+ const T=(i,n,x,y,z,r,t,col,e={})=>add(i,'torus',n,[x,y,z],[r,t,0],col,e);
+ const beam=(i,n,a,b,r,col,e={})=>{const dx=b[0]-a[0],dy=b[1]-a[1],dz=b[2]-a[2],l=Math.hypot(dx,dy,dz);C(i,n,(a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2,r,l,col,{rot:[0,Math.acos(dz/l),Math.atan2(dy,dx)],...e})};
+ const solid={solid:true};
+ // A graphic is a real textured surface; local plane XY, normal +Z.
+ const graphic=(i,n,x,y,z,w,h,key,rotation)=>add(i,'graphic',n,[x,y,z],[w,h,.002],P.cream,{graphic:key,rot:rotation});
+ const frontE=[Math.PI/2,0,Math.PI/2],frontW=[Math.PI/2,0,-Math.PI/2],frontS=[Math.PI/2,0,0],flat=[0,0,0];
+ const camera=(id,title,eye,target,walk)=>views.push({id,title,description:'',eye,target,walk});
+ // Continuous ground with material zones and a northern canal, not a decorative island.
+ B('P00','Ground',0,-2,-.27,48,38,.54,P.stone);
+ B('P09','Canal water',0,18.5,-.5,96,5,.08,'#587c80',{surface:'water'});
+ B('P09','Opposite shore',0,26,-.3,96,10,.6,'#777f72');
+ for(let j=0;j<18;j++)for(let i=0;i<16;i++){const x=-4.5+i*.6,y=-12+j*1.55;B('L05','Paving slab',x,y,.015,.58,1.52,.03,['#b3afa1','#aaa99e','#bdb8a9'][(i+j)%3])}
+ for(let j=0;j<25;j++){let x=-23+j*1.9;B('L05','Quay paving',x,15.6,.025,1.87,2.1,.05,['#a6a89a','#b6b1a4'][j%2]);}
+ // Distant hills shaped as continuous terrain rather than giant geometric rocks.
+ const vertices=[],faces=[],colors=[],N=51;
+ for(let j=0;j<N;j++)for(let i=0;i<N;i++){const x=-100+i*4,y=28+j*3,z=(Math.sin(x*.052+y*.025)*.5+.5)*Math.exp(-((y-80)**2)/1400)*23+Math.max(0,Math.cos(x*.09))*7*Math.sin(j*Math.PI/50);vertices.push([x,y,z]);colors.push(z>15?[.49,.55,.53]:[.38,.46,.40]);}
+ for(let j=0;j<N-1;j++)for(let i=0;i<N-1;i++){const a=j*N+i;faces.push([a,a+1,a+N+1],[a,a+N+1,a+N])}
+ add('P09','mesh','Watershed',[0,0,0],[1,1,1],P.green,{vertices,faces,colors});
+ function column(x,y,h=3.3){B('M01','Old column',x,y,h/2,.28,.28,h,P.steel,solid);B('M01','Repainted base',x,y,.13,.32,.32,.26,'#626c65');B('M02','Splice plate',x,y-.151,h-.34,.22,.025,.35,P.metal);for(let s of [-1,1])for(let t of [-1,1])C('M02','Splice bolt',x+s*.065,y-.17,h-.34+t*.1,.026,.035,P.dark,{rot:[Math.PI/2,0,0]})}
+ function shell(id,x,y,w,d,opening,roof){const x0=x-w/2,x1=x+w/2,y0=y-d/2,y1=y+d/2;const h=3.3;
+  B(id,'Interior floor',x,y,.035,w,d,.07,'#b6b1a3');for(const xx of [x0+.15,x1-.15])for(const yy of [y0+.15,y1-.15])column(xx,yy,h);
+  const wall=(n,xx,yy,a,b)=>B(id,n,xx,yy,h/2,a,b,h,P.brick,solid);
+  if(opening!=='east')wall('West-facing side',x1-.15,y,.3,d);if(opening!=='west')wall('East-facing side',x0+.15,y,.3,d);if(opening!=='north')wall('South rear',x,y0+.15,w,.3);if(opening!=='south')wall('North rear',x,y1-.15,w,.3);
+  B(id,'Roof membrane',x,y,h+.16,w+.45,d+.45,.32,roof);
+  for(let j=0;j<Math.ceil(d/1.5);j++)B('M02','Exposed timber joist',x,y0+.5+j*1.5,h-.12,w,.13,.24,P.darkwood);
+  // Lintel at the open front, but no invisible collision across the entrance.
+  if(opening==='east'||opening==='west'){const xx=opening==='east'?x1:x0;B(id,'Open facade header',xx,y,2.96,.28,d,.6,P.lime)}
+  if(opening==='north'||opening==='south'){const yy=opening==='north'?y1:y0;B(id,'Open facade header',x,yy,2.96,w,.28,.6,P.lime)}
+  // Non-walkable upper silhouette with visibly newer cladding.
+  const bx=x+(opening==='west'?1:-1)*w*.22;
+  B(id,'Reused upper volume',bx,y,4.38,w*.5,d*.85,1.9,P.lime);
+  B(id,'Upper roof',bx,y,5.4,w*.5+.3,d*.85+.3,.18,roof);
+  for(let j=0;j<Math.floor(d/1.5);j++){const yy=y-d*.36+j*1.5;B(id,'Upper window',opening==='east'?bx+w*.25+.012:bx-w*.25-.012,yy,4.4,.035,.8,.75,P.blue,{emission:.12});}
+ }
+ function table(id,x,y,w,d,h=.74){for(let i=0;i<4;i++)B(id,'Joined tabletop',x-w/2+(i+.5)*w/4,y,h-.04,w/4-.009,d,.08,i===2?'#b28d62':P.wood);for(let a of [-1,1])for(let b of [-1,1])B(id,'Table leg',x+a*(w/2-.18),y+b*(d/2-.15),(h-.08)/2,.10,.10,h-.08,P.steel);B(id,'Table collision',x,y,h-.04,w,d,.08,P.wood,solid)}
+ function chair(x,y,a=0,id='T02'){const f=(u,v)=>[x+u*Math.cos(a)-v*Math.sin(a),y+u*Math.sin(a)+v*Math.cos(a)];B(id,'Seat',x,y,.44,.43,.45,.075,P.wood,{solid:true,rot:[0,0,a]});for(let u of [-.16,.16])for(let v of [-.16,.16]){const p=f(u,v);B(id,'Chair leg',...p,.2,.05,.05,.4,u<0?P.steel:P.darkwood)}const p=f(0,-.19);B(id,'Chair back',...p,.69,.43,.07,.26,P.wood,{rot:[0,0,a]})}
+ function plate(x,y,z){C('T03','Plate',x,y,z+.012,.12,.024,P.cream);T('T03','Green glazed rim',x,y,z+.023,.104,.006,P.green);C('T03','Maker mark',x,y,z+.026,.018,.001,P.red)}
+ function burger(x,y,z){S('F09','Bottom bun',x,y,z+.019,.06,.06,.021,'#c58b42');C('F09','Cooked filling',x,y,z+.039,.058,.022,'#67432e');C('F09','Greens',x,y,z+.053,.065,.009,'#66824b');S('F09','Upper bun',x,y,z+.075,.062,.062,.032,'#e4ab58');for(let k=0;k<7;k++){const a=k*2.4;S('F09','Sesame',x+Math.cos(a)*.034,y+Math.sin(a)*.034,z+.101,.004,.002,.0015,P.cream)}}
+ function cup(x,y,z,id='T04'){C(id,'Cup body',x,y,z+.052,.041,.104,'#7b9e98');C(id,'Cup liquid',x,y,z+.101,.034,.002,'#b7b18c');T(id,'Cup rim',x,y,z+.104,.039,.003,P.cream)}
+ function crate(x,y,z=.0){for(let s of [-1,1]){B('F11','Crate side',x+s*.26,y,z+.14,.025,.35,.28,P.wood);B('F11','Crate end',x,y+s*.16,z+.14,.55,.025,.28,P.wood)}B('F11','Crate floor',x,y,z+.018,.55,.35,.036,P.darkwood);for(let j=0;j<5;j++)S('F11','Produce',x-.18+j*.09,y,z+.15,.04,.05,.05,['#d2a350','#708451'][j%2]);}
+ function lamp(x,y,h=2.9,id='L08'){C(id,'Lamp pole',x,y,h/2,.055,h,P.steel,solid);S(id,'Milk glass',x,y,h-.12,.115,.115,.15,'#ffe1ad',{emission:1.4,glow:true});C(id,'Shade',x,y,h+.04,.20,.05,P.steel)}
+ // Articulated stylized figures: actual seated/standing pose and hand targets.
+ function person(id,x,y,{angle=0,seat=false,coat=P.blue,skin='#bf9577',reach,apron=false,scale=1}={}){const tr=(u,v,z)=>[x+(u*Math.cos(angle)-v*Math.sin(angle))*scale,y+(u*Math.sin(angle)+v*Math.cos(angle))*scale,z*scale];const hip=seat?.53:.86,shoulder=hip+.43;
+  const e=(n,u,v,z,a,b,c,col)=>{const p=tr(u,v,z);S(id,n,...p,a*scale,b*scale,c*scale,col,{rot:[0,0,angle]})};
+  e('Pelvis',0,0,hip,.16,.11,.12,coat);e('Torso',0,0,hip+.24,.19,.115,.27,coat);e('Neck',0,0,shoulder+.09,.065,.065,.075,skin);e('Head',0,0,shoulder+.23,.108,.095,.135,skin);e('Hair',0,-.018,shoulder+.30,.111,.094,.075,'#393430');e('Nose',0,.094,shoulder+.22,.024,.028,.029,skin);
+  for(const s of [-1,1]){const knee=tr(s*.105,seat?.33:.04,seat?.43:.46),foot=tr(s*.105,seat?.38:.10,.055);beam(id,'Thigh',tr(s*.09,0,hip),knee,.08*scale,P.dark);beam(id,'Shin',knee,foot,.062*scale,P.dark);e('Shoe',s*.105,seat?.43:.16,.055,.075,.13,.055,'#453c35');const hand=reach?reach(s,tr):tr(s*.24,seat?.39:.12,seat?.78:hip-.03);beam(id,'Upper sleeve',tr(s*.18,0,shoulder),tr(s*.25,.10,shoulder-.23),.068*scale,coat);beam(id,'Forearm',tr(s*.25,.10,shoulder-.23),hand,.048*scale,skin);S(id,'Hand',...hand,.048*scale,.066*scale,.038*scale,skin)}
+  if(apron){const p=tr(0,.119,hip+.03);B('F12','Apron cloth',...p,.28*scale,.018,.48*scale,P.cream,{rot:[0,0,angle]});const q=tr(.07,.135,hip-.02);B('F12','Apron pocket',...q,.11*scale,.025,.13*scale,P.red,{rot:[0,0,angle]})}
+ }
+ // P01: open shop on the eastern side. Ordinary commercial appeal and production in one view.
+ shell('P01',-8,-3,10,10,'east',P.red);
+ B('F01','Enamel sign support',-3.08,-5.2,2.85,.055,2.2,.85,P.cream);graphic('F01','House Burger sign',-3.045,-5.2,2.85,2.2,.85,'burger',frontE);
+ for(let s of [-1,1])for(let t of [-1,1])C('F01','Sign bolt',-3.035,-5.2+s*1.01,2.85+t*.34,.023,.025,P.steel,{rot:[0,Math.PI/2,0]});
+ beam('F02','Hanging bracket',[-3,-7.5,3.1],[-2.3,-7.5,3.1],.035,P.steel);B('F02','Hanging sign body',-2.55,-7.5,2.7,.48,.055,.58,P.cream);graphic('F02','Hanging sign',-2.55,-7.534,2.7,.48,.58,'burger',frontS);
+ B('F06','Counter tiled body',-7.2,-3.9,.49,.7,3.8,.98,'#d0c6ab',solid);B('F06','Counter wood top',-7.2,-3.9,1.02,.78,3.9,.09,P.wood);
+ for(let j=0;j<15;j++)B('F06','Tile grout',-6.844,-5.75+j*.25,.49,.004,.008,.87,'#a69c88');
+ graphic('F05','Menu board',-6.8,-5.5,1.75,.9,.65,'menu',frontE);B('F05','Menu frame',-6.84,-5.5,1.75,.05,.98,.73,P.darkwood);
+ for(let j=0;j<3;j++){const y=-4.9+j*.65;graphic('F03','Printed wrap',-7.15,y,1.068,.32,.32,'wrap',flat);burger(-7.15,y,1.07);B('F04','Takeaway box',-7.15,y+.29,1.105,.15,.15,.075,P.cream);graphic('F04','Printed lid',-7.15,y+.29,1.144,.14,.14,'burger',flat)}
+ // Low partition and open kitchen pass, physically accessible behind the counter.
+ B('F07','Kitchen partition sill',-9.1,-4,.48,.15,2.8,.96,P.lime,solid);for(let j=0;j<3;j++)B('F07','Kitchen window frame',-9.1,-5.4+j*1.4,1.6,.08,.055,1.3,P.steel);B('F07','Window header',-9.1,-4,2.26,.12,2.8,.09,P.steel);
+ table('F08',-10.7,-4,.75,2.1,.9);B('F08','Cutting board',-10.7,-4,.925,.3,.45,.05,P.darkwood);C('F08','Pot',-10.7,-3.4,1.01,.16,.22,P.metal);C('F08','Wash basin',-10.7,-4.7,.94,.22,.12,P.metal);
+ for(let j=0;j<3;j++)crate(-11.6,-6.5+j*.5,.07);
+ person('H02',-8.15,-4,{angle:-Math.PI/2,coat:'#d5c8aa',apron:true,reach:s=>[-7.59,-4+s*.14,1.08]});
+ person('H02',-10.1,-4,{angle:Math.PI/2,coat:'#7d8a7a',apron:true,reach:s=>[-10.48,-4+s*.14,.95]});
+ person('H01',-5.9,-3.8,{angle:Math.PI/2,coat:P.blue,reach:s=>[-6.25,-3.8+s*.12,1.03]});
+ for(let j=0;j<2;j++){B('F10','Return shelf',-4.1,-.6, .55+j*.49,1.6,.45,.07,P.wood,solid);for(let k=0;k<3;k++)plate(-4.65+k*.36,-.6,.60+j*.49)}
+ for(const y of [-6,-2,1]){C('L08','Shop pendant',-6.1,y,2.67,.22,.10,P.red);S('L08','Pendant diffuser',-6.1,y,2.59,.13,.13,.07,'#ffda97',{emission:1.7,glow:true})}
+ // P03: shared tables, one meal in progress and room to walk away.
+ for(const x of [-3.4,3.5]){table('T01',x,6,.95,4.2);for(let j=0;j<3;j++)for(const s of [-1,1]){const y=4.65+j*1.35;chair(x+s*.82,y,s>0?Math.PI/2:-Math.PI/2);plate(x+s*.23,y,.74);if(j!==2)burger(x+s*.23,y,.765);cup(x+s*.25,y+.28,.74);if(j===0)person('H01',x+s*.82,y,{seat:true,angle:s>0?Math.PI/2:-Math.PI/2,coat:s>0?P.red:P.green,reach:t=>[x+s*.32,y+t*.12,.85]})}
+ B('T05','Condiment tray',x,6,.76,.18,.24,.04,P.darkwood);for(let s of [-1,1])C('T05','Condiment bottle',x,6+s*.06,.84,.027,.13,s>0?P.red:P.green);
+ B('T08','Folded cloth',x,7.95,.75,.24,.18,.018,P.cream);C('T07','Lamp base',x,6.9,.77,.07,.06,P.steel);S('T07','Table light',x,6.9,.91,.075,.075,.11,'#ffe6b8',{emission:1.2});
+ for(let s of [-1,1])for(let t of [-1,1])column(x+s*1.25,6+t*2.5,2.85);
+ for(let j=0;j<8;j++)B('T06','Sewn awning strip',x-1.35+j*.38,6,2.91+Math.cos(j*Math.PI/7)*.13,.39,5.2,.035,j%2?P.cream:'#b7b295',{rot:[0,.06,0]});
+ }
+ // P02: real open repair shop, the product is a repair rather than a new purchase.
+ shell('P02',8.5,-3.5,9,9,'west',P.green);
+ B('R01','Repair sign body',4.03,-5.1,2.85,.055,1.4,.48,P.lime);graphic('R01','Repair sign',3.994,-5.1,2.85,1.4,.48,'repair',frontW);
+ table('R02',7.7,-4,.7,1.8,.88);B('R02','Vise base',7.7,-4.72,.94,.19,.17,.12,P.steel);
+ for(let j=0;j<2;j++){const y=-3.8+j*.38;S('R03','Leather upper',7.7,y,.95,.14,.055,.07,'#654d3e');B('R03','Replaced sole',7.7,y,.895,.28,.11,.025,j?P.dark:'#a47c4c');}
+ for(let j=0;j<6;j++){C('R05','Thread spool',7.85,-4.65+j*.12,.92,.023,.07,[P.red,P.blue,P.green,P.cream][j%4])}
+ B('R06','Tool board',10.5,-4.9,1.65,1.2,.07,.8,P.wood);for(let j=0;j<5;j++){beam('R06','Tool handle',[10.05+j*.21,-4.85,1.4],[10.05+j*.21,-4.85,1.75],.024,P.steel)}
+ graphic('R07','Repair quote',7.62,-3.45,.932,.18,.12,'quote',flat);
+ // Garment with sleeves, patch, hem and actual support.
+ beam('R04','Garment rail',[10,-5.7,1.75],[10,-4.3,1.75],.035,P.steel);for(let s of [-1,1])beam('R04','Rail leg',[10,-5+s*.7,0],[10,-5+s*.7,1.75],.035,P.steel);
+ B('R04','Stage coat body',10,-5,1.13,.08,.52,.94,'#365b83');for(let s of [-1,1])beam('R04','Coat sleeve',[10,-5+s*.25,1.5],[10,-5+s*.47,1.0],.105,'#365b83');
+ B('R04','Vermilion repair patch',9.948,-4.86,1.04,.018,.18,.23,'#bb6145');for(let j=0;j<5;j++)B('R04','Patch stitches',9.934,-4.94+j*.04,1.15,.009,.012,.025,P.cream);
+ B('R08','Mirror frame',11.7,-5.8, .9,.07,.65,1.7,P.darkwood,solid);B('R08','Mirror proxy',11.655,-5.8,.9,.015,.55,1.6,'#a5bbb8');
+ person('H04',8.35,-4,{angle:Math.PI/2,coat:P.green,reach:s=>[8.0,-4+s*.19,.99]});person('H04',6.9,-4,{angle:-Math.PI/2,coat:'#bd9c66',reach:s=>[7.28,-4+s*.2,.99]});
+ // P04: real rehearsal, not a monumental theatre.
+ B('C01','Stage deck',14,8,.125,5,3.5,.25,P.wood);for(let j=0;j<10;j++)B('C01','Floor seam',11.75+j*.5,8,.251,.012,3.45,.005,P.darkwood);
+ B('C01','Rehearsal back screen',16.55,8,1.5,.12,3.8,3,P.blue,solid);
+ for(let s of [-1,1])column(16.4,8+s*1.8,3.4);
+ B('C01','Rehearsal roof',14.3,8,3.55,5.5,4,.14,P.steel);
+ B('C01','Ramp',11.18,8,.125, .7,1.5,.25,P.wood);
+ for(let y of [7.3,8.7]){C('C03','Music stand pole',13.4,y,.8,.035,1.1,P.steel);B('C03','Music rest',13.4,y,1.38,.08,.5,.35,P.steel,{rot:[0,.4,0]});graphic('C03','Original practice sheet',13.34,y,1.38,.42,.28,'music',frontW)}
+ C('C04','Drum',14,8.7,.72,.16,.42,P.wood);C('C04','Drum skin',14,8.7,.94,.165,.025,P.cream);for(let j=0;j<8;j++){const a=j*Math.PI/4;beam('C04','Tension cord',[14+.158*Math.cos(a),8.7+.158*Math.sin(a),.52],[14+.158*Math.cos(a+.3),8.7+.158*Math.sin(a+.3),.93],.009,P.cream)}
+ person('H05',14.1,7.3,{angle:Math.PI/2,coat:P.red,reach:s=>[13.72,7.3+s*.12,1.22]});
+ person('H05',14.45,8.7,{angle:Math.PI/2,coat:P.blue,reach:s=>[14,8.7+s*.12,.98]});
+ for(let y of [6.7,9.4]){B('C07','Observer bench',9.3,y,.43,.42,1.6,.10,P.wood,solid);for(let s of [-1,1])B('C07','Bench leg',9.3,y+s*.55,.2,.27,.1,.4,P.steel)}
+ person('H05',9.3,6.7,{seat:true,angle:-Math.PI/2,coat:'#b7a17b'});
+ beam('C02','Costume rack',[15,10.2,1.6],[16.4,10.2,1.6],.035,P.steel);for(let x of [15,16.4])beam('C02','Rack leg',[x,10.2,.25],[x,10.2,1.6],.035,P.steel);for(let j=0;j<3;j++)B('C02','Hanging fabric',15.2+j*.45,10.2,1.1,.28,.08,.75,[P.red,P.green,P.cream][j]);
+ // P06: hand-cranked game, balls and rail; interaction is added by viewer.
+ table('C05',6.5,12,1.25,.7,.76);B('C05','Game base',6.5,12,.8,1.16,.62,.08,P.green);
+ for(let j=0;j<13;j++){const a=j*Math.PI/12,b=(j+1)*Math.PI/12;beam('C05','Curved rail',[6.5+.48*Math.cos(a),11.87+.22*Math.sin(a),.9],[6.5+.48*Math.cos(b),11.87+.22*Math.sin(b),.9],.018,P.metal)}
+ S('C05','Game ball',6.98,11.87,.925,.045,.045,.045,P.red,{interactive:'gameBall'});beam('C05','Crank shaft',[6.5,11.68,.87],[6.5,11.48,.87],.025,P.steel);beam('C05','Crank handle',[6.5,11.48,.87],[6.61,11.48,.98],.025,P.steel);S('C05','Wood grip',6.61,11.43,.98,.045,.055,.045,P.wood);
+ B('C06','Score housing',6.5,12.23,1.04,.14,.08,.12,P.cream);graphic('C06','Score face',6.5,12.185,1.04,.12,.09,'score',frontS);
+ person('H06',6.5,11.05,{scale:.78,coat:'#c5a34f',reach:s=>[6.5+s*.10,11.43,.98]});
+ person('H06',6.5,12.72,{angle:Math.PI,coat:P.blue,reach:s=>[6.5+s*.2,12.3,.9]});
+ B('C08','Prop repair box',7.4,12.7,.22,.55,.38,.44,P.wood);S('C08','Cloth bird body',7.4,12.7,.53,.18,.11,.12,P.cream);S('C08','Bird head',7.52,12.7,.66,.08,.07,.08,P.cream);S('C08','Bird patch',7.38,12.6,.54,.065,.018,.05,P.red);
+ // P05: supply arriving by water, with actual tools.
+ for(const x of [-17.8,-10.2])for(const y of [10.2,15.8])column(x,y,3.1);B('P05','Loading shelter',-14,13,3.25,8,6,.18,P.steel);
+ for(let j=0;j<6;j++)crate(-16.8+j*.85,14.7,0);
+ B('L01','Cart bed',-12,12,.42,1.25,.65,.12,P.wood,solid);for(let s of [-1,1])C('L01','Cart wheel',-12,12+s*.35,.18,.16,.08,P.steel,{rot:[Math.PI/2,0,0]});for(let s of [-1,1])beam('L01','Cart handle',[-12.6,12+s*.22,.44],[-13,12+s*.22,1],.035,P.steel);beam('L01','Handle grip',[-13,11.78,1],[-13,12.22,1],.04,P.darkwood);crate(-11.8,12,.48);person('H03',-13.45,12,{angle:-Math.PI/2,coat:P.green,reach:s=>[-13,12+s*.19,1]});
+ table('L02',-15,13,.8,.7,.9);B('L02','Scale platform',-15,13,.95,.45,.35,.09,P.metal);B('L02','Scale dial',-15,13.14,1.1,.25,.08,.18,P.cream);graphic('L02','Scale dial face',-15,13.094,1.1,.2,.14,'scale',frontS);
+ // Rainwater pipe ends in the surface drain, not an isolated ornament.
+ for(const x of [-3.18,4.18]){beam('L04','Gutter downpipe',[x,-7.9,.12],[x,-7.9,3.2],.055,'#6c8a7c');beam('L04','Roof gutter',[x,-7.9,3.2],[x,-.4,3.2],.075,'#6c8a7c');for(let j=0;j<3;j++)T('L04','Pipe collar',x,-7.9,.65+j*.95,.06,.01,P.steel)}
+ for(let j=0;j<4;j++)B('L06','Rain puddle',-1.7+j*.32,-9.3+(j%2)*.13,.033,.43,.32,.006,'#879fa1');
+ for(let x=-22;x<23;x+=2){B('L07','Quay rail post',x,16.65,.55,.1,.1,1.1,P.steel,solid);B('L07','Handrail',x+1,16.65,1.08,2.02,.13,.10,P.wood);B('L07','Lower rail',x+1,16.65,.5,2.02,.06,.055,P.steel)}
+ B('L03','Water-level plate',-12,16.97,-.05,.22,.035,1.2,P.dark);graphic('L03','Water-level marks',-12,16.946,-.05,.22,1.2,'watermark',frontS);
+ for(const x of [-8,8])for(const y of [-10,2,15])lamp(x,y);
+ B('C07','Quay bench',3,14.6,.43,1.6,.42,.1,P.wood,solid);person('H07',3,14.6,{seat:true,angle:0,coat:'#9b765e',reach:s=>[3+s*.13,14.84,.78]});cup(3.4,14.6,.49);
+ // P08: reused lending window.
+ shell('P08',17,-4,6,8,'west',P.blue);graphic('M03','Lending window sign',13.98,-4,2.85,1.6,.45,'lend',frontW);
+ for(let j=0;j<4;j++){B('M03','Lending shelf',18,-4,.45+j*.40,.45,1.8,.07,P.wood);for(let k=0;k<8;k++)B('M03','Lent book or tool box',18,-4.75+k*.21,.62+j*.40,.3,.17,.28,[P.red,P.green,P.cream,P.blue][k%4])}
+ table('M04',16,-4,.7,1.2,.8);graphic('M04','Letter',16,-4,.845,.15,.22,'letter',flat);
+ // P07: quiet, open room at the south, looking back toward the lived scene.
+ B('P07','Study floor',0,-16,.06,10,6,.12,P.lime);B('P07','Study rear',0,-18.85,1.6,10,.3,3.2,P.brick,solid);
+ for(const s of [-1,1]){B('P07','Study side',s*4.85,-16,1.6,.3,6,3.2,P.brick,solid);column(s*4.75,-13.2,3.2)}
+ B('P07','Study roof',0,-16.5,3.28,10.3,5.1,.16,P.steel);for(let j=0;j<5;j++)B('M02','Study rafter',-4+j*2,-16.5,3.12,.14,5.1,.17,P.darkwood);
+ for(let s of [-1,1]){B('M08','Window side frame',s*2.9,-13.15,1.5,.12,.13,3,P.wood);B('M08','Window low sill',s*3.85,-13.15,.5,1.75,.18,.13,P.wood)}
+ table('M05',0,-15.6,1.4,.7,.84);chair(0,-16.36,0,'M05');graphic('M06','Open notebook',-.23,-15.65,.89,.24,.32,'notebook',flat);beam('M06','Pencil',[-.41,-15.82,.89],[-.22,-15.79,.89],.006,P.red);
+ C('M07','Reading lamp base',.49,-15.42,.87,.085,.055,P.steel);beam('M07','Lamp joint',[.49,-15.42,.90],[.49,-15.42,1.25],.022,P.steel);beam('M07','Lamp arm',[.49,-15.42,1.25],[.26,-15.42,1.32],.021,P.steel);C('M07','Lamp shade',.26,-15.42,1.33,.115,.07,P.cream);S('M07','Lamp diffuser',.26,-15.42,1.28,.07,.07,.035,'#ffdda4',{emission:1.6});
+ for(const s of [-1,1])for(let j=0;j<4;j++){B('M03','Study bookshelf',s*3,-18.5,.45+j*.5,2.6,.42,.075,P.wood);for(let k=0;k<12;k++){const h=.22+rand()*.16;B('M03','Study book',s*3-1.1+k*.19,-18.47,.49+j*.5+h/2,.16,.28,h,[P.cream,P.green,P.red,P.blue][k%4])}}
+ // A figure writing at a side table, not occupying the user's initial chair.
+ table('M05',-3,-16.2,1,.55,.8);chair(-3,-16.8,0,'M05');person('H08',-3,-16.8,{seat:true,coat:'#827966',reach:s=>[-3+s*.15,-16.25,.86]});
+ camera('study','書斎',[0,-16.35,1.35],[0,7,2.2],[0,-17.25,1.65]);
+ camera('market','食堂',[-.7,-6.1,1.75],[-7.5,-4,1.9],[-.7,-6.1,1.65]);
+ camera('forum','共同食卓',[.1,2.6,1.65],[-3.4,6,1.1],[.1,2.6,1.65]);
+ camera('repair','修理店',[1.2,-5,1.65],[7.7,-4,1.3],[1.2,-5,1.65]);
+ camera('stage','稽古場',[8,3.9,1.65],[14,8,1.6],[8,3.9,1.65]);
+ camera('quay','荷場と水辺',[.1,15,1.65],[-12,12,1.1],[.1,15,1.65]);
+ camera('game','路地の遊具',[5,10.6,1.5],[6.5,12,.85],[5,10.6,1.65]);
+ camera('overlook','街の全景',[30,-34,24],[0,0,2.5],[0,-11,1.65]);
+ camera('label','看板近景',[-1.3,-5.2,2.75],[-3.04,-5.2,2.85],[-1.3,-5.2,1.65]);
+ camera('food','商品近景',[-6.1,-5.1,1.5],[-7.15,-4.9,1.09],[-5.8,-5.1,1.65]);
+ camera('archive','貸出窓',[12.1,-3.2,1.65],[16,-4,1.35],[12.1,-3.2,1.65]);
+ return {schema:1,version:5,concept:'evening',title:evening.name,palette:{sky:'#718895',fog:'#9ba5a4'},atmosphere:evening,walkBounds:{x:23.5,minY:-20.5,maxY:16.5},views,objects};
+}
