@@ -13,3 +13,5 @@ assert(!nav.clear(-7.2,-3.9),'counter collision');assert(!nav.clear(0,18.5),'can
 assert(w.objects.filter(o=>o.finish==='glass').length===2);assert(w.objects.filter(o=>o.kind==='mesh'&&o.catalog==='T03').every(o=>o.vertices.length>300));assert(w.objects.filter(o=>o.interactive==='gameCrank').length===2);assert(w.objects.some(o=>o.name==='Handheld microphone'));assert(w.objects.some(o=>o.name==='Receiving lot card'));
 
 const archive=w.views.find(v=>v.id==='archive');assert(nav.clear(archive.eye[0],archive.eye[1]),'archive camera must not start inside a wall');assert(w.objects.some(o=>o.name==='Freight hull'));assert(w.objects.some(o=>o.name==='Repaired shoe upper'));
+
+assert(w.lights.length===9);assert(w.lights.every(l=>l.pos.length===3&&l.target.length===3&&l.power>0));assert(w.objects.some(o=>o.name==='Dispatch lot card'));assert(w.objects.some(o=>o.name==='Repair seam'));

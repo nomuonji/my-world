@@ -53,34 +53,17 @@ jobs:
         with:
           name: evening-preview
           path: dist/evening/
-      - name: Generate editable model and render
-        run: blender --background --python-exit-code 1 --python blender/build_world.py
-      - name: Build comparative concepts
+      - name: Verify integrated outputs
         run: |
-          for concept in nature festival memory; do
-            MY_WORLD_CONCEPT=$concept blender --background --python-exit-code 1 --python blender/build_world.py
-          done
-      - name: Verify actual outputs
-        run: |
-          test -s dist/evening/district-01.blend
-          test -s dist/evening/district-01.glb
-          test -s dist/evening/label.png
-          test -s dist/evening/food.png
-          test -s dist/district-01.blend
-          test -s dist/district-01.glb
-          test -s dist/district-01.png
-          for concept in nature festival memory; do
-            test -s dist/$concept/district-01.blend
-            test -s dist/$concept/district-01.glb
-            test -s dist/$concept/study.png
-            test -s dist/$concept/forum.png
-          done
           python3 - <<'PY'
           import pathlib, struct
-          p=pathlib.Path('dist/district-01.glb').read_bytes()
+          root=pathlib.Path('dist/evening')
+          assert (root/'district-01.blend').stat().st_size>1000
+          p=(root/'district-01.glb').read_bytes()
           magic,version,length=struct.unpack('<4sII',p[:12])
           assert magic==b'glTF' and version==2 and length==len(p)
-          assert pathlib.Path('dist/district-01.png').read_bytes()[:8]==b'\x89PNG\r\n\x1a\n'
+          for name in ('district-01','study','forum','market','repair','game','label','food','stage','quay','archive'):
+              assert (root/(name+'.png')).read_bytes()[:8]==b'\x89PNG\r\n\x1a\n',name
           PY
       - uses: actions/upload-artifact@v4
         if: always()

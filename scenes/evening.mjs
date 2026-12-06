@@ -151,7 +151,7 @@ export function makeEvening(){
  for(const s of [-1,1]){B('P07','Study side',s*4.85,-16,1.6,.3,6,3.2,P.brick,solid);column(s*4.75,-13.2,3.2)}
  B('P07','Study roof',0,-16.5,3.28,10.3,5.1,.16,P.steel);for(let j=0;j<5;j++)B('M02','Study rafter',-4+j*2,-16.5,3.12,.14,5.1,.17,P.darkwood);
  for(let s of [-1,1]){B('M08','Window side frame',s*2.9,-13.15,1.5,.12,.13,3,P.wood);B('M08','Window low sill',s*3.85,-13.15,.5,1.75,.18,.13,P.wood)}
- table('M05',0,-15.6,1.4,.7,.72);chair(0,-16.36,0,'M05');graphic('M06','Open notebook',-.23,-15.65,.725,.24,.32,'notebook',flat);beam('M06','Pencil',[-.41,-15.82,.735],[-.22,-15.79,.735],.006,P.red);
+ table('M05',0,-15.6,1.4,.7,.72);chair(0,-16.36,0,'M05');graphic('M06','Open notebook',-.23,-15.65,.731,.24,.32,'notebook',flat);beam('M06','Pencil',[-.41,-15.82,.735],[-.22,-15.79,.735],.006,P.red);
  C('M07','Reading lamp base',.49,-15.42,.7475,.085,.055,P.steel);beam('M07','Lamp joint',[.49,-15.42,.775],[.49,-15.42,1.25],.022,P.steel);beam('M07','Lamp arm',[.49,-15.42,1.25],[.26,-15.42,1.32],.021,P.steel);C('M07','Lamp shade',.26,-15.42,1.33,.115,.07,P.cream);S('M07','Lamp diffuser',.26,-15.42,1.28,.07,.07,.035,'#ffdda4',{emission:1.6});
  for(const s of [-1,1])for(let j=0;j<4;j++){B('M03','Study bookshelf',s*3,-18.5,.45+j*.5,2.6,.42,.075,P.wood);for(let k=0;k<12;k++){const h=.22+rand()*.16;B('M03','Study book',s*3-1.1+k*.19,-18.47,.49+j*.5+h/2,.16,.28,h,[P.cream,P.green,P.red,P.blue][k%4])}}
  // A figure writing at a side table, not occupying the user's initial chair.
@@ -195,6 +195,51 @@ export function makeEvening(){
  // Extend the nearby built fabric without claiming the background houses are explorable.
  for(const side of [-1,1])for(let j=0;j<4;j++){const x=side*(28+j%2*4),y=-15+j*8,h=3.8+(j%3)*.7;B('P00','Neighbouring workshop volume',x,y,h/2,7,6,h,j%2?'#9e8878':'#b4b0a0');B('P00','Neighbouring roof',x,y,h+.12,7.4,6.4,.24,side===1?P.green:P.steel);for(let k=0;k<3;k++)B('P00','Neighbouring recessed window',x-side*3.51,y-2+k*2,h*.6,.035,1.15,1.3,P.blue);}
 
+ // V8: lived street thresholds, reused fittings, and a shared material circulation.
+ // No new district or moral display: these are objects that people actually use.
+ for(const [x,y,id,col] of [[-3.25,-6.3,'P01',P.red],[4.25,-6.3,'P02',P.green]]){
+  const side=x<0?1:-1;
+  B(id,'Shop threshold',x+side*.22,y,.038,.60,2.0,.076,P.stone);
+  B(id,'Folded shop shutter',x,y,2.36,.15,1.72,.18,P.steel);
+  for(let j=0;j<5;j++)B(id,'Shutter slat',x+side*.085,y,2.29+j*.035,.018,1.71,.019,col);
+  B('M02','Reused bracket',x,y-1.01,2.34,.24,.08,.28,P.metal);
+ }
+ // Food and repair are visible together at street eye level.
+ for(const [x,y,w,id] of [[-3.75,-.7,1.7,'P01'],[4.75,-.7,1.7,'P02']]){
+  B(id,'Display stand',x,y,.43,.55,w,.86,P.darkwood,solid);
+  B(id,'Display surface',x,y,.89,.62,w,.06,P.wood);
+ }
+ for(let j=0;j<3;j++){const y=-1.25+j*.55;graphic('F03','Wrapped lunch',-3.75,y,.924,.28,.28,'wrap',flat);burger(-3.75,y,.926);plate(-3.75,y,.924);}
+ for(let j=0;j<3;j++){const y=-1.25+j*.55;S('R03','Display repaired upper',4.75,y,.98,.13,.055,.068,'#73533f');B('R03','Display repaired sole',4.75,y,.937,.28,.11,.026,j%2?P.dark:P.wood);}
+ // Working rear dispatch shelf joins kitchen and unloading route; no fictitious supply simulation.
+ B('P01','Dispatch hatch counter',-11.6,1.55,.48,2.3,.62,.96,P.darkwood,solid);
+ for(let j=0;j<3;j++){crate(-12.35+j*.70,1.55,.96);graphic('F11','Dispatch lot card',-12.35+j*.70,1.365,1.11,.16,.10,'lot',frontS);}
+ // Low, continuous awning on the two sides of the street, not an axial monument.
+ for(const side of [-1,1]){
+   const x=side*6.1;
+   for(let j=0;j<4;j++){const y=-11.5+j*3;column(x,y,2.85);B('M02','Reuse canopy shoe',x,y,2.7,.34,.32,.18,P.metal);}
+   B('M02','Continuous reused rail',x,-7,2.83,.16,9.3,.24,P.steel);
+   for(let j=0;j<3;j++){const y=-10+j*3;B('T06','Patched street canvas',x+side*.78,y,2.9,1.55,2.91,.04,j===1?'#b9a98a':'#d5c6a6',{rot:[0,side*.13,0]});B('T06','Repair seam',x+side*.78,y+.6,2.912,1.45,.025,.025,'#897755',{rot:[0,side*.13,0]});}
+ }
+ // Functional signs share an understated local visual vocabulary.
+ graphic('F10','Return and wash sign',-3.31,-.6,1.43,.42,.23,'return',frontE);
+ graphic('M03','Borrow and return card',16.3,-.45,.97,.25,.16,'return',flat);
+ // A non-participating resident and one street conversation give the public space choice.
+ person('H07',-5.5,-10.3,{seat:true,angle:0,coat:'#817f69',skin:'#c6a78e',reach:s=>[-5.5+s*.16,-10.06,.8]});
+ person('H04',2.4,1.1,{angle:-.4,coat:'#9e7858',skin:'#a97856',reach:s=>[2.4+s*.22,1.28,.91]});
+ person('H04',2.75,1.85,{angle:Math.PI+.3,coat:'#536c69',skin:'#d2ac93',reach:s=>[2.75+s*.22,1.62,.91]});
+ // Food close-up: one sliced bread, tomato, melted cheese and toasted irregularities.
+ for(let j=0;j<3;j++){const y=-4.9+j*.65;C('F09','Tomato slice',-7.15,y,1.119,.052,.008,'#a94335');B('F09','Cheese edge',-7.15,y,1.125,.098,.098,.007,'#d7ad54',{rot:[0,0,.42]});for(let k=0;k<5;k++){let a=k*1.256;S('F09','Toasted crumb',-7.15+.052*Math.cos(a),y+.052*Math.sin(a),1.144,.005,.004,.003,'#a97138');}}
+ // Books, paper, water and furniture in the study foreground make a usable room.
+ B('M06','Notebook page block',-.23,-15.65,.724,.24,.32,.008,'#e5d8b7');cup(-.48,-15.48,.72);B('M04','Folded letter',.1,-15.82,.725,.15,.22,.009,'#d6c6a3',{rot:[0,0,.14]});
+ // Actual lighting positions are shared by both renderers rather than unrelated light setups.
+ const lights=[
+  {pos:[-6.1,-6,2.45],target:[-7,-5,1],power:130},{pos:[-6.1,-2,2.45],target:[-7,-3,1],power:130},
+  {pos:[-10.6,-4,2.72],target:[-10.7,-4,.9],power:150},{pos:[7.8,-4,2.65],target:[7.7,-4,.9],power:155},
+  {pos:[11,-5,2.7],target:[10,-5,1.2],power:110},{pos:[17,-2,2.6],target:[16.3,-.8,.94],power:125},
+  {pos:[.26,-15.42,1.23],target:[-.23,-15.65,.72],power:26},{pos:[-3.4,6.9,1.03],target:[-3.4,6,.74],power:20},{pos:[3.5,6.9,1.03],target:[3.5,6,.74],power:20}
+ ];
+
  camera('study','書斎',[0,-17.03,1.47],[0,-.5,.85],[0,-17.25,1.65]);
  camera('market','食堂',[.3,-6.8,1.85],[-6.6,-4.3,2.25],[-.7,-6.1,1.65]);
  camera('forum','共同食卓',[.1,2.6,1.65],[-3.4,6,1.1],[.1,2.6,1.65]);
@@ -206,5 +251,5 @@ export function makeEvening(){
  camera('label','看板近景',[-.55,-5.2,2.75],[-2.795,-5.2,2.85],[-1.3,-5.2,1.65]);
  camera('food','商品近景',[-6.1,-5.1,1.5],[-7.15,-4.9,1.09],[-5.8,-5.1,1.65]);
  camera('archive','貸出窓',[17,2.8,1.7],[17,-3,1.45],[17,2.8,1.65]);
- return {schema:1,version:7,concept:'evening',title:evening.name,palette:{sky:'#718895',fog:'#9ba5a4'},atmosphere:evening,walkBounds:{x:23.5,minY:-20.5,maxY:16.5},views,objects};
+ return {schema:1,version:8,concept:'evening',title:evening.name,palette:{sky:'#718895',fog:'#9ba5a4'},atmosphere:evening,walkBounds:{x:23.5,minY:-20.5,maxY:16.5},views,objects,lights};
 }

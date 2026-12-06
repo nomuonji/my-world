@@ -81,13 +81,15 @@ def area(name,loc,target,energy,color,size):
     l.rotation_euler=(Vector(target)-l.location).to_track_quat("-Z","Y").to_euler()
 area("Warm sky",(-40,-35,65),(0,10,0),85000,(1,.7,.43),55)
 area("Cool sky",(40,35,50),(0,10,0),60000,(.47,.66,1),60)
+for i,l in enumerate(data.get("lights",[])):
+    area("Working light "+str(i),l["pos"],l["target"],l["power"],(1,.78,.55),.45 if l["power"]>50 else .14)
 for v in data["views"]:
     bpy.ops.object.camera_add(location=v["eye"])
     cam=bpy.context.object;cam.name=v["id"];cam.data.lens=32
     cam.rotation_euler=(Vector(v["target"])-cam.location).to_track_quat("-Z","Y").to_euler()
     if v["id"]=="overlook":scene.camera=cam
 # CPU Cycles works on hosted headless runners without a GPU or display.
-scene.render.engine="CYCLES";scene.cycles.device="CPU";scene.cycles.samples=24 if concept=="baseline" else 12;scene.cycles.use_denoising=True
+scene.render.engine="CYCLES";scene.cycles.device="CPU";scene.cycles.samples=32 if concept=="evening" else 24 if concept=="baseline" else 12;scene.cycles.use_denoising=True
 scene.render.resolution_x=1280 if concept=="baseline" else 960;scene.render.resolution_y=800 if concept=="baseline" else 600;scene.render.resolution_percentage=100
 scene.render.image_settings.file_format="PNG";scene.render.filepath=str(out/"district-01.png")
 bpy.ops.wm.save_as_mainfile(filepath=str(out/"district-01.blend"))
@@ -102,7 +104,7 @@ def render():
         scene.cycles.samples=max(24,scene.cycles.samples)
         bpy.ops.render.render(write_still=True)
 render()
-for name in (("study","forum","market","repair","game","label","food") if concept=="evening" else ("study","forum")):
+for name in (("study","forum","market","repair","game","label","food","stage","quay","archive") if concept=="evening" else ("study","forum")):
     scene.camera=bpy.data.objects[name]
     scene.render.filepath=str(out/(name+".png"))
     render()

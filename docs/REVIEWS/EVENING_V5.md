@@ -15,3 +15,6 @@ Local deterministic checks of actual navigation: 11 viewpoints reachable, 6152 h
 
 ## V5 actual image inspection → V7
 [Successful V5 browser run](https://github.com/nomuonji/my-world/actions/runs/47670520532), artifact 15996467635. The desktop/mobile captures of 11 viewpoints were obtained. Desktop inspection identified a fully occluded lending-window viewpoint (camera in a wall), excessively empty shop rooms, empty street edges, and a rectangular platform-like overview. The food close-up and graphic sign are visible but still primitive. V7 moves the lending entrance and camera, reframes the study and shop views, adds purposeful shelves, actual repair stock, brick joints, facade awnings, neighbourhood context and a freight boat. Do not claim artistic or owner acceptance. The V7 render is not yet visually inspected.
+
+## V8 finish pass
+V6 Blender artifact 15997415873 contains editable blend, GLB and eight actual render PNGs. Inspection shows dark food/repair interiors despite emissive fixtures; add nine shared practical lights. Additional V8 work joins dispatch lots, street displays, repairs and seating, with a shared graphic for return/reuse. Legacy Blender scenes no longer rebuild on each evening change. V8 technical and visual acceptance are still separate; no owner scores inferred.
