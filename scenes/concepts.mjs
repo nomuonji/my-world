@@ -1,3 +1,4 @@
+import {polish} from './polish.mjs';
 // Three provisional spatial studies. Units: metres, Z-up. No private model data.
 export const concepts=[
  {id:'nature',name:'A · 水と岩の街',summary:'岩壁と水路の間に、人間の小さな営みが続く。',sky:[0x466d8d,0xc1d6cf],fog:0x91a9ad,sun:0xffe1bd,water:0x7fbbc0,ground:'#84938a'},
@@ -91,5 +92,5 @@ export function makeWorld(id){
  for(let i=0;i<12;i++){const x=(rand()-.5)*15,y=-20+rand()*45;if(Math.abs(x)<2&&y<-26)continue;person(x,y,0,i)}
  for(let s of [-1,1])for(let i=0;i<5;i++)lamp(s*8,-20+i*10);
  view('archive','街の入口','街へ歩いて戻る。',[8,-23,2.2],[0,8,3],[8,-23,1.65]);
- return {schema:1,version:3,concept:id,title:p.name,palette:{sky:'#536f82',fog:'#a3a9a5'},atmosphere:p,walkBounds:{x:36,minY:-38,maxY:40},views:V,objects:O};
+ return polish({schema:1,version:3,concept:id,title:p.name,palette:{sky:'#536f82',fog:'#a3a9a5'},atmosphere:p,walkBounds:{x:36,minY:-38,maxY:40},views:V,objects:O});
 }

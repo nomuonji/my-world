@@ -27,6 +27,20 @@ def mat(o):
     return materials[key]
 for o in data["objects"]:
     a,b,c=o["size"];pos=o["pos"];kind=o["kind"]
+    if kind=="mesh":
+        mesh=bpy.data.meshes.new(o["name"])
+        mesh.from_pydata(o["vertices"],[],o["faces"]);mesh.update()
+        obj=bpy.data.objects.new(o["name"],mesh);scene.collection.objects.link(obj);obj.location=pos
+        attr=mesh.color_attributes.new(name="TerrainColor",type="FLOAT_COLOR",domain="POINT")
+        for i,c in enumerate(o["colors"]):
+            attr.data[i].color=tuple(v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4 for v in c)+(1.0,)
+        m=bpy.data.materials.new("Terrain vertex colors");m.use_nodes=True
+        nodes=m.node_tree.nodes;node=nodes.new("ShaderNodeVertexColor");node.layer_name="TerrainColor"
+        m.node_tree.links.new(node.outputs["Color"],nodes.get("Principled BSDF").inputs["Base Color"])
+        nodes.get("Principled BSDF").inputs["Roughness"].default_value=.92
+        obj.data.materials.append(m)
+        for p in mesh.polygons:p.use_smooth=True
+        continue
     if kind=="box": bpy.ops.mesh.primitive_cube_add(size=1,location=pos)
     elif kind=="cylinder": bpy.ops.mesh.primitive_cylinder_add(vertices=24,radius=1,depth=1,location=pos)
     elif kind=="sphere": bpy.ops.mesh.primitive_uv_sphere_add(segments=16,ring_count=12,radius=1,location=pos)
@@ -42,6 +56,10 @@ for o in data["objects"]:
         for p in obj.data.polygons:p.use_smooth=True
 world=bpy.data.worlds.new("Blue hour");scene.world=world;world.use_nodes=True
 world.node_tree.nodes["Background"].inputs[0].default_value=(.13,.17,.20,1)
+if concept!="baseline":
+    sky=data["atmosphere"]["sky"][0]
+    rgb=tuple(((sky>>shift)&255)/255 for shift in (16,8,0))
+    world.node_tree.nodes["Background"].inputs[0].default_value=tuple(v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4 for v in rgb)+(1.0,)
 world.node_tree.nodes["Background"].inputs[1].default_value=.65
 def area(name,loc,target,energy,color,size):
     bpy.ops.object.light_add(type="AREA",location=loc)
