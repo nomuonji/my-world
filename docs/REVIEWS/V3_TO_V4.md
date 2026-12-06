@@ -18,3 +18,11 @@
 - Adjust study geometry and camera. Preserve viewpoint routes and all four concept choices.
 - Retain separate actual screenshots, Blender outputs and baseline; compare study/forum/overview on both desktop and mobile.
 - These are still provisional visual studies. Do not mark aesthetic or owner-dependent items as passed on CI success alone.
+
+## V4 results and remaining gates
+
+- [V4 desktop/mobile browser captures](https://github.com/nomuonji/my-world/actions/runs/47666635660): success. Actual screenshots inspected: the study foreground and landscape improved; the sky dome clipped at the far plane in some views. A camera-centred sky fix was made in d6c31272e0a046b2363a28a617329d11ec5500f8.
+- [V4 live asset verification](https://github.com/nomuonji/my-world/actions/runs/47667156247): success for navigation revision 7bc0e91d72b3b69ab21e2409bba6e881d784fd0e.
+- Navigation check executed against real scene geometry: nature 7/7 viewpoints, 19,064 reachable cells; festival 7/7, 19,331 cells; memory 7/7, 18,698 cells. Desk, building, watercourse and boundaries reject movement. This is a ground-route check, not a full 3D physics simulation.
+- The comparison UI now separates ideal-world fit and visual appeal, both 0–4 or unassessed, with an optional reason. Local storage only; no owner ratings have been supplied or inferred.
+- Open: stylistic quality and conceptual identity remain inadequate for a finished world, especially the uniform density and scale of buildings, sparse people, and limited material expression. The three scenes are actual comparison prototypes, not the final art. V13/V14/V15 and Phase 1 acceptance are not passed. Real-device performance and final owner acceptance remain open.

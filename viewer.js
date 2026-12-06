@@ -12,7 +12,12 @@ const navigation=world.walkBounds?createNavigation(world):null;
 el('conceptName').textContent=chosen.name;el('conceptSummary').textContent=chosen.summary;
 const selector=el('concept');for(const c of concepts){const opt=document.createElement('option');opt.value=c.id;opt.textContent=c.name;selector.append(opt)}selector.value=chosen.id;
 selector.onchange=()=>{const u=new URL(location.href);u.searchParams.set('concept',selector.value);location.href=u.href};
-const rating=el('rating');let ratings={};try{ratings=JSON.parse(localStorage.getItem('my-world-visual-ratings')||'{}')||{}}catch{}rating.value=ratings[chosen.id]||'';rating.onchange=()=>{ratings[chosen.id]=rating.value;try{localStorage.setItem('my-world-visual-ratings',JSON.stringify(ratings))}catch{}};
+const reviewKey='my-world-visual-review-v2',reviewPanel=el('reviewPanel'),fitRating=el('fitRating'),visualRating=el('visualRating'),reviewNote=el('reviewNote');
+let reviews={};try{const value=JSON.parse(localStorage.getItem(reviewKey)||'{}');if(value&&typeof value==='object'&&!Array.isArray(value))reviews=value}catch{}
+const previous=reviews[chosen.id]||{};fitRating.value=previous.fit??'';visualRating.value=previous.visual??'';reviewNote.value=previous.note??'';
+const saveReview=()=>{reviews[chosen.id]={fit:fitRating.value,visual:visualRating.value,note:reviewNote.value,version:world.version};try{localStorage.setItem(reviewKey,JSON.stringify(reviews));el('reviewSaved').textContent='この端末に保存済み。外部送信なし。'}catch{el('reviewSaved').textContent='端末への保存に失敗しました。'}};
+for(const input of [fitRating,visualRating,reviewNote]){input.addEventListener('input',saveReview);input.addEventListener('keydown',e=>e.stopPropagation())}
+el('reviewOpen').onclick=()=>{reviewPanel.hidden=false;el('panel').hidden=true};el('reviewClose').onclick=()=>{reviewPanel.hidden=true};
 
 const scene=new THREE.Scene();scene.background=new THREE.Color(world.palette.sky);scene.fog=new THREE.FogExp2(0x8b9da4,.0065);
 const camera=new THREE.PerspectiveCamera(58,innerWidth/innerHeight,.08,280),renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
