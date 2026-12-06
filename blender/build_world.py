@@ -1,0 +1,58 @@
+import bpy, json
+from pathlib import Path
+from mathutils import Vector
+root=Path(__file__).resolve().parents[1]
+out=root/"dist";out.mkdir(exist_ok=True)
+data=json.loads((root/"world.json").read_text(encoding="utf-8"))
+bpy.ops.wm.read_factory_settings(use_empty=True)
+scene=bpy.context.scene
+materials={}
+def mat(o):
+    key=(o["color"],o.get("emission",0))
+    if key not in materials:
+        rgb=tuple(int(key[0][i:i+2],16)/255 for i in (1,3,5))
+        rgb=tuple(c/12.92 if c<=.04045 else ((c+.055)/1.055)**2.4 for c in rgb)
+        m=bpy.data.materials.new(str(key));m.diffuse_color=(*rgb,1);m.use_nodes=True
+        p=m.node_tree.nodes.get("Principled BSDF")
+        p.inputs["Base Color"].default_value=(*rgb,1)
+        p.inputs["Roughness"].default_value=.72
+        if key[1]:
+            emission=p.inputs.get("Emission Color") or p.inputs.get("Emission")
+            if emission is not None: emission.default_value=(*rgb,1)
+            strength=p.inputs.get("Emission Strength")
+            if strength is not None: strength.default_value=key[1]
+        materials[key]=m
+    return materials[key]
+for o in data["objects"]:
+    a,b,c=o["size"];pos=o["pos"];kind=o["kind"]
+    if kind=="box": bpy.ops.mesh.primitive_cube_add(size=1,location=pos)
+    elif kind=="cylinder": bpy.ops.mesh.primitive_cylinder_add(vertices=24,radius=1,depth=1,location=pos)
+    elif kind=="sphere": bpy.ops.mesh.primitive_uv_sphere_add(segments=16,ring_count=12,radius=1,location=pos)
+    elif kind=="torus": bpy.ops.mesh.primitive_torus_add(major_segments=96,minor_segments=8,major_radius=a,minor_radius=b,location=pos)
+    else: raise ValueError(kind)
+    obj=bpy.context.object;obj.name=o["name"]
+    if kind!="torus": obj.scale=(a,b,c)
+    obj.data.materials.append(mat(o))
+    if kind in ("sphere","torus"):
+        for p in obj.data.polygons:p.use_smooth=True
+world=bpy.data.worlds.new("Blue hour");scene.world=world;world.use_nodes=True
+world.node_tree.nodes["Background"].inputs[0].default_value=(.09,.14,.24,1)
+world.node_tree.nodes["Background"].inputs[1].default_value=.65
+def area(name,loc,target,energy,color,size):
+    bpy.ops.object.light_add(type="AREA",location=loc)
+    l=bpy.context.object;l.name=name;l.data.energy=energy;l.data.color=color;l.data.shape="DISK";l.data.size=size
+    l.rotation_euler=(Vector(target)-l.location).to_track_quat("-Z","Y").to_euler()
+area("Warm sky",(-40,-35,65),(0,10,0),85000,(1,.7,.43),55)
+area("Cool sky",(40,35,50),(0,10,0),60000,(.47,.66,1),60)
+for v in data["views"]:
+    bpy.ops.object.camera_add(location=v["eye"])
+    cam=bpy.context.object;cam.name=v["id"];cam.data.lens=32
+    cam.rotation_euler=(Vector(v["target"])-cam.location).to_track_quat("-Z","Y").to_euler()
+    if v["id"]=="overlook":scene.camera=cam
+# CPU Cycles works on hosted headless runners without a GPU or display.
+scene.render.engine="CYCLES";scene.cycles.device="CPU";scene.cycles.samples=16;scene.cycles.use_denoising=True
+scene.render.resolution_x=1280;scene.render.resolution_y=800;scene.render.resolution_percentage=100
+scene.render.image_settings.file_format="PNG";scene.render.filepath=str(out/"district-01.png")
+bpy.ops.wm.save_as_mainfile(filepath=str(out/"district-01.blend"))
+bpy.ops.export_scene.gltf(filepath=str(out/"district-01.glb"),export_format="GLB",export_cameras=False,export_lights=False)
+bpy.ops.render.render(write_still=True)

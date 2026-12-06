@@ -1,0 +1,44 @@
+name: Build editable world
+on:
+  push:
+    paths:
+      - world.json
+      - viewer.js
+      - index.html
+      - blender/**
+      - tests/**
+      - .github/workflows/build-world.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate shared scene
+        run: |
+          python3 tests/check_world.py
+          node --input-type=module --check < viewer.js
+          python3 -m py_compile blender/build_world.py
+      - name: Install Blender
+        run: sudo apt-get update -qq && sudo apt-get install -y blender
+      - name: Generate editable model and render
+        run: blender --background --python-exit-code 1 --python blender/build_world.py
+      - name: Verify actual outputs
+        run: |
+          test -s dist/district-01.blend
+          test -s dist/district-01.glb
+          test -s dist/district-01.png
+          python3 - <<'PY'
+          import pathlib, struct
+          p=pathlib.Path('dist/district-01.glb').read_bytes()
+          magic,version,length=struct.unpack('<4sII',p[:12])
+          assert magic==b'glTF' and version==2 and length==len(p)
+          assert pathlib.Path('dist/district-01.png').read_bytes()[:8]==b'\x89PNG\r\n\x1a\n'
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: district-01
+          path: dist/
