@@ -12,10 +12,11 @@ export function makeEvening(){
  const solid={solid:true};
  // A graphic is a real textured surface; local plane XY, normal +Z.
  const graphic=(i,n,x,y,z,w,h,key,rotation)=>add(i,'graphic',n,[x,y,z],[w,h,.002],P.cream,{graphic:key,rot:rotation});
- const frontE=[Math.PI/2,0,Math.PI/2],frontW=[Math.PI/2,0,-Math.PI/2],frontS=[Math.PI/2,0,0],flat=[0,0,0];
+ const frontE=[Math.PI/2,0,Math.PI/2],frontW=[Math.PI/2,0,-Math.PI/2],frontS=[Math.PI/2,0,0],frontN=[Math.PI/2,0,Math.PI],flat=[0,0,0];
  const camera=(id,title,eye,target,walk)=>views.push({id,title,description:'',eye,target,walk});
  // Continuous ground with material zones and a northern canal, not a decorative island.
  B('P00','Ground',0,-2,-.27,48,38,.54,P.stone);
+ B('P00','Southern neighbourhood ground',0,-43,-.32,110,44,.60,'#969a8b');B('P00','West bank ground',-38,-2,-.32,28,38,.60,'#969a8b');B('P00','East bank ground',38,-2,-.32,28,38,.60,'#969a8b');B('P09','Quay retaining wall',0,16.93,-.26,104,.14,.62,'#777e72');
  B('P09','Canal water',0,18.5,-.5,96,5,.08,'#587c80',{surface:'water'});
  B('P09','Opposite shore',0,26,-.3,96,10,.6,'#777f72');
  for(let j=0;j<18;j++)for(let i=0;i<16;i++){const x=-4.5+i*.6,y=-12+j*1.55;B('L05','Paving slab',x,y,.015,.58,1.52,.03,['#b3afa1','#aaa99e','#bdb8a9'][(i+j)%3])}
@@ -142,7 +143,7 @@ export function makeEvening(){
  for(const x of [-8,8])for(const y of [-10,2,15])lamp(x,y);
  B('C07','Quay bench',3,14.6,.43,1.6,.42,.1,P.wood,solid);person('H07',3,14.6,{seat:true,angle:0,coat:'#9b765e',reach:s=>[3+s*.13,14.84,.78]});cup(3.4,14.6,.49);
  // P08: reused lending window.
- shell('P08',17,-4,6,8,'west',P.blue);graphic('M03','Lending window sign',13.82,-4,2.85,1.6,.45,'lend',frontW);
+ shell('P08',17,-4,6,8,'north',P.blue);B('M03','Lending sign backing',17,.18,2.85,1.68,.045,.5,P.lime);graphic('M03','Lending window sign',17,.208,2.85,1.6,.45,'lend',frontN);
  for(let j=0;j<4;j++){B('M03','Lending shelf',18,-4,.45+j*.40,.45,1.8,.07,P.wood);for(let k=0;k<8;k++)B('M03','Lent book or tool box',18,-4.75+k*.21,.62+j*.40,.3,.17,.28,[P.red,P.green,P.cream,P.blue][k%4])}
  table('M04',16,-4,.7,1.2,.8);graphic('M04','Letter',16,-4,.845,.15,.22,'letter',flat);
  // P07: quiet, open room at the south, looking back toward the lived scene.
@@ -155,16 +156,55 @@ export function makeEvening(){
  for(const s of [-1,1])for(let j=0;j<4;j++){B('M03','Study bookshelf',s*3,-18.5,.45+j*.5,2.6,.42,.075,P.wood);for(let k=0;k<12;k++){const h=.22+rand()*.16;B('M03','Study book',s*3-1.1+k*.19,-18.47,.49+j*.5+h/2,.16,.28,h,[P.cream,P.green,P.red,P.blue][k%4])}}
  // A figure writing at a side table, not occupying the user's initial chair.
  table('M05',-3,-16.2,1,.55,.8);chair(-3,-16.8,0,'M05');person('H08',-3,-16.8,{seat:true,coat:'#827966',reach:s=>[-3+s*.15,-16.25,.86]});
- camera('study','書斎',[0,-16.35,1.35],[0,7,2.2],[0,-17.25,1.65]);
- camera('market','食堂',[-.7,-6.1,1.75],[-7.5,-4,1.9],[-.7,-6.1,1.65]);
+ // Detailed architectural fit-out: material joints and occupied edges, not an empty shell.
+ function rack(id,x,y,w,d,h,rows,col=P.wood){for(let sx of [-1,1])for(let sy of [-1,1])B(id,'Rack upright',x+sx*(w/2-.035),y+sy*(d/2-.035),h/2,.07,.07,h,P.steel,solid);for(let j=0;j<rows;j++)B(id,'Shelf plank',x,y,.25+j*(h-.4)/(rows-1),w,d,.065,col,solid);}
+ // Street-side facade rails and display alcoves make the shops readable from the study.
+ for(const [x,side,id,roof] of [[-3,1,'P01',P.red],[4,-1,'P02',P.green]]){
+   for(let j=0;j<4;j++){const y=-7.65+j*2.45;B(id,'Facade brick pier',x-side*.15,y,1.47,.30,.33,2.94,P.brick,solid);B('M02','Pier cap',x-side*.15,y,2.68,.36,.41,.10,P.steel);}
+   for(let j=0;j<3;j++){const y=-6.46+j*2.45;B(id,'Awning canvas',x+side*.48,y,2.63,1.1,2.34,.075,roof,{rot:[0,side*.14,0]});for(let a of [-1,1])beam('M02','Awning brace',[x,y+a*1.04,2.3],[x+side*.93,y+a*1.04,2.62],.025,P.steel);}
+ }
+ // Repair and food side walls: actual mortar joints near the viewer, not dirt noise.
+ for(const [id,x,y,w] of [['P01',-8,-7.835,9.3],['P02',8.5,-7.835,8.3]]){
+  for(let row=0;row<13;row++){const z=.13+row*.225;B(id,'Mortar bed',x,y+.154,z,w,.005,.014,'#b2a18b');for(let j=0;j<Math.floor(w/.43);j++){const xx=x-w/2+.21+j*.43+(row%2)*.205;if(xx<x+w/2-.08)B(id,'Mortar joint',xx,y+.155,z+.108,.012,.005,.211,'#b2a18b');}}
+ }
+ // P01: dishes, service, food inventory and a small eating counter.
+ rack('F10',-12.45,-.8,.65,3.0,2.1,4,'#97744e');
+ for(let j=0;j<3;j++)for(let k=0;k<5;k++){const y=-2.0+k*.56;plate(-12.45,y,.29+j*.567);if(j===2)cup(-12.45,y,.31+j*.567);}
+ table('T01',-5.1,.95,3.2,.65,.74);
+ for(let j=0;j<3;j++){const x=-6.05+j*.95;chair(x,.15,0);plate(x,.93,.74);cup(x+.22,.93,.74);}
+ B('F06','Side service board',-12.6,-4.4,1.9,.075,2.3,.6,P.lime);
+ graphic('F05','Kitchen menu copy',-12.55,-4.4,1.9,.9,.65,'menu',frontE);
+ for(let j=0;j<6;j++)crate(-11.9,1.25-j*.40,.07);
+ // P02: display repair work near the door, not just a table in a room.
+ rack('R06',12.1,-4.5,.65,3.4,2.15,4);
+ for(let j=0;j<3;j++)for(let k=0;k<4;k++){let y=-5.7+k*.72,z=.29+j*.58;S('R03','Repaired shoe upper',12.1,y,z+.055,.13,.055,.07,'#705744');B('R03','Replacement sole',12.1,y,z+.012,.28,.11,.025,j%2?'#424947':'#b08b63');}
+ rack('R06',9.6,-7.25,3.1,.46,2.1,3);
+ for(let j=0;j<5;j++){let x=8.36+j*.58;B('R05','Folded textile',x,-7.25,.29,.42,.31,.12,[P.blue,P.red,P.cream,P.green][j%4]);B('R05','Folded textile',x,-7.25,1.12,.41,.32,.1,[P.green,P.cream,P.red][j%3]);}
+ table('R02',5.1,-.55,1.4,.65,.88);for(let j=0;j<3;j++)graphic('R07','Repair estimate',4.7+j*.34,-.55,.887,.18,.12,'quote',flat);
+ // Edges of the street contain seating, planters and a return-cart stop, but preserve the central route.
+ for(const x of [-5.5,5.5])for(const y of [-10.3,1.6]){B('T02','Street bench seat',x,y,.45,1.7,.48,.08,P.wood,solid);for(let a of [-1,1])B('T02','Bench leg',x+a*.59,y,.20,.10,.36,.4,P.steel);}
+ for(const [x,y] of [[-5.7,-11.6],[5.7,-11.6],[-7.1,10.5],[18.8,2.6]]){C('P09','Planter outer',x,y,.26,.43,.52,'#a69a82',solid);C('P09','Planter soil',x,y,.523,.38,.018,'#5d5c49');for(let j=0;j<7;j++){let a=j*2.4,r=.16+(j%3)*.06;beam('P09','Plant stem',[x,y,.53],[x+Math.cos(a)*r,y+Math.sin(a)*r,.9+(j%3)*.1],.013,P.green);S('P09','Plant leaf',x+Math.cos(a)*r,y+Math.sin(a)*r,.85+(j%3)*.1,.11,.06,.045,j%2?'#667e58':'#728a60',{rot:[0,.3,a]});}}
+ // Lend: real visible counter and objects, now entered from its north side.
+ B('M03','Loan counter',16.3,-.8,.47,2.0,.65,.94,P.wood,solid);graphic('M04','Return receipt',16,-.8,.943,.15,.22,'letter',flat);
+ person('H08',16.3,-1.48,{angle:0,coat:P.green,reach:s=>[16.3+s*.20,-1.08,.98]});
+ // Quay ties supply to water: a moored low freight boat and unloading platform.
+ B('P05','Freight hull',-13.8,18.35,-.24,5.1,1.7,.52,'#4c5d5a');B('P05','Freight deck',-13.8,18.35,.05,4.8,1.43,.1,P.darkwood);
+ for(let j=0;j<4;j++)crate(-15.5+j*.91,18.35,.1);
+ B('P05','Boat canopy',-12.2,18.35,1.08,1.5,1.65,.09,P.cream);for(let x of [-12.9,-11.5])for(let y of [17.73,18.97])beam('P05','Canopy support',[x,y,.1],[x,y,1.03],.035,P.steel);
+ B('P05','Unloading gangway',-14,17.2,.03,1.1,1.4,.12,P.wood,{rot:[.06,0,0]});beam('L01','Mooring line',[-15.9,18,.16],[-16,16.7,.55],.025,P.darkwood);
+ // Extend the nearby built fabric without claiming the background houses are explorable.
+ for(const side of [-1,1])for(let j=0;j<4;j++){const x=side*(28+j%2*4),y=-15+j*8,h=3.8+(j%3)*.7;B('P00','Neighbouring workshop volume',x,y,h/2,7,6,h,j%2?'#9e8878':'#b4b0a0');B('P00','Neighbouring roof',x,y,h+.12,7.4,6.4,.24,side===1?P.green:P.steel);for(let k=0;k<3;k++)B('P00','Neighbouring recessed window',x-side*3.51,y-2+k*2,h*.6,.035,1.15,1.3,P.blue);}
+
+ camera('study','書斎',[0,-17.03,1.47],[0,-.5,.85],[0,-17.25,1.65]);
+ camera('market','食堂',[.3,-6.8,1.85],[-6.6,-4.3,2.25],[-.7,-6.1,1.65]);
  camera('forum','共同食卓',[.1,2.6,1.65],[-3.4,6,1.1],[.1,2.6,1.65]);
- camera('repair','修理店',[1.2,-5,1.65],[7.7,-4,1.3],[1.2,-5,1.65]);
+ camera('repair','修理店',[.9,-5.7,1.75],[7,-4.1,2.0],[1.2,-5,1.65]);
  camera('stage','稽古場',[8,3.9,1.65],[14,8,1.6],[8,3.9,1.65]);
- camera('quay','荷場と水辺',[.1,15,1.65],[-12,12,1.1],[.1,15,1.65]);
+ camera('quay','荷場と水辺',[-7,14.5,1.75],[-13.5,12.9,1.5],[.1,15,1.65]);
  camera('game','路地の遊具',[5,10.6,1.5],[6.5,12,.85],[5,10.6,1.65]);
  camera('overlook','街の全景',[30,-34,24],[0,0,2.5],[0,-11,1.65]);
  camera('label','看板近景',[-.55,-5.2,2.75],[-2.795,-5.2,2.85],[-1.3,-5.2,1.65]);
  camera('food','商品近景',[-6.1,-5.1,1.5],[-7.15,-4.9,1.09],[-5.8,-5.1,1.65]);
- camera('archive','貸出窓',[12.1,-3.2,1.65],[16,-4,1.35],[12.1,-3.2,1.65]);
- return {schema:1,version:6,concept:'evening',title:evening.name,palette:{sky:'#718895',fog:'#9ba5a4'},atmosphere:evening,walkBounds:{x:23.5,minY:-20.5,maxY:16.5},views,objects};
+ camera('archive','貸出窓',[17,2.8,1.7],[17,-3,1.45],[17,2.8,1.65]);
+ return {schema:1,version:7,concept:'evening',title:evening.name,palette:{sky:'#718895',fog:'#9ba5a4'},atmosphere:evening,walkBounds:{x:23.5,minY:-20.5,maxY:16.5},views,objects};
 }
