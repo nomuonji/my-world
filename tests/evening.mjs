@@ -20,3 +20,5 @@ assert(w.lights.length===9);assert(w.lights.every(l=>l.pos.length===3&&l.target.
 const labelView=w.views.find(v=>v.id==='label'), sign=w.objects.find(o=>o.name==='House Burger sign');
 for(const y of [-.98,0,.98])for(const z of [-.36,0,.36])assert.deepEqual(blockers(w,labelView.eye,[sign.pos[0]+.006,sign.pos[1]+y,sign.pos[2]+z],o=>o.catalog==='F01'),[],'sign visible at nine sample points');
 assert.deepEqual(blockers(w,archive.eye,[17,-2.5,1.8],o=>o.catalog==='M03'||o.catalog==='M04'),[],'lending aperture visible');
+
+assert(w.objects.filter(o=>o.name==='Sewn curved street canopy').length===6);assert(w.objects.filter(o=>o.name==='Inherited freight gantry upright').length===2);assert(w.objects.some(o=>o.name==='Rain catch basin'));

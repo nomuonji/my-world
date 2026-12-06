@@ -221,7 +221,7 @@ export function makeEvening(){
    const x=side*6.1;
    for(let j=0;j<4;j++){const y=-11.5+j*3;column(x,y,2.85);B('M02','Reuse canopy shoe',x,y,2.7,.34,.32,.18,P.metal);}
    B('M02','Continuous reused rail',x,-7,2.83,.16,9.3,.24,P.steel);
-   for(let j=0;j<3;j++){const y=-10+j*3;B('T06','Patched street canvas',x+side*.78,y,2.9,1.55,2.91,.04,j===1?'#b9a98a':'#d5c6a6',{rot:[0,side*.13,0]});B('T06','Repair seam',x+side*.78,y+.6,2.912,1.45,.025,.025,'#897755',{rot:[0,side*.13,0]});}
+   for(let j=0;j<3;j++){const y=-10+j*3;B('T06','Repair seam',x+side*.78,y+.6,2.79,1.45,.025,.025,'#897755',{rot:[0,side*.13,0]});}
  }
  // Functional signs share an understated local visual vocabulary.
  graphic('F10','Return and wash sign',-3.31,-.6,1.43,.42,.23,'return',frontE);
@@ -242,6 +242,59 @@ export function makeEvening(){
   {pos:[.26,-15.42,1.23],target:[-.23,-15.65,.72],power:26},{pos:[-3.4,6.9,1.03],target:[-3.4,6,.74],power:20},{pos:[3.5,6.9,1.03],target:[3.5,6,.74],power:20}
  ];
 
+ // V10 visual language: a pre-existing freight frame is re-used by the street.
+ // The structure is neither a civic monument nor a decorative arch: it carries the
+ // awning, lamps and roof-edge services. The route beneath it remains open.
+ for(const x of [-5.6,5.6]){
+  B('M01','Inherited freight gantry upright',x,-10.8,2.44,.32,.38,4.88,P.steel,solid);
+  B('M01','Gantry foot plate',x,-10.8,.11,.61,.56,.22,'#747973');
+  for(const sy of [-1,1])for(const sx of [-1,1])C('M02','Base anchor bolt',x+sx*.19,-10.8+sy*.17,.245,.031,.065,P.dark);
+  B('M02','Retrofit collar',x,-10.8,3.8,.43,.48,.28,P.metal);
+ }
+ for(const z of [4.3,4.84])B('M01','Inherited overhead rail',0,-10.8,z,11.6,.22,.22,P.steel);
+ for(let j=0;j<8;j++){const a=-5.6+j*1.4,b=a+1.4;beam('M02','Load-bearing truss diagonal',[a,-10.8,4.3],[b,-10.8,4.84],.045,P.steel);B('M02','Rivet connection plate',a,-10.94,4.3,.19,.045,.20,P.metal);}
+ for(const x of [-3.65,3.65]){beam('L08','Reused pendant wire',[x,-10.8,4.26],[x,-10.8,3.55],.014,P.dark);C('L08','Pendant shade',x,-10.8,3.54,.22,.10,P.green);S('L08','Pendant glass',x,-10.8,3.45,.13,.13,.08,'#ffe5b5',{emission:1.1});}
+ // Replace rectangular fabric strips with stitched catenary panels. Mesh colors encode
+ // alternating pieces of old canvas, not random noise or a uniform political palette.
+ function canvas(id,name,x,y,w,d,z,sag,tilt,base,patch){
+  const vertices=[],faces=[],colors=[],nx=12,ny=8;
+  const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);
+  for(let j=0;j<=ny;j++)for(let i=0;i<=nx;i++){const u=i/nx,v=j/ny;
+    vertices.push([(u-.5)*w,(v-.5)*d,z-sag*4*u*(1-u)+tilt*(u-.5)-.015*Math.sin(v*Math.PI*2)]);
+    const c=rgb((i>5&&i<9&&j>3&&j<7)?patch:base);
+    colors.push(c.map(a=>Math.max(0,Math.min(1,a*(.94+.06*Math.cos(i*Math.PI/3))))));
+  }
+  for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const a=j*(nx+1)+i;faces.push([a,a+1,a+nx+2],[a,a+nx+2,a+nx+1]);}
+  add(id,'mesh',name,[x,y,0],[1,1,1],base,{vertices,faces,colors,finish:'cloth'});
+  for(const u of [-.5,.5])beam(id,'Canvas hem cable',[x+u*w,y-d/2,z+tilt*u],[x+u*w,y+d/2,z+tilt*u],.012,P.darkwood);
+ }
+ // Existing roof lines remain legible; each new canopy is physically attached.
+ for(const side of [-1,1])for(let j=0;j<3;j++){const x=side*6.88,y=-10+j*3;canvas('T06','Sewn curved street canopy',x,y,1.55,2.91,2.91,.12,side*.13,'#d5c6a6','#b7a17d');}
+ // Warmer, inhabitable frontages: small timber sash depth, recesses, and ledges,
+ // rather than flat colored window decals.
+ for(const o of objects.filter(o=>o.name==='Upper window')){
+  const [x,y,z]=o.pos,side=x<0?1:-1;const xx=x+side*.035;
+  B(o.catalog,'Window timber head',xx,y,z+.40,.08,.94,.09,P.darkwood);
+  B(o.catalog,'Window timber sill',xx,y,z-.40,.12,.98,.09,P.wood);
+  for(const t of [-1,1])B(o.catalog,'Window jamb',xx,y+t*.45,z,.08,.075,.83,P.darkwood);
+  B(o.catalog,'Window mullion',xx,y,z,.075,.045,.76,P.darkwood);
+  B(o.catalog,'Window lower crossbar',xx,y,z-.18,.075,.81,.045,P.darkwood);
+  if(y<-3.8){B(o.catalog,'Warm inhabited window',x+side*.025,y,z,.025,.72,.65,'#caa877',{emission:.3});}
+ }
+ // Workshop shutters, repaired timber jambs, and relief tiles with a shared
+ // circular motif based on physical re-use (no compulsory symbols).
+ for(const [id,x,side,y0] of [['P01',-3,1,-7.4],['P02',4,-1,-7.4]]){
+  for(let j=0;j<3;j++){const y=y0+j*2.45;for(let k=0;k<5;k++)B(id,'Reused shutter board',x-side*.16,y+.18+k*.10,1.32,.055,.09,1.76,k===2?'#9a775b':P.darkwood);
+   B('M02','Shutter hinge plate',x-side*.12,y+.24,1.9,.05,.13,.055,P.metal);B('M02','Shutter hinge plate',x-side*.12,y+.24,.72,.05,.13,.055,P.metal);}
+ }
+ // Two relief panels made of real tile geometry, used as edge markers for reused fittings.
+ for(const [x,y,side] of [[-3.33,-7.65,1],[4.33,-7.65,-1]]){
+  for(let i=0;i<10;i++){const a=i*Math.PI*2/10;B('M02','Circular repair tile',x+side*.032,y+Math.cos(a)*.13,1.08+Math.sin(a)*.13,.028,.065,.055,i===3?P.red:P.cream,{rot:[a,0,0]});}
+ }
+ // A rain chain makes the water cycle visible at the study porch.
+ for(let k=0;k<19;k++)T('L04','Rain chain link',-4.5,-13.1,2.9-k*.13,.035,.007,P.metal,{rot:k%2?[Math.PI/2,0,0]:[0,Math.PI/2,0]});
+ C('L04','Rain catch basin',-4.5,-13.1,.15,.21,.3,P.stone,solid);
+
  camera('study','書斎',[0,-17.03,1.47],[0,-.5,.85],[0,-17.25,1.65]);
  camera('market','食堂',[2.3,-6.8,1.85],[-5.2,-4.3,2.65],[-.7,-6.1,1.65]);
  camera('forum','共同食卓',[.1,2.6,1.65],[-3.4,6,1.1],[.1,2.6,1.65]);
@@ -253,5 +306,5 @@ export function makeEvening(){
  camera('label','看板近景',[-.35,-5.2,3.56],[-2.685,-5.2,3.56],[-1.3,-5.2,1.65]);
  camera('food','商品近景',[-6.1,-5.1,1.5],[-7.15,-4.9,1.09],[-5.8,-5.1,1.65]);
  camera('archive','貸出窓',[17,2.8,1.7],[17,-3,1.45],[17,2.8,1.65]);
- return {schema:1,version:9,concept:'evening',title:evening.name,palette:{sky:'#718895',fog:'#9ba5a4'},atmosphere:evening,walkBounds:{x:23.5,minY:-20.5,maxY:16.5},views,objects,lights};
+ return {schema:1,version:10,concept:'evening',title:evening.name,palette:{sky:'#718895',fog:'#9ba5a4'},atmosphere:evening,walkBounds:{x:23.5,minY:-20.5,maxY:16.5},views,objects,lights};
 }

@@ -24,3 +24,6 @@ V7 browser run 47671957738 passed, but screenshots (artifact 15996958974) show t
 
 ## V9 runtime performance correction
 V9 Pages verification passed (47673171476). Browser run 47673171330 reached ready but the first screenshot timed out, with no captured frames. The viewer now uses a constant pool of at most three nearby task lights, retaining all nine authored fixtures in the Blender scene. It renders at a reduced cadence while idle, preserving interactive updates. The screenshot allowance is extended for the software-rendered CI, not used as a substitute for performance measurement. Actual-device performance remains unmeasured.
+
+## V10 architectural finish
+V8 actual browser run 47672820309 succeeded; the contact sheet still shows a generic blocky streetscape. Instead of adding unrelated props, V10 develops a reusable freight gantry, suspended practical lamps, real curved patched fabric panels, timber window depth and repair joints, and study rain chain. The older framework and living additions are simultaneously visible. Navigation and the ten sightline probes were checked in the generated geometry. Aesthetic acceptance is not inferred from these checks.

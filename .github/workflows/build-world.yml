@@ -12,6 +12,9 @@ on:
       - tests/concepts.mjs
       - .github/workflows/build-world.yml
   workflow_dispatch:
+concurrency:
+  group: my-world-blender-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
