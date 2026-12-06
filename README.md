@@ -6,6 +6,10 @@ A private-in-spirit, public-code spatial sketchbook, not a finished utopia. No p
 
 Version 2: a furnished waterside study, stone arcades, canal promenade, market, observatory, layered landscape, seven viewpoints, animated stylized water, morning/dusk/night, local-only journal, and a distraction-free viewing mode. Stylized low-poly figures indicate scale; they are not a population simulation. Mobile rendering uses simplified lighting. Water reflections are procedural, not ray traced.
 
+## Quality and acceptance
+
+Before any further expansion, use [the quality checklist](docs/QUALITY_CHECKLIST.md) as the single acceptance contract. Prioritize actual rendered quality and time spent contemplating the world, not geometry counts or feature counts. Record evidence and unresolved issues with the relevant change; do not claim completion from CI alone.
+
 ## Run locally
 
 ```sh
