@@ -23,7 +23,9 @@ jobs:
           node --input-type=module --check < viewer.js
           python3 -m py_compile blender/build_world.py
       - name: Install Blender
-        run: sudo apt-get update -qq && sudo apt-get install -y blender
+        run: sudo apt-get update -qq && sudo apt-get install -y blender python3-numpy
+      - name: Verify Blender Python export dependency
+        run: blender --background --python-exit-code 1 --python-expr "import numpy; print(numpy.__version__)"
       - name: Generate editable model and render
         run: blender --background --python-exit-code 1 --python blender/build_world.py
       - name: Verify actual outputs
@@ -39,6 +41,7 @@ jobs:
           assert pathlib.Path('dist/district-01.png').read_bytes()[:8]==b'\x89PNG\r\n\x1a\n'
           PY
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: district-01
           path: dist/
