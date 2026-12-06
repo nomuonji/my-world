@@ -21,3 +21,6 @@ V6 Blender artifact 15997415873 contains editable blend, GLB and eight actual re
 
 ## V7 actual review → V9 visibility correction
 V7 browser run 47671957738 passed, but screenshots (artifact 15996958974) show the lending opening blocked by a wall and the lower sign obscured by awnings. Fixed reversed north/south shell condition, moved restaurant and repair signs above and outward from awnings with supports, and added box-ray tests for the lending opening and nine sample points on the restaurant sign. All ten sampled rays passed in the local deterministic geometry check. Render and owner acceptance remain separate.
+
+## V9 runtime performance correction
+V9 Pages verification passed (47673171476). Browser run 47673171330 reached ready but the first screenshot timed out, with no captured frames. The viewer now uses a constant pool of at most three nearby task lights, retaining all nine authored fixtures in the Blender scene. It renders at a reduced cadence while idle, preserving interactive updates. The screenshot allowance is extended for the software-rendered CI, not used as a substitute for performance measurement. Actual-device performance remains unmeasured.
