@@ -6,6 +6,12 @@ A private-in-spirit, public-code spatial sketchbook, not a finished utopia. No p
 
 Version 2: a furnished waterside study, stone arcades, canal promenade, market, observatory, layered landscape, seven viewpoints, animated stylized water, morning/dusk/night, local-only journal, and a distraction-free viewing mode. Stylized low-poly figures indicate scale; they are not a population simulation. Mobile rendering uses simplified lighting. Water reflections are procedural, not ray traced.
 
+## Concept lab (V3)
+
+Three alternative **3D prototypes**, each with its own geometry and atmosphere: nature (water and rock), festival (open performance and playful craft), memory (reused structures and archives). The former district is retained as baseline. Use the selector or `?concept=nature`, `?concept=festival`, `?concept=memory`, `?concept=baseline`. The concepts are unapproved fictional experiments, not a validated personal worldview. The rating stays in localStorage.
+
+Generate matching Blender scene input: `node scenes/export-concepts.mjs`. Then run `MY_WORLD_CONCEPT=nature blender --background --python-exit-code 1 --python blender/build_world.py` (repeat for festival/memory). CI exports and renders each concept; browser CI captures actual views. The visual studies are deliberately stylized, not final art or social simulations.
+
 ## Quality and acceptance
 
 Before any further expansion, use [the quality checklist](docs/QUALITY_CHECKLIST.md) as the single acceptance contract. Prioritize actual rendered quality and time spent contemplating the world, not geometry counts or feature counts. Record evidence and unresolved issues with the relevant change; do not claim completion from CI alone.

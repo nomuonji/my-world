@@ -15,7 +15,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - name: Validate shared scene
@@ -24,6 +24,8 @@ jobs:
           node scenes/build.mjs
           python3 tests/compare_world.py /tmp/world-original.json world.json
           python3 tests/check_world.py
+          node tests/concepts.mjs
+          node scenes/export-concepts.mjs
           node --input-type=module --check < viewer.js
           python3 -m py_compile blender/build_world.py
       - name: Install Blender
@@ -32,11 +34,22 @@ jobs:
         run: blender --background --python-exit-code 1 --python-expr "import numpy; print(numpy.__version__)"
       - name: Generate editable model and render
         run: blender --background --python-exit-code 1 --python blender/build_world.py
+      - name: Build comparative concepts
+        run: |
+          for concept in nature festival memory; do
+            MY_WORLD_CONCEPT=$concept blender --background --python-exit-code 1 --python blender/build_world.py
+          done
       - name: Verify actual outputs
         run: |
           test -s dist/district-01.blend
           test -s dist/district-01.glb
           test -s dist/district-01.png
+          for concept in nature festival memory; do
+            test -s dist/$concept/district-01.blend
+            test -s dist/$concept/district-01.glb
+            test -s dist/$concept/study.png
+            test -s dist/$concept/forum.png
+          done
           python3 - <<'PY'
           import pathlib, struct
           p=pathlib.Path('dist/district-01.glb').read_bytes()

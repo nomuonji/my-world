@@ -2,14 +2,14 @@ name: Browser world test
 on:
   push:
     branches: [main]
-    paths: [index.html, viewer.js, world.json, tests/browser.mjs, .github/workflows/browser.yml]
+    paths: [index.html, viewer.js, world.json, scenes/**, tests/browser.mjs, .github/workflows/browser.yml]
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   preview:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

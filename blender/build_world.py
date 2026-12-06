@@ -1,9 +1,11 @@
-import bpy, json
+import bpy, json, os
 from pathlib import Path
 from mathutils import Vector
 root=Path(__file__).resolve().parents[1]
-out=root/"dist";out.mkdir(exist_ok=True)
-data=json.loads((root/"world.json").read_text(encoding="utf-8"))
+concept=os.environ.get("MY_WORLD_CONCEPT","baseline")
+assert concept in ("baseline","nature","festival","memory")
+out=root/"dist" if concept=="baseline" else root/"dist"/concept;out.mkdir(parents=True,exist_ok=True)
+data=json.loads((root/("world.json" if concept=="baseline" else "dist/concepts/"+concept+".json")).read_text(encoding="utf-8"))
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene=bpy.context.scene
 materials={}
@@ -29,6 +31,7 @@ for o in data["objects"]:
     elif kind=="cylinder": bpy.ops.mesh.primitive_cylinder_add(vertices=24,radius=1,depth=1,location=pos)
     elif kind=="sphere": bpy.ops.mesh.primitive_uv_sphere_add(segments=16,ring_count=12,radius=1,location=pos)
     elif kind=="cone": bpy.ops.mesh.primitive_cone_add(vertices=24,radius1=1,radius2=0,depth=1,location=pos)
+    elif kind=="rock": bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2,radius=1,location=pos)
     elif kind=="torus": bpy.ops.mesh.primitive_torus_add(major_segments=96,minor_segments=8,major_radius=a,minor_radius=b,location=pos)
     else: raise ValueError(kind)
     obj=bpy.context.object;obj.name=o["name"]
@@ -38,7 +41,7 @@ for o in data["objects"]:
     if kind in ("sphere","torus"):
         for p in obj.data.polygons:p.use_smooth=True
 world=bpy.data.worlds.new("Blue hour");scene.world=world;world.use_nodes=True
-world.node_tree.nodes["Background"].inputs[0].default_value=(.09,.14,.24,1)
+world.node_tree.nodes["Background"].inputs[0].default_value=(.13,.17,.20,1)
 world.node_tree.nodes["Background"].inputs[1].default_value=.65
 def area(name,loc,target,energy,color,size):
     bpy.ops.object.light_add(type="AREA",location=loc)
@@ -52,8 +55,8 @@ for v in data["views"]:
     cam.rotation_euler=(Vector(v["target"])-cam.location).to_track_quat("-Z","Y").to_euler()
     if v["id"]=="overlook":scene.camera=cam
 # CPU Cycles works on hosted headless runners without a GPU or display.
-scene.render.engine="CYCLES";scene.cycles.device="CPU";scene.cycles.samples=24;scene.cycles.use_denoising=True
-scene.render.resolution_x=1280;scene.render.resolution_y=800;scene.render.resolution_percentage=100
+scene.render.engine="CYCLES";scene.cycles.device="CPU";scene.cycles.samples=24 if concept=="baseline" else 12;scene.cycles.use_denoising=True
+scene.render.resolution_x=1280 if concept=="baseline" else 960;scene.render.resolution_y=800 if concept=="baseline" else 600;scene.render.resolution_percentage=100
 scene.render.image_settings.file_format="PNG";scene.render.filepath=str(out/"district-01.png")
 bpy.ops.wm.save_as_mainfile(filepath=str(out/"district-01.blend"))
 bpy.ops.export_scene.gltf(filepath=str(out/"district-01.glb"),export_format="GLB",export_cameras=False,export_lights=False)
