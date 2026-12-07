@@ -1,0 +1,290 @@
+[
+  {
+    "id": "d501",
+    "location": "north-housing",
+    "zone": "beginner-studio",
+    "system": "beginner-culture",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "object",
+    "coverage": [
+      "subject"
+    ],
+    "name": "初歩の群舞",
+    "visible": "成人の生徒三人が床の小さな弧に沿って片腕を伸ばす。一人は動きが遅れ、講師は隣で自分の動きを止めて足の位置を示す。",
+    "cause": "上手い人を見下ろすのでなく実際に教わることで評価の関係が変わる。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W07",
+      "W08",
+      "N03",
+      "N06",
+      "M04",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "年長者を特別扱いして拍手する記念式典では技術の上下が生じない。"
+    }
+  },
+  {
+    "id": "d502",
+    "location": "north-housing",
+    "zone": "beginner-studio",
+    "system": "beginner-culture",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "練習用の鳥袖",
+    "visible": "紺の普段着に脱着式の薄い朱色の扇状袖。左右の袖の開閉で群舞の波を示す。",
+    "cause": "腕の角度とタイミングが離れた位置から見え、低い負荷で練習できる。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W07",
+      "W08",
+      "N03",
+      "N06",
+      "M04",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "本番の重い羽根飾りは入門時に不要、手首の小さな目印だけでは群舞の輪郭が読めない。"
+    }
+  },
+  {
+    "id": "d503",
+    "location": "north-housing",
+    "zone": "beginner-studio",
+    "system": "beginner-culture",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "interaction",
+    "coverage": [
+      "people"
+    ],
+    "name": "若手の講師",
+    "visible": "20代の成人講師は薄青の練習着、動作を模範として示し年長者の足先に注意を向ける。生徒の顔は真剣。",
+    "cause": "専門性が一般的な社会的肩書から独立する。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W07",
+      "W08",
+      "N03",
+      "N06",
+      "M04",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "年長者を笑わせる余興の出演者ではなく、失敗を直す有償の指導者。"
+    }
+  },
+  {
+    "id": "d504",
+    "location": "north-housing",
+    "zone": "beginner-studio",
+    "system": "beginner-culture",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "architecture"
+    ],
+    "name": "多目的室",
+    "visible": "旧公民館の平坦な木床、壁一面の低い鏡、広い通路と壁沿いの休憩椅子。",
+    "cause": "長い利用歴と既存施設の時間貸し、安全な練習面。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W07",
+      "W08",
+      "N03",
+      "N06",
+      "M04",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "専用劇場を新設するほど安定した需要はない。"
+    }
+  },
+  {
+    "id": "d505",
+    "location": "north-housing",
+    "zone": "beginner-studio",
+    "system": "beginner-culture",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "object",
+    "coverage": [
+      "surfaces"
+    ],
+    "name": "練習の弧",
+    "visible": "木床の表面に剥がせる細い青と朱のテープで小さな弧を描く。",
+    "cause": "接触を避ける距離と動作の基準を作り、他の利用者のために戻せる。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W07",
+      "W08",
+      "N03",
+      "N06",
+      "M04",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "床を専用塗装すると多目的利用を妨げる。"
+    }
+  },
+  {
+    "id": "d506",
+    "location": "north-housing",
+    "zone": "beginner-studio",
+    "system": "beginner-culture",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "light",
+    "coverage": [
+      "light"
+    ],
+    "name": "冬の日光",
+    "visible": "高い窓の拡散した昼光と既存白色灯、衣装の赤を正確に見られる明るさ。",
+    "cause": "足の位置と布の動きを読みやすくする。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W07",
+      "W08",
+      "N03",
+      "N06",
+      "M04",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "演出用のスポットライトや暗いステージでは基礎指導が難しい。"
+    }
+  },
+  {
+    "id": "d507",
+    "location": "north-housing",
+    "zone": "beginner-studio",
+    "system": "beginner-culture",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "background"
+    ],
+    "name": "見学者と普通の練習",
+    "visible": "壁際に座った年長者が普通のコートのまま練習を眺める。別の生徒は扇袖なしで動く。",
+    "cause": "参加を歓迎しても服装や関心を強要しない。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W07",
+      "W08",
+      "N03",
+      "N06",
+      "M04",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員が同じ衣装を着る広告写真では拒否と費用の差が消える。"
+    }
+  },
+  {
+    "id": "d508",
+    "location": "north-housing",
+    "zone": "beginner-studio",
+    "system": "beginner-culture",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "練習袖の棚",
+    "visible": "小さな朱色・群青・無地の袖がサイズ別に吊るされる。外した袖を入れる洗濯かご。",
+    "cause": "教室ごとに貸出しと個人購入を選べる。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W07",
+      "W08",
+      "N03",
+      "N06",
+      "M04",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "特注の豪華な衣装を購入必須にすると初学者の負担が増す。"
+    }
+  }
+]

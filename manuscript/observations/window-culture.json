@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "observations": [
+    {
+      "id": "facing-windows-evening",
+      "status": "accepted",
+      "kind": "local-observation",
+      "image": "facing-windows.webp",
+      "gitBlob": "e8534295d00d7f78615648d58963cb7f813ba639",
+      "publication": "pending-asset-transfer",
+      "query": "facing-windows-evening",
+      "note": "通常の生活窓と外向き舞台が同居。視点は中庭から近め。"
+    },
+    {
+      "id": "canal-life-dusk",
+      "status": "accepted",
+      "kind": "conceptual-city-view",
+      "image": "canal-life.webp",
+      "gitBlob": "44e7dd752829e3a3713b5f9c32c5e3ea9ba8318e",
+      "publication": "pending-asset-transfer",
+      "note": "運河沿いの都市風景。個別施設の場所・季節・文字表現は確定原稿と区別する。工房の観測には転用しない。"
+    },
+    {
+      "id": "window-stage-maker-evening",
+      "status": "candidate",
+      "kind": "local-observation",
+      "image": "window-workshop.webp",
+      "gitBlob": "707955fe12dc96cda35d01f4829d7eb88af2309b",
+      "publication": "pending-asset-transfer",
+      "query": "window-stage-maker-evening",
+      "note": "同じ窓舞台を受注制作する工房。価格札は未検証の創作上の描写。"
+    }
+  ]
+}

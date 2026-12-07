@@ -1,0 +1,25 @@
+{
+  "id": "first-rank-lesson",
+  "location": "north-housing",
+  "zone": "beginner-studio",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "visitor",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "beginner-culture"
+  ],
+  "anchors": [],
+  "subject": "2070年初冬の平日昼、北台地の公民館の多目的室。60代前後の成人三人が普通の濃紺や灰色の服の上に、鮮烈な朱色の扇状の練習袖を片腕ずつ着けて、鳥が一斉に羽を広げるような独特の群舞の基礎を真剣に練習する。若い成人講師が隣で模範動作を見せ、年長の生徒の一人は足の位置を間違えて直している。別の年長者は壁際で見学する。観測者は公民館の入口側の目の高さ。格好の良い舞台ではなく、不格好な初心者たちの真面目な身体と美しい群舞が同居する一枚。",
+  "detailIds": [
+    "d501"
+  ]
+}
