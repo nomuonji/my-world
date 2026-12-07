@@ -1,0 +1,25 @@
+{
+  "id": "relay-gym-night",
+  "location": "north-housing",
+  "zone": "relay-gym",
+  "time": {
+    "year": 2070,
+    "phase": "night",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "visitor",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "relay-games"
+  ],
+  "anchors": [],
+  "subject": "夜の小体育室。二組が高さ1メートル弱の三脚歩行人形を手動リンクとハンドルで操り、床に描かれた二本の曲線を進む。片方の人形は幾何学的な白と朱、もう一方は艶のある群青の鳥に似るが、どちらも同じ三脚支持。成人の選手は無言で集中し、仕事帰りの観客が身を乗り出す。",
+  "detailIds": [
+    "d301"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "unfinished-shop-customer",
+  "location": "station-south",
+  "zone": "unfinished-shop",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "customer",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "continuation-trade"
+  ],
+  "anchors": [],
+  "subject": "浅い引き出し状の展示盆が階段状に並ぶ駅南の店。中心には約60cmの未完成の小さな劇場模型、左半分だけが鮮やかな群青の客席、反対側は骨組みのまま。成人客が店員と次に作る部材を確かめる。壁には互いに異なる未完成の造形が個別の盆に納まり、一般的な完成玩具の棚もある。",
+  "detailIds": [
+    "d309"
+  ]
+}
