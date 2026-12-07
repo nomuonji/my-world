@@ -406,6 +406,44 @@
       ]
     },
     {
+      "id": "livestock-gallery",
+      "title": "食肉回廊",
+      "region": "canal-market",
+      "place": "食肉卸市場の公開側（位置未確定）",
+      "time": "2070年頃 · 昼",
+      "actor": "上層飲食席の客",
+      "description": "生きた家畜が移送される中央通路を囲む飲食街。犠牲の認識を商業的価値へ変える社会を描く構想景観。家畜路の衛生隔離・換気・運営の詳細は未確定。",
+      "file": "livestock-gallery.webp",
+      "query": null,
+      "source": null,
+      "status": "採用構想景観・位置未確定",
+      "unlocated": true,
+      "links": [
+        "meat",
+        "dining",
+        "shipyard-beach"
+      ]
+    },
+    {
+      "id": "sumo-housing",
+      "title": "土俵住宅",
+      "region": "north-housing",
+      "place": "土俵を囲む住宅街（位置未確定）",
+      "time": "未来の日本 · 夕暮れ",
+      "actor": "住宅の食卓からの観測",
+      "description": "土俵の眺望を求める需要が集合住宅の形を変え、住民の食事と相撲興行が同じ中庭に面する。採用構想景観。",
+      "file": "sumo-housing.webp",
+      "query": null,
+      "source": null,
+      "status": "採用構想景観・位置未確定",
+      "unlocated": true,
+      "links": [
+        "mixed-housing-night",
+        "favorite-portrait",
+        "livestock-gallery"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
