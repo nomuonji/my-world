@@ -1,0 +1,25 @@
+{
+  "id": "favorite-portrait-diner",
+  "location": "canal-market",
+  "zone": "favorite-diner",
+  "time": {
+    "year": 2070,
+    "phase": "late-afternoon",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "customer",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "favorite-portrait"
+  ],
+  "anchors": [],
+  "subject": "日本の小さな市場食堂の平日の夕方、壁の大きな額に正装した無名の成人舞踊団五人の端正な集団肖像。若者から中年まで、男女が青白と朱の精緻なアイドル風の舞台衣装を真剣に着こなす。額の下で同じ団の数人が普通の定食を食べ、コートやジャージも混じる。店主が盆を運び、他の客は食事に専念。肖像が店のごく自然な風景になっている。文字による思想説明なし。",
+  "detailIds": [
+    "d451"
+  ]
+}
