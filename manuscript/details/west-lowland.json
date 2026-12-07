@@ -1,0 +1,22 @@
+[
+  {
+    "id": "d036",
+    "location": "west-lowland",
+    "zone": "field",
+    "system": "agriculture",
+    "layer": "architecture",
+    "scales": [
+      "wide",
+      "mid"
+    ],
+    "refs": [
+      "W08",
+      "C06",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "低地の排水",
+    "visible": "畦の高さ、排水路、堤防を一続きの斜面として描く。休閑田と作物のある畑を区別し、遠くの集荷所へ道がつながる。",
+    "cause": "土地の制約が都市の供給を形づくる。"
+  }
+]

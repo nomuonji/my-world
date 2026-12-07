@@ -1,0 +1,281 @@
+[
+  {
+    "id": "d008",
+    "location": "station-south",
+    "zone": "workshop",
+    "system": "repair",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N02",
+      "C03",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "修理不能の品",
+    "visible": "割れが荷重部まで達した樹脂部品を検査台の不合格皿へ置く。客の品と未使用の部品を分離する。",
+    "cause": "修理が常に正解ではない。"
+  },
+  {
+    "id": "d009",
+    "location": "station-south",
+    "zone": "workshop",
+    "system": "repair",
+    "layer": "interaction",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "N02"
+    ],
+    "fromYear": 2070,
+    "name": "美醜の口論",
+    "visible": "職人が異色の縫い糸を勧め、客が元の地味な色を指す。両方の糸巻きが実在し、職人は客の選択を待つ。",
+    "cause": "審美判断の差と選択権の共存。"
+  },
+  {
+    "id": "d010",
+    "location": "station-south",
+    "zone": "clothing",
+    "system": "fashion",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "N04",
+      "C05"
+    ],
+    "fromYear": 2070,
+    "name": "偽の古さを売る服",
+    "visible": "新品のコートに均一な模様の疑似補修跡がついた高価な商品と、実際に擦り切れた古い袖口の補修品が別棚にある。",
+    "cause": "来歴の美が商品化され、虚飾も発生する。"
+  },
+  {
+    "id": "d011",
+    "location": "station-south",
+    "zone": "clothing",
+    "system": "fashion",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "C05",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "新品派の美意識",
+    "visible": "客が継ぎ目のない滑らかなコートを鏡で試す。隣に袖を交換できる品もあるが店員は優劣を説教しない。",
+    "cause": "権利の平等は同じ趣味の強制ではない。"
+  },
+  {
+    "id": "d012",
+    "location": "station-south",
+    "zone": "square",
+    "system": "play",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N03",
+      "N06",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "失敗から生まれた遊具",
+    "visible": "旧式の工具部品で作った卓上競技器。左右のレバーを同時に引くと球が予期せぬ方向へ転がるため、片方の取っ手に再調整の跡。",
+    "cause": "用途から逸脱する発明と遊びの蓄積。"
+  },
+  {
+    "id": "d013",
+    "location": "station-south",
+    "zone": "square",
+    "system": "play",
+    "layer": "interaction",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W03",
+      "W05",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "真剣なくだらなさ",
+    "visible": "普段着の成人二人が地味な卓上競技の勝負を本気で争う。横の一人は退屈して弁当を食べ、通行者は一瞬だけ見る。",
+    "cause": "楽しさは全員同調の儀式ではない。"
+  },
+  {
+    "id": "d014",
+    "location": "station-south",
+    "zone": "street",
+    "system": "media",
+    "layer": "language",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "N04",
+      "N06",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "語の商業化",
+    "visible": "新しい地元の俗称を取り入れた菓子の小広告と、同じ語を嫌う別の店の普通の看板。広告は用途に必要な大きさ。",
+    "cause": "生きた言葉が売り文句にもなり、反発を生む。"
+  },
+  {
+    "id": "d015",
+    "location": "station-south",
+    "zone": "street",
+    "system": "commerce",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "M06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "閉店後の照明の偏り",
+    "visible": "夜、閉じた店の看板は消え、開店中の店の入口と清掃作業灯だけが歩道を照らす。光源のない奥は暗い。",
+    "cause": "電力と営業時間が都市の表情をつくる。",
+    "phases": [
+      "night"
+    ]
+  },
+  {
+    "id": "d016",
+    "location": "station-south",
+    "zone": "press",
+    "system": "publishing",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "N06",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "言葉の試刷り",
+    "visible": "机に短い造語を異なる用例で試した小冊子。文字サイズと紙の余白を赤鉛筆で直す校正者。製本前の束と売れ残りの束を分ける。",
+    "cause": "言葉は正解の宣言ではなく、使用と失敗から育つ。"
+  },
+  {
+    "id": "d017",
+    "location": "station-south",
+    "zone": "press",
+    "system": "publishing",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W03",
+      "W05",
+      "W07"
+    ],
+    "fromYear": 2070,
+    "name": "売れない意味",
+    "visible": "編集者が客の笑った箇所を指す一方、読者は別の冊子を選ぶ。印刷費を記した台帳は机の手前に閉じてある。",
+    "cause": "文化制作にも商売と評価の非一致が残る。"
+  },
+  {
+    "id": "d018",
+    "location": "station-south",
+    "zone": "stage",
+    "system": "performance",
+    "layer": "interaction",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W03",
+      "W04",
+      "W05"
+    ],
+    "fromYear": 2070,
+    "name": "真剣な演者と異なる観客",
+    "visible": "成人の演者が自分で縫った少し不格好な衣装で練習した動きを披露。客の一人は熱心に見て、別の人は席を立つ。演者の尊厳を笑いの記号にしない。",
+    "cause": "外から嘲るだけでなく参加して評価が変わる。"
+  },
+  {
+    "id": "d019",
+    "location": "station-south",
+    "zone": "stage",
+    "system": "performance",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C04",
+      "W04",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "退出できる客席",
+    "visible": "小劇場の端に常時通れる出口と短い列の座席。舞台と客席の段差は低いが、舞台裏は遮蔽。",
+    "cause": "感化と参加の強制を分ける空間。"
+  },
+  {
+    "id": "d020",
+    "location": "station-south",
+    "zone": "salon",
+    "system": "personal-services",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "勧められても断れる",
+    "visible": "鏡の前の成人客が勧められた流行の髪型見本を戻し、自分の髪の長さを指で示す。店員は別の見本を差し出す。",
+    "cause": "美の価値判断と本人の選択を区別する。"
+  },
+  {
+    "id": "d021",
+    "location": "station-south",
+    "zone": "salon",
+    "system": "personal-services",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "C04",
+      "W02",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "身体を商品にする仕事の裏側",
+    "visible": "施術台の横に清潔な櫛と使用済みの櫛の分別、タイマー、料金の小票。美容広告より作業の衛生と時間が手元に表れる。",
+    "cause": "美の背後には労働・衛生・費用がある。"
+  }
+]

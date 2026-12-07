@@ -1,0 +1,60 @@
+[
+  {
+    "id": "d037",
+    "location": "city-hall",
+    "zone": "counter",
+    "system": "governance",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "C02"
+    ],
+    "fromYear": 2070,
+    "name": "人気と使用権の分離",
+    "visible": "人気店の申請者と別の小業者が、同じ窓口の順番札で待つ。職員は貸出可能な時間を図面で確認する。",
+    "cause": "人気は権利を自動的に増やさない。"
+  },
+  {
+    "id": "d038",
+    "location": "city-hall",
+    "zone": "hearing",
+    "system": "civic-debate",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W07"
+    ],
+    "fromYear": 2070,
+    "name": "異議を残せる会議室",
+    "visible": "同じ壁面に異なる二案の図面、端の空席、発言しない人の傍聴席。公開議題と個別相談室を分ける。",
+    "cause": "合意の演出より不一致の維持。"
+  },
+  {
+    "id": "d039",
+    "location": "city-hall",
+    "zone": "hearing",
+    "system": "civic-debate",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "C02"
+    ],
+    "fromYear": 2070,
+    "name": "説得されない住民",
+    "visible": "担当者が騒音測定の資料を示し、住民は異議の紙を手に持ったまま席に戻る。別の参加者はうなずく。勝者の演出をしない。",
+    "cause": "感化と圧力を区別し、異議が残る。"
+  }
+]

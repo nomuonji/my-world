@@ -1,0 +1,61 @@
+[
+  {
+    "id": "d033",
+    "location": "east-recycling",
+    "zone": "factory",
+    "system": "industry",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "C03",
+      "C04",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "互換品の公差",
+    "visible": "角金具が通る限界ゲージと通らなかった品のトレー。検査台には金属粉を回収する小さな受け皿。",
+    "cause": "見た目の似た部品が互換になる条件は実物の精度。"
+  },
+  {
+    "id": "d034",
+    "location": "east-recycling",
+    "zone": "sorting",
+    "system": "waste",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W08",
+      "N01",
+      "C04"
+    ],
+    "fromYear": 2070,
+    "name": "循環から外れるもの",
+    "visible": "汚染や破損で再利用できない素材を職員が別回収箱へ分ける。清潔な再利用ラインと廃棄物の境界がある。",
+    "cause": "完全な無駄ゼロを装わない。"
+  },
+  {
+    "id": "d035",
+    "location": "east-recycling",
+    "zone": "pumpwalk",
+    "system": "utilities",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "C06",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "水位の痕跡",
+    "visible": "運河側の水位刻線と過去の水位跡、点検扉へ続く柵内の足場。歩道側は普通の舗装。",
+    "cause": "風景は水の物理と保守の結果。"
+  }
+]
