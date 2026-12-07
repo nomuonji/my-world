@@ -330,6 +330,25 @@
       ]
     },
     {
+      "id": "leaving-home",
+      "title": "離家式",
+      "region": "north-housing",
+      "place": "北台地・団地玄関前",
+      "time": "2070年 · 初冬 · 昼",
+      "actor": "通りかかった住民",
+      "description": "共同生活を終える成人の友人が、それぞれの新生活を祝うために個別の晴れ着を着て、二羽の陶器の鳥を分けて持ち帰る。引越しと記念撮影が同じ日常にある。",
+      "file": "leaving-home.webp",
+      "query": "leaving-home-day",
+      "source": "fded530a9c4e30bc604f415731af4a6f643f3d51",
+      "status": "観測試作・位置未確定",
+      "unlocated": true,
+      "links": [
+        "facing-windows",
+        "window-workshop",
+        "favorite-portrait"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
