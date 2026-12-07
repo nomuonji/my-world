@@ -25,7 +25,7 @@ jobs:
           python3 - <<'PY'
           import pathlib, urllib.request, hashlib, time
           base="https://nomuonji.github.io/my-world/"
-          files=["photo/index.html","photo/photo.css","photo/photo.mjs","photo/catalog.mjs","photo/scenes.json","index.html","viewer.js","world.json","scenes/concepts.mjs","scenes/polish.mjs","navigation.mjs","scenes/evening.mjs"]+[str(p) for p in pathlib.Path("assets/graphics").glob("*.svg")]+[str(p) for p in pathlib.Path("photo/images").glob("*.webp")]
+          files=["photo/index.html","photo/photo.css","photo/scenes.json","index.html","viewer.js","world.json","scenes/concepts.mjs","scenes/polish.mjs","navigation.mjs","scenes/evening.mjs"]+[str(p) for p in pathlib.Path("photo").glob("*.mjs") if not p.name.endswith(".test.mjs")]+[str(p) for p in pathlib.Path("assets/graphics").glob("*.svg")]+[str(p) for p in pathlib.Path("photo/images").glob("*.webp")]
           for attempt in range(12):
               bad=[]
               for path in files:

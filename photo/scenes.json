@@ -417,6 +417,120 @@
         "y": 155,
         "label": "旧集会棟入口",
         "scene": "relay-gym"
+      },
+      {
+        "id": "north-court",
+        "x": 501,
+        "y": 92,
+        "label": "団地中央広場"
+      },
+      {
+        "id": "north-park",
+        "x": 380,
+        "y": 92,
+        "label": "北台地の公園入口"
+      },
+      {
+        "id": "north-east",
+        "x": 690,
+        "y": 92,
+        "label": "団地東口"
+      },
+      {
+        "id": "north-school",
+        "x": 690,
+        "y": 155,
+        "label": "学校前"
+      },
+      {
+        "id": "north-loop",
+        "x": 750,
+        "y": 155,
+        "label": "台地東の坂道"
+      },
+      {
+        "id": "west-gate",
+        "x": 190,
+        "y": 375,
+        "label": "西低地入口"
+      },
+      {
+        "id": "field-road",
+        "x": 190,
+        "y": 285,
+        "label": "農道交差点"
+      },
+      {
+        "id": "field-collection",
+        "x": 92,
+        "y": 285,
+        "label": "集荷所方面"
+      },
+      {
+        "id": "field-north",
+        "x": 190,
+        "y": 194,
+        "label": "堤防への農道"
+      },
+      {
+        "id": "field-dike",
+        "x": 75,
+        "y": 194,
+        "label": "西低地の堤防"
+      },
+      {
+        "id": "canal-east",
+        "x": 860,
+        "y": 542,
+        "label": "東の運河荷場"
+      },
+      {
+        "id": "canal-yard",
+        "x": 695,
+        "y": 542,
+        "label": "運河沿い倉庫前"
+      },
+      {
+        "id": "canal-center",
+        "x": 501,
+        "y": 542,
+        "label": "運河北岸遊歩道"
+      },
+      {
+        "id": "canal-west",
+        "x": 92,
+        "y": 542,
+        "label": "市場西入口"
+      },
+      {
+        "id": "east-gate",
+        "x": 940,
+        "y": 375,
+        "label": "工業地東入口"
+      },
+      {
+        "id": "east-yard",
+        "x": 940,
+        "y": 460,
+        "label": "東工業地・荷役場前"
+      },
+      {
+        "id": "east-canal",
+        "x": 940,
+        "y": 542,
+        "label": "東工業地・運河端"
+      },
+      {
+        "id": "station-east",
+        "x": 695,
+        "y": 307,
+        "label": "駅東側の高架下"
+      },
+      {
+        "id": "station-west",
+        "x": 301,
+        "y": 307,
+        "label": "駅西側の高架下"
       }
     ],
     "edges": [
@@ -499,60 +613,136 @@
       [
         "north-junction",
         "relay-gym"
+      ],
+      [
+        "north-junction",
+        "north-court"
+      ],
+      [
+        "north-court",
+        "north-park"
+      ],
+      [
+        "north-court",
+        "north-east"
+      ],
+      [
+        "north-east",
+        "north-school"
+      ],
+      [
+        "north-school",
+        "north-loop"
+      ],
+      [
+        "west-junction",
+        "west-gate"
+      ],
+      [
+        "west-gate",
+        "field-road"
+      ],
+      [
+        "field-road",
+        "field-collection"
+      ],
+      [
+        "field-road",
+        "field-north"
+      ],
+      [
+        "field-north",
+        "field-dike"
+      ],
+      [
+        "discard-funeral",
+        "canal-east"
+      ],
+      [
+        "canal-east",
+        "canal-yard"
+      ],
+      [
+        "canal-yard",
+        "canal-center"
+      ],
+      [
+        "dining",
+        "canal-west"
+      ],
+      [
+        "industrial-turn",
+        "east-gate"
+      ],
+      [
+        "east-gate",
+        "east-yard"
+      ],
+      [
+        "east-yard",
+        "east-canal"
+      ],
+      [
+        "east-junction",
+        "station-east"
+      ],
+      [
+        "west-junction",
+        "station-west"
       ]
     ],
     "facades": {
       "station": {
-        "x": 501,
-        "y": 211,
+        "x": 549.5,
+        "y": 249.5,
         "w": 154,
         "h": 92
       },
       "club": {
         "x": 337,
-        "y": 306,
+        "y": 326.5,
         "w": 128,
         "h": 86
       },
       "gallery": {
-        "x": 663,
-        "y": 306,
+        "x": 655,
+        "y": 326,
         "w": 128,
         "h": 86
       },
       "meat": {
-        "x": 395,
-        "y": 450,
+        "x": 394.5,
+        "y": 431,
         "w": 128,
         "h": 86
       },
       "salon": {
         "x": 646,
-        "y": 450,
+        "y": 429.5,
         "w": 128,
         "h": 86
       },
       "dining": {
-        "x": 180,
-        "y": 464,
+        "x": 211.5,
+        "y": 503,
         "w": 136,
         "h": 91
       },
       "idol-square": {
-        "x": 509,
-        "y": 320,
+        "x": 551,
+        "y": 307,
         "w": 130,
         "h": 72
       },
       "discard-funeral": {
-        "x": 860,
-        "y": 473,
+        "x": 899,
+        "y": 459.5,
         "w": 146,
         "h": 100
       },
       "relay-gym": {
         "x": 380,
-        "y": 108,
+        "y": 124,
         "w": 140,
         "h": 88
       }
