@@ -1,0 +1,31 @@
+{
+  "id": "station-worker-evening",
+  "location": "station",
+  "zone": "concourse",
+  "time": {
+    "year": 2070,
+    "phase": "late-afternoon",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "worker",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "repair",
+    "logistics"
+  ],
+  "anchors": [
+    {
+      "id": "B01",
+      "state": "before"
+    },
+    {
+      "id": "J01"
+    }
+  ],
+  "subject": "B01の持ち手を選ぶ客と受付担当者、台車動線の競合。"
+}

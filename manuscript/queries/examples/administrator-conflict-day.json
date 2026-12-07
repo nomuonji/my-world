@@ -1,0 +1,22 @@
+{
+  "id": "administrator-conflict-day",
+  "location": "city-hall",
+  "zone": "counter",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "administrator",
+    "lens": "institutional",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "governance"
+  ],
+  "anchors": [],
+  "subject": "施設の貸出と騒音をめぐる別々の相談者。"
+}

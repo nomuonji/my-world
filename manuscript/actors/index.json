@@ -1,0 +1,66 @@
+{
+  "visitor": {
+    "name": "通行者",
+    "access": [
+      "public"
+    ],
+    "attention": "移動の妨げ、気になる形、距離。内部の事情を知っているとは限らない。"
+  },
+  "customer": {
+    "name": "客",
+    "access": [
+      "public",
+      "staff-or-customer"
+    ],
+    "attention": "価格・待ち時間・見た目・使い勝手。店の原価や別の客の内心は不可視。"
+  },
+  "worker": {
+    "name": "現地の担当作業者",
+    "access": [
+      "public",
+      "staff",
+      "staff-or-customer"
+    ],
+    "attention": "手元、道具、時間、安全、材料の不足。担当外の部屋には入らない。"
+  },
+  "courier": {
+    "name": "配送員",
+    "access": [
+      "public",
+      "staff"
+    ],
+    "attention": "受渡し時刻、積載、搬送の障害。配送業務の範囲以外は入らない。"
+  },
+  "craftsperson": {
+    "name": "修理職人",
+    "access": [
+      "public",
+      "staff-or-customer"
+    ],
+    "attention": "接合部・寸法・工賃・仕上がりと客の判断。"
+  },
+  "resident": {
+    "name": "居住者",
+    "access": [
+      "public",
+      "resident"
+    ],
+    "attention": "自分の生活と維持費、慣れた経路、家の物。"
+  },
+  "student": {
+    "name": "生徒",
+    "access": [
+      "public",
+      "school-member",
+      "resident"
+    ],
+    "attention": "学習・友人の反応・手で試せる物。大人の作業を代行しない。"
+  },
+  "administrator": {
+    "name": "行政担当者",
+    "access": [
+      "public"
+    ],
+    "attention": "施設利用・時間・規則と異なる利害。個別相談内容や他者の内心は描かない。"
+  }
+}

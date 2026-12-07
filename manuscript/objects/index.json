@@ -1,0 +1,27 @@
+{
+  "B01": {
+    "ref": "C08",
+    "year": 2070,
+    "states": {
+      "before": "右取っ手が壊れ、朱色の交換品はまだ取り付けていない。",
+      "during": "朱色の右取っ手を取り付ける途中。",
+      "after": "右取っ手交換済み。"
+    },
+    "kind": "instance"
+  },
+  "K01": {
+    "ref": "C08",
+    "year": 2070,
+    "kind": "design-example"
+  },
+  "J01": {
+    "ref": "C08",
+    "year": 2070,
+    "kind": "design-example"
+  },
+  "F01": {
+    "ref": "C08",
+    "year": 2070,
+    "kind": "design-example"
+  }
+}

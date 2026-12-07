@@ -16,4 +16,4 @@ jobs:
         with:
           node-version: '22'
       - run: node manuscript/build.mjs --check
-      - run: node --test manuscript/build.test.mjs
+      - run: node --test manuscript/build.test.mjs manuscript/tests/query-compile.test.mjs

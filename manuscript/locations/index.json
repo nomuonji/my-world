@@ -1,0 +1,446 @@
+{
+  "region": {
+    "name": "汐継市の都市圏",
+    "refs": [
+      "C06",
+      "M01"
+    ],
+    "systems": [
+      "transit",
+      "agriculture",
+      "industry",
+      "utilities"
+    ],
+    "traits": "北台地・東西鉄道・南運河・東工業・西低地の地形配置。",
+    "zones": {
+      "overlook": {
+        "systems": [
+          "transit",
+          "agriculture",
+          "industry",
+          "utilities"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "台地の南縁の見晴らし。遠景の地形関係を優先、施設の内部は見えない。"
+      }
+    }
+  },
+  "station": {
+    "name": "中央の汐継駅",
+    "refs": [
+      "C06",
+      "C07"
+    ],
+    "systems": [
+      "transit",
+      "commerce",
+      "repair",
+      "logistics"
+    ],
+    "traits": "東西鉄道の高架と駅ビル、南に旧貨物線商業地。",
+    "zones": {
+      "concourse": {
+        "systems": [
+          "transit",
+          "commerce",
+          "repair",
+          "logistics"
+        ],
+        "access": "public",
+        "anchors": [
+          "B01",
+          "J01",
+          "F01",
+          "K01"
+        ],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "地上二階の受渡し階。改札・受付・通勤導線と台車用区画。"
+      },
+      "platform": {
+        "systems": [
+          "transit"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "ホームの安全境界、改札側への階段。工房内部は見えない。"
+      }
+    }
+  },
+  "station-south": {
+    "name": "駅南・旧貨物線商業地",
+    "refs": [
+      "C06",
+      "C07",
+      "M01"
+    ],
+    "systems": [
+      "commerce",
+      "repair",
+      "logistics",
+      "fashion",
+      "play",
+      "media"
+    ],
+    "traits": "北に駅連絡橋、南に運河。旧架構の柱列と後から追加された庇。",
+    "zones": {
+      "street": {
+        "systems": [
+          "commerce",
+          "repair",
+          "logistics",
+          "play",
+          "media"
+        ],
+        "access": "public",
+        "anchors": [
+          "J01",
+          "F01"
+        ],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "通りから見える開口と店先。夜は閉店・清掃・配送の状態に切り替える。"
+      },
+      "workshop": {
+        "systems": [
+          "repair",
+          "commerce"
+        ],
+        "access": "staff-or-customer",
+        "anchors": [
+          "B01"
+        ],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "店内の作業台と受付側。客は受付側から、職人は安全な作業位置から見る。"
+      },
+      "clothing": {
+        "systems": [
+          "fashion",
+          "commerce"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "衣料品店の鏡・試着のための陳列。個室内は撮らない。"
+      },
+      "square": {
+        "systems": [
+          "play",
+          "commerce",
+          "media"
+        ],
+        "access": "public",
+        "anchors": [
+          "J01"
+        ],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "小広場、通行余地、遊具の実際の操作面。"
+      }
+    }
+  },
+  "north-housing": {
+    "name": "北の台地の団地",
+    "refs": [
+      "C06",
+      "C07"
+    ],
+    "systems": [
+      "housing",
+      "care",
+      "education",
+      "ritual",
+      "play"
+    ],
+    "traits": "旧集合住宅と学校、徒歩でつながる生活施設。",
+    "zones": {
+      "apartment": {
+        "systems": [
+          "housing"
+        ],
+        "access": "resident",
+        "anchors": [
+          "K01",
+          "B01"
+        ],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "住戸内。窓の向こうは向かいの棟。私室は同居者の同意のある範囲。"
+      },
+      "courtyard": {
+        "systems": [
+          "housing",
+          "play"
+        ],
+        "access": "public",
+        "anchors": [
+          "J01"
+        ],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "棟間の通路と休憩場所。窓の内部を覗き込まない。"
+      },
+      "clinic": {
+        "systems": [
+          "care"
+        ],
+        "access": "staff-or-customer",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "外来待合と器具調整受付。診療室内部や個人情報は描かない。"
+      },
+      "school": {
+        "systems": [
+          "education"
+        ],
+        "access": "school-member",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "技術室、教員と生徒の授業中。"
+      },
+      "memorial": {
+        "systems": [
+          "ritual"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "共同墓地に接した記憶の作業所。"
+      }
+    }
+  },
+  "canal-market": {
+    "name": "運河北岸西側の市場",
+    "refs": [
+      "C06",
+      "C04"
+    ],
+    "systems": [
+      "food",
+      "commerce",
+      "logistics"
+    ],
+    "traits": "東西運河、荷場と公共食堂が隣接。",
+    "zones": {
+      "sales": {
+        "systems": [
+          "food",
+          "commerce"
+        ],
+        "access": "public",
+        "anchors": [
+          "K01"
+        ],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "売場からガラス越しに作業室の一部だけ見える。"
+      },
+      "loading": {
+        "systems": [
+          "logistics",
+          "food"
+        ],
+        "access": "staff",
+        "anchors": [
+          "F01",
+          "K01"
+        ],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "衛生区画の外側の検品と荷捌き。"
+      }
+    }
+  },
+  "east-recycling": {
+    "name": "東の工業・回収地区",
+    "refs": [
+      "C06",
+      "C04",
+      "C03"
+    ],
+    "systems": [
+      "industry",
+      "waste",
+      "logistics",
+      "utilities"
+    ],
+    "traits": "工業施設、回収棟、運河南岸の設備。",
+    "zones": {
+      "factory": {
+        "systems": [
+          "industry",
+          "logistics"
+        ],
+        "access": "staff",
+        "anchors": [
+          "F01"
+        ],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "生産ラインの安全な作業位置。"
+      },
+      "sorting": {
+        "systems": [
+          "waste",
+          "logistics"
+        ],
+        "access": "staff",
+        "anchors": [
+          "K01",
+          "F01"
+        ],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "洗浄・分別ライン。稼働時間外は保守や停止状態も許容。"
+      },
+      "pumpwalk": {
+        "systems": [
+          "utilities"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "ポンプ・変電設備の柵外歩道。制御室内は見えない。"
+      }
+    }
+  },
+  "west-lowland": {
+    "name": "西の河川低地",
+    "refs": [
+      "C06",
+      "W08"
+    ],
+    "systems": [
+      "agriculture",
+      "logistics"
+    ],
+    "traits": "河川堤防と農地、集荷所が市街へ続く。",
+    "zones": {
+      "field": {
+        "systems": [
+          "agriculture"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "畦の公共側から畑を見る。農作物の生産を優先。"
+      },
+      "collection": {
+        "systems": [
+          "agriculture",
+          "logistics"
+        ],
+        "access": "staff",
+        "anchors": [
+          "F01"
+        ],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "集荷所の検品と箱の交換。"
+      }
+    }
+  },
+  "city-hall": {
+    "name": "市役所",
+    "refs": [
+      "C02",
+      "W02"
+    ],
+    "systems": [
+      "governance"
+    ],
+    "traits": "市内の公共施設。具体的な街区は未確定で窓外の位置を断定しない。",
+    "zones": {
+      "counter": {
+        "systems": [
+          "governance"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "施設利用相談窓口と公開待合。"
+      }
+    }
+  }
+}

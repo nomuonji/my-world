@@ -1,0 +1,27 @@
+{
+  "id": "bag-after-repair",
+  "location": "north-housing",
+  "zone": "apartment",
+  "time": {
+    "year": 2070,
+    "phase": "night",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "resident",
+    "lens": "object",
+    "scale": "close",
+    "height": "seated"
+  },
+  "focus": [
+    "housing"
+  ],
+  "anchors": [
+    {
+      "id": "B01",
+      "state": "after"
+    }
+  ],
+  "subject": "帰宅後に机へ置いた通勤バッグの接合と摩耗を見る。"
+}
