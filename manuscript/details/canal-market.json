@@ -77,5 +77,80 @@
     "name": "片付けの小さな遊び",
     "visible": "返却口に皿の大きさで違う音が鳴る単純な金属受け。成人客が試して笑う一方、厨房職員は普通に回収し、使わない返却口もある。",
     "cause": "必要作業を楽しくするが仕事を客に押し付けない。"
+  },
+  {
+    "id": "d062",
+    "location": "canal-market",
+    "zone": "sales",
+    "system": "food",
+    "layer": "language",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N01",
+      "N05",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "説明を選べる値札",
+    "visible": "価格の数字を最も大きくし、供給元と保存条件は小さい別欄。来歴を詳しく知りたい人向けに紙の資料を脇へ置く。全商品を道徳的な色で分類しない。",
+    "cause": "情報を知る自由と、買う際の負担の抑制。",
+    "keywords": [
+      "値札",
+      "産地",
+      "保存"
+    ]
+  },
+  {
+    "id": "d063",
+    "location": "canal-market",
+    "zone": "loading",
+    "system": "food",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C04",
+      "M01",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "濡れる側の床",
+    "visible": "洗浄室の前だけ水に強い床仕上げと排水溝、乾いた検品室との間に低い水返し。搬入箱の車輪の跡は乾いた側に続く。",
+    "cause": "物質の流れを衛生条件で分ける。",
+    "keywords": [
+      "排水",
+      "洗浄",
+      "床"
+    ]
+  },
+  {
+    "id": "d064",
+    "location": "canal-market",
+    "zone": "dining",
+    "system": "hospitality",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N03",
+      "W05",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "音の違う返却受け",
+    "visible": "返却口の金属板の下に交換できる薄い弾性材。皿を置く位置で音は違うが、衝撃を減らして割れを防ぐ。厨房側に手入れ用の留め具。",
+    "cause": "遊びは実用と作業者の負担を壊さない範囲で成立。",
+    "keywords": [
+      "返却",
+      "音",
+      "皿"
+    ]
   }
 ]

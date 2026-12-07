@@ -136,5 +136,154 @@
     "name": "記念品の無名の修理",
     "visible": "亡くなった人が使った茶碗の補修相談。記憶の持ち主が持ち込んだ紙袋と、現物の破片が安全な受け皿に置かれる。",
     "cause": "死者との関係は物を通して更新される。"
+  },
+  {
+    "id": "d043",
+    "location": "north-housing",
+    "zone": "courtyard",
+    "system": "housing",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "C07",
+      "W08",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "団地の共同物干し",
+    "visible": "直径約32mmの古い鋼管に、新しい樹脂製の雨除け端栓。物干しの穴は風向と日照に合わせた列で、使われない端の一列には蜘蛛の巣。床に排水勾配と水跡。",
+    "cause": "建築の寿命と生活の変化が同じ部材に残る。",
+    "keywords": [
+      "物干し",
+      "雨",
+      "鋼管"
+    ]
+  },
+  {
+    "id": "d057",
+    "location": "north-housing",
+    "zone": "apartment",
+    "system": "housing",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "C07",
+      "M06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "暮らしの二つの光源",
+    "visible": "古い天井の配線口に交換した小型照明。料理する手元の白色灯は台所から漏れ、居室は暖色の読書灯。窓からは曇天の冷たい光。家具の影の方向を光源に合わせる。",
+    "cause": "光は生活行為・建築・費用の結果。",
+    "keywords": [
+      "照明",
+      "台所",
+      "窓"
+    ]
+  },
+  {
+    "id": "d058",
+    "location": "north-housing",
+    "zone": "apartment",
+    "system": "housing",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "N02",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "受け継いだ鍵",
+    "visible": "旧型の鍵と新しい共用玄関用の樹脂タグを別の輪に留めた鍵束。掌で擦れた真鍮と新しい樹脂の差。鍵の刻みは見せるが実在する鍵の複製図ではない。",
+    "cause": "生活の時間差と制度の更新が携行品に残る。",
+    "keywords": [
+      "鍵",
+      "玄関",
+      "真鍮"
+    ]
+  },
+  {
+    "id": "d059",
+    "location": "north-housing",
+    "zone": "clinic",
+    "system": "care",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "C04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "待つ人と専門職",
+    "visible": "器具の調整待ちの成人が別の色のグリップを指す。担当者は装着可能な型を確認し、休憩に入る職員は引継ぎ用の棚へ札を戻す。診療記録は見せない。",
+    "cause": "尊厳、選択、労働時間を同時に扱う。",
+    "keywords": [
+      "休憩",
+      "引継ぎ",
+      "グリップ"
+    ]
+  },
+  {
+    "id": "d060",
+    "location": "north-housing",
+    "zone": "school",
+    "system": "education",
+    "layer": "language",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N06",
+      "W06",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "間違いの標本棚",
+    "visible": "失敗した工作物の横に、なぜ失敗したかを短く記した生徒の札。失敗の点数や氏名を展示せず、正解の見本と同じ高さに置く。",
+    "cause": "新しい意味は誤りを共有することでも生まれる。",
+    "keywords": [
+      "失敗",
+      "標本",
+      "札"
+    ]
+  },
+  {
+    "id": "d061",
+    "location": "north-housing",
+    "zone": "memorial",
+    "system": "ritual",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W06",
+      "C05",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "増え続けない記念場所",
+    "visible": "既存墓地の外縁に小さな屋根と共用の花台、入替可能な記念品の棚。永久に物を増やせない容量のため、持ち帰りの箱も置く。",
+    "cause": "記憶の永続への願いと土地・保守の有限性。",
+    "keywords": [
+      "墓地",
+      "花台",
+      "記念"
+    ]
   }
 ]
