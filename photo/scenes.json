@@ -444,6 +444,24 @@
       ]
     },
     {
+      "id": "truck-market",
+      "title": "車体商店街",
+      "region": "station-south",
+      "place": "汐継市・車体商店街（位置未確定）",
+      "time": "未来の日本 · 雨上がりの夕方",
+      "actor": "買い物客",
+      "description": "立体車庫に独立した車体店舗が入り、車両の入れ替えが商店街の構成を変える。装飾された車体と日常の商いが同居する構想景観。",
+      "file": "truck-market.webp",
+      "query": null,
+      "source": null,
+      "status": "採用構想景観・位置未確定",
+      "unlocated": true,
+      "links": [
+        "favorite-portrait",
+        "mixed-housing-night"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
