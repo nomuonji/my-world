@@ -1,0 +1,29 @@
+{
+  "id": "borrowed-shame-reading",
+  "location": "north-housing",
+  "zone": "reading-room",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "spring",
+    "weather": "clear"
+  },
+  "observer": {
+    "actor": "visitor",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "memory-library"
+  ],
+  "anchors": [],
+  "subject": "北台地の普通の団地図書室の閲覧机。古いミニコミ誌と現在の紙片を群青の小さな扇形索引器で並べる。『借り恥』という語の古い否定的用例と後年の自発的参加の用例が併存する。成人読者が自分の手製の鳥の仮面を袋から半分出して笑い、同席の成人が新しい用例を紙片に書く。隣では別の利用者が普通の本を読み続ける。小さな新文化が公共施設の一角を変えた写真。",
+  "detailIds": [
+    "d233",
+    "d234",
+    "d235",
+    "d236",
+    "d237"
+  ]
+}
