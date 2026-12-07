@@ -368,6 +368,25 @@
       ]
     },
     {
+      "id": "shipyard-beach",
+      "title": "造船所の向かいの海水浴場",
+      "region": "coastal-port",
+      "place": "沿岸部・海水浴場（位置未確定）",
+      "time": "未来の日本 · 夏 · 昼",
+      "actor": "海沿いの通行者",
+      "description": "対岸で造船業が営まれる湾の海水浴場。夏の行楽と産業が同じ視野に入り、鉄骨の日除けや浮桟橋にも地域の物質文化が表れる。",
+      "file": "shipyard-beach.webp",
+      "query": null,
+      "source": null,
+      "status": "採用構想景観・位置未確定",
+      "unlocated": true,
+      "links": [
+        "canal-life",
+        "mixed-housing-night",
+        "discard-funeral"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
