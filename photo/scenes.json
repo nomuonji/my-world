@@ -196,5 +196,167 @@
         "club"
       ]
     }
-  ]
+  ],
+  "spatial": {
+    "schema": 1,
+    "unit": "schematic",
+    "bounds": [
+      1000,
+      680
+    ],
+    "nodes": [
+      {
+        "id": "station",
+        "x": 501,
+        "y": 265,
+        "label": "汐継駅",
+        "scene": "station"
+      },
+      {
+        "id": "south-exit",
+        "x": 501,
+        "y": 307,
+        "label": "南口"
+      },
+      {
+        "id": "west-junction",
+        "x": 301,
+        "y": 375,
+        "label": "西側の通り"
+      },
+      {
+        "id": "east-junction",
+        "x": 695,
+        "y": 375,
+        "label": "東側の通り"
+      },
+      {
+        "id": "junction",
+        "x": 501,
+        "y": 375,
+        "label": "駅南通り"
+      },
+      {
+        "id": "club",
+        "x": 365,
+        "y": 330,
+        "label": "共同利用室",
+        "scene": "club"
+      },
+      {
+        "id": "gallery",
+        "x": 635,
+        "y": 330,
+        "label": "貸し展示販売室",
+        "scene": "gallery"
+      },
+      {
+        "id": "meat",
+        "x": 407,
+        "y": 437,
+        "label": "豚のかえし",
+        "scene": "meat"
+      },
+      {
+        "id": "salon",
+        "x": 631,
+        "y": 437,
+        "label": "裏晴れ",
+        "scene": "salon"
+      },
+      {
+        "id": "market-turn",
+        "x": 301,
+        "y": 510,
+        "label": "市場へ"
+      },
+      {
+        "id": "dining",
+        "x": 215,
+        "y": 531,
+        "label": "公共食堂",
+        "scene": "dining"
+      }
+    ],
+    "edges": [
+      [
+        "station",
+        "south-exit"
+      ],
+      [
+        "south-exit",
+        "junction"
+      ],
+      [
+        "junction",
+        "west-junction"
+      ],
+      [
+        "junction",
+        "east-junction"
+      ],
+      [
+        "junction",
+        "club"
+      ],
+      [
+        "junction",
+        "gallery"
+      ],
+      [
+        "west-junction",
+        "meat"
+      ],
+      [
+        "east-junction",
+        "salon"
+      ],
+      [
+        "west-junction",
+        "market-turn"
+      ],
+      [
+        "market-turn",
+        "dining"
+      ]
+    ],
+    "facades": {
+      "station": {
+        "x": 501,
+        "y": 211,
+        "w": 154,
+        "h": 92
+      },
+      "club": {
+        "x": 337,
+        "y": 286,
+        "w": 128,
+        "h": 86
+      },
+      "gallery": {
+        "x": 663,
+        "y": 286,
+        "w": 128,
+        "h": 86
+      },
+      "meat": {
+        "x": 395,
+        "y": 467,
+        "w": 128,
+        "h": 86
+      },
+      "salon": {
+        "x": 646,
+        "y": 467,
+        "w": 128,
+        "h": 86
+      },
+      "dining": {
+        "x": 180,
+        "y": 464,
+        "w": 136,
+        "h": 91
+      }
+    }
+  }
 }

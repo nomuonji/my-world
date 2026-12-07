@@ -28,3 +28,21 @@ export function unpackStoredPhotos(c,buffer){
  }
  throw Error('素材パックが途中で切れています');
 }
+
+export function validateSpatial(c){
+ const g=c.spatial;
+ if(g?.schema!==1||g.unit!=='schematic'||!Array.isArray(g.bounds)||g.bounds.length!==2||!g.bounds.every(n=>Number.isFinite(n)&&n>0)||!Array.isArray(g.nodes)||!Array.isArray(g.edges))throw Error('Invalid spatial plan');
+ const ids=new Set(),seen=new Set(),scenes=new Set(c.scenes.filter(s=>s.region!=='region').map(s=>s.id)),[w,h]=g.bounds;
+ for(const n of g.nodes){if(!/^[a-z0-9-]+$/.test(n.id)||ids.has(n.id)||!n.label||!Number.isFinite(n.x)||!Number.isFinite(n.y)||n.x<0||n.y<0||n.x>w||n.y>h)throw Error('Invalid spatial node');ids.add(n.id);if(n.scene){if(!scenes.has(n.scene)||seen.has(n.scene))throw Error('Invalid spatial scene');seen.add(n.scene);const f=g.facades?.[n.scene];if(!f||![f.x,f.y,f.w,f.h].every(Number.isFinite)||f.w<=0||f.h<=0||f.x-f.w/2<0||f.x+f.w/2>w||f.y-f.h/2<0||f.y+f.h/2>h)throw Error('Invalid facade');}}
+ if(seen.size!==scenes.size)throw Error('Missing spatial scene');
+ const edgeIds=new Set();for(const e of g.edges){if(!Array.isArray(e)||e.length!==2||e[0]===e[1]||e.some(id=>!ids.has(id)))throw Error('Invalid spatial edge');const k=[...e].sort().join('/');if(edgeIds.has(k))throw Error('Duplicate spatial edge');edgeIds.add(k);}
+ const visit=new Set([g.nodes[0].id]);let changed=true;while(changed){changed=false;for(const [a,b] of g.edges){if(visit.has(a)&&!visit.has(b)){visit.add(b);changed=true;}if(visit.has(b)&&!visit.has(a)){visit.add(a);changed=true;}}}if(visit.size!==ids.size)throw Error('Disconnected spatial plan');
+ return g;
+}
+export function walkPath(g,from,to){
+ if(!g.nodes.some(n=>n.id===from)||!g.nodes.some(n=>n.id===to))return [];
+ const pending=[[from]],visited=new Set([from]);
+ while(pending.length){const p=pending.shift(),last=p.at(-1);if(last===to)return p;for(const [a,b] of g.edges){const n=a===last?b:b===last?a:null;if(n&&!visited.has(n)){visited.add(n);pending.push([...p,n]);}}}return [];
+}
+export function sceneNode(g,id){return g.nodes.find(n=>n.scene===id);}
+export function direction(g,from,to){const a=g.nodes.find(n=>n.id===from),b=g.nodes.find(n=>n.id===to);if(!a||!b||from===to)return '';const dx=b.x-a.x,dy=b.y-a.y;return Math.abs(dx)>Math.abs(dy)?dx>0?'東':'西':dy>0?'南':'北';}
