@@ -1,0 +1,25 @@
+{
+  "id": "facing-windows-evening",
+  "location": "north-housing",
+  "zone": "facing-court",
+  "time": {
+    "year": 2070,
+    "phase": "late-afternoon",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "visitor",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "window-gift"
+  ],
+  "anchors": [],
+  "subject": "初冬の夕暮れ、普通の五階建て日本の団地を中庭の目の高さから斜めに見上げる。中心は一枚の腰窓の中、深紅の布帆と乳白の大小の月が黒い奥板の手前で重なる。別の窓に青白い魚列、木の動物のくだらない行列。大多数は普通のカーテン・消灯窓・生活灯。買い物帰りの成人二人が窓を指さし、別の人は自転車を押して通過。祭りも広告もない平日。",
+  "detailIds": [
+    "d401"
+  ]
+}
