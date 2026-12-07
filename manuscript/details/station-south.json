@@ -798,6 +798,9 @@
     "accountability": {
       "role": "support",
       "rationale": "雰囲気のため全室をスポットライトで照らすより、使用中の机と安全動線を別回路にした方が少人数でも開けられる。"
-    }
+    },
+    "phases": [
+      "night"
+    ]
   }
 ]
