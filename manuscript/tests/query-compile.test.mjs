@@ -24,3 +24,6 @@ test('detail changes propagate and broken detail references fail',()=>{const d=s
 
 test('subject-specific new detail is selected ahead of generic candidates',()=>{const q=station();q.focus=['repair'];q.anchors=[];q.subject='ばね秤でバックルの荷重を測る';const r=resolveQuery(q,w);assert.equal(r.trace.details[0],'d046');assert.ok(r.prompt.includes('ばね秤'));assert.ok(r.trace.details.length<=4);});
 test('every existing observation zone has at least one local detail',()=>{for(const [id,l] of Object.entries(w.locations))for(const zone of Object.keys(l.zones))assert.ok(Object.values(w.details).some(e=>e.location===id&&e.zone===zone),id+'/'+zone);});
+
+test('every detail requires distinct nonempty accountability with a valid role',()=>{for(const patch of [e=>delete e.accountability,e=>e.accountability.rationale=' ',e=>e.accountability.role='decoration',e=>e.accountability.rationale=e.cause]){const d=structuredClone(w);patch(d.details.d001);assert.throws(()=>validateWorld(d),/detail accountability/);}});
+test('trace exposes the selected detail rationale without mixing alternatives into the rendering prompt',()=>{const q=station();q.focus=['repair'];q.anchors=[];q.detailIds=['d001'];const a=resolveQuery(q,w);assert.deepEqual(a.trace.detailAccountability,[{id:'d001',...w.details.d001.accountability}]);assert.ok(!a.prompt.includes(w.details.d001.accountability.rationale));});
