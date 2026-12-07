@@ -1,0 +1,28 @@
+{
+  "id": "turn-mark-customer",
+  "location": "station-south",
+  "zone": "turn-mark-shop",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "customer",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "turn-mark-trade"
+  ],
+  "anchors": [],
+  "subject": "朱赤と青紫の豚の返し紋の庇を斜めから見ながら、同じ造形の帯が付いた食品を買う。意匠と食肉販売が一つの商売として成立する瞬間。",
+  "detailIds": [
+    "d191",
+    "d192",
+    "d193",
+    "d201"
+  ]
+}

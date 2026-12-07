@@ -2002,5 +2002,699 @@
       "day",
       "late-afternoon"
     ]
+  },
+  {
+    "id": "d191",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W05",
+      "N07",
+      "C09",
+      "M07"
+    ],
+    "fromYear": 2070,
+    "name": "豚と部位図が同じ庇になる",
+    "visible": "幅約3.6m、奥行き0.9mの乳白の平行ルーバーを朱赤の縁と青紫の端面で組む。通り沿いでは各板の朱赤輪郭が一頭の横向きの丸い豚に重なる。受渡し側へ回った位置では板の端面の色分けが、胴・肩・脚を区切った抽象的な部位図を作る。この斜めの観測点では豚の丸い鼻と胴がまだ読め、手前側の青紫の仕切りが部分的に現れる。血や傷は描かない。",
+    "cause": "食べる物の出発点と売場の楽しさを一つの商標にする。",
+    "coverage": [
+      "subject"
+    ],
+    "keywords": [
+      "返し紋",
+      "豚",
+      "庇"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "豚のキャラクターと別の部位図を隣に印刷すれば意味は別々の看板になる。板の重なりが視点で変わる同じ実物なら、客が移動するだけで読む意味が変わる。寸法はこの店の創作仮説。"
+    }
+  },
+  {
+    "id": "d192",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W05",
+      "W06",
+      "N07",
+      "M07"
+    ],
+    "fromYear": 2070,
+    "name": "包みを開く前に豚が寝返る",
+    "visible": "白い肉用の密封トレーの外側に紙の朱赤帯。帯を引き抜くと帯の窓から見える印刷輪郭が丸い豚から横向きの抽象部位図へ変わる。食品の密封と価格ラベルには触れない。",
+    "cause": "受渡し後にも店の造形と商品の由来が一つの動作で結び直される。",
+    "coverage": [
+      "subject"
+    ],
+    "keywords": [
+      "包装",
+      "帯",
+      "寝返り"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "説明文を貼るだけでは包みを触る行為と意味が独立する。紙帯の窓と下の印刷の相対移動で二面を作る。衛生表示は機構に依存させない。"
+    }
+  },
+  {
+    "id": "d193",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "object",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W03",
+      "W05",
+      "N08",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "同じ商売をする二人",
+    "visible": "白い衛生上着の販売者が冷蔵ケースから注文品を取り、青紫の短い上着の造形担当が店の公開受渡し台で帯の動きを客に示す。二人は同じ品を渡す動作を連続して行う。造形担当は食品を直接扱わない。",
+    "cause": "見物される演者と商売の主体を分離せず、技能の境界を守りながら共に売る。",
+    "coverage": [
+      "subject"
+    ],
+    "keywords": [
+      "受渡し",
+      "造形",
+      "販売"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "別舞台に奇抜な衣装の演者を立たせるだけなら見物と取引は無関係。包装と受渡しという商品に必要な行為を造形者の仕事にする。"
+    }
+  },
+  {
+    "id": "d194",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "W07",
+      "N08",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "意匠なしの注文口",
+    "visible": "同じ冷蔵ケースの端に、無地の包装で速く受け取るための短い受渡し面。値札は品目と量と価格だけ、造形付きの帯は別料金の選択肢。",
+    "cause": "遊びへの参加が食料の購入条件にならない。",
+    "coverage": [
+      "nearby"
+    ],
+    "keywords": [
+      "無地",
+      "価格",
+      "注文"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "すべての商品に意匠料を上乗せすれば楽しさが購入の義務になる。無地の受渡しと選択可能な造形商品を同じ店に残す。"
+    }
+  },
+  {
+    "id": "d195",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N07",
+      "N08",
+      "W07",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "裏面の設計見本",
+    "visible": "受渡し台に掌大の厚い三枚の試作板。朱赤の輪郭、青紫の端面、乳白の空白が角度で重なる。ロゴの図面を長い説明文で掲示せず、見本の横に短い商品名だけ置く。",
+    "cause": "造形の構造を人が実物で試せる商品になる。",
+    "coverage": [
+      "nearby"
+    ],
+    "keywords": [
+      "見本",
+      "板",
+      "重なり"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "ポスターで二つの完成図を並べると手に取る理由がない。小型の実物は同じ重なりの原理を試す物としても売れる。"
+    }
+  },
+  {
+    "id": "d196",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W08",
+      "C04",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "冷蔵ケースの取引面",
+    "visible": "ガラスの内側に整然と並ぶ密封された小売用食肉。表面は清潔、外側の造形受渡し台と食品を扱う面は別。ケースの結露は冷気のある縁に限られる。",
+    "cause": "意匠より先に食品の衛生と温度維持が成立する。",
+    "coverage": [
+      "nearby"
+    ],
+    "keywords": [
+      "冷蔵",
+      "ガラス",
+      "食品"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "豚の意匠そのものを食品の調理面にすれば清掃と食材接触が複雑になる。造形は非接触側へ置き、冷蔵を独立させる。"
+    }
+  },
+  {
+    "id": "d197",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W05",
+      "W06",
+      "N07",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "帯を戻す小さな治具",
+    "visible": "受渡し台の横の青紫の樹脂枠に紙帯を差すと窓と輪郭が正しい位置に戻る。枠の口は紙を傷めない丸み。購入客に包装の戻し作業は課さない。",
+    "cause": "造形の再現精度と販売者の作業時間が治具の形になる。",
+    "coverage": [
+      "nearby"
+    ],
+    "keywords": [
+      "治具",
+      "帯",
+      "枠"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "手で毎回位置合わせする方が部品は少ないが混雑時に時間が増える。紙だけを扱う枠で位置を揃える。"
+    }
+  },
+  {
+    "id": "d198",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W03",
+      "W05",
+      "N08",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "造形者の仕事着",
+    "visible": "成人造形者の短い青紫のジャケットは袖と肩が手を伸ばせる形。片側の袖の乳白線は庇の板を組む方向と同じ。身に着けること自体が実際の仕事の識別と造形の一部。着ぐるみではない。",
+    "cause": "外見を見世物にせず、共同商品の作り手として装いに役を持たせる。",
+    "coverage": [
+      "people"
+    ],
+    "keywords": [
+      "服",
+      "袖",
+      "造形者"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "一般のイベント衣装を着せると店との関係が弱い。包装の作業と同じ向きの線、作業しやすい袖で店の造形と身体を結ぶ。"
+    }
+  },
+  {
+    "id": "d199",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "interaction",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W05",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "角度を探す客と急ぐ客",
+    "visible": "一人の成人客は立ち止まって庇を見上げ、半歩だけ受渡し側へ動く。別の客は意匠を見ず食品の価格を確認して無地の品を受け取る。通勤者が前を通る。",
+    "cause": "面白さは買い物の選択肢で、全員の鑑賞を求めない。",
+    "coverage": [
+      "people"
+    ],
+    "keywords": [
+      "客",
+      "角度",
+      "通勤"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "群衆全員を見上げさせると啓蒙ショーになる。違う行為を並存させ、光学的に変わる角度を探す人だけが立ち止まる。"
+    }
+  },
+  {
+    "id": "d200",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "interaction",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W03",
+      "W04",
+      "N07",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "買った品を試す掌",
+    "visible": "観測者の視界の下端に自分の片手と初冬の無地の袖。紙帯の端を自分の親指で引く。造形者は指を離し、客が動かせる余地を残す。",
+    "cause": "自分の行為で意味が変わる瞬間を客が持つ。",
+    "coverage": [
+      "people"
+    ],
+    "keywords": [
+      "掌",
+      "帯",
+      "親指"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "売り手が紙をすべて動かすと客は受動的な観覧者になる。引く部分を客の掌の近くに置く。"
+    }
+  },
+  {
+    "id": "d201",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C06",
+      "C07",
+      "N07",
+      "M01",
+      "M07"
+    ],
+    "fromYear": 2070,
+    "name": "斜めに二面を読む店の角",
+    "visible": "旧架構の柱間から新しい庇がせり出すが、歩道の共通通行幅は残す。店の受渡し口は通りへ正対せず浅く斜めに引き込む。庇の下に短い立ち止まり域が生まれ、入口と受渡し側で同じ形を別角度から見る。",
+    "cause": "商品の形を読み直す行為が店先の平面を変える。",
+    "coverage": [
+      "architecture"
+    ],
+    "keywords": [
+      "角",
+      "受渡し",
+      "庇"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "正面一列の看板と売場なら一方向で全てが終わる。受渡し口を斜めに引いて歩行から購入への移動そのものを視点変化にする。"
+    }
+  },
+  {
+    "id": "d202",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "M01",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "新しい架構と古い柱",
+    "visible": "琺瑯ルーバーの荷重は乳白の箱形梁と細い鋼製吊り材で新設フレームに伝える。旧柱とは点検できる接合部で分け、梁端と雨樋を見せる。植物や古材の装飾を付けない。",
+    "cause": "風荷重、雨、交換、既存構造の制約を新しい造形の支持部が引き受ける。",
+    "coverage": [
+      "architecture"
+    ],
+    "keywords": [
+      "梁",
+      "吊り材",
+      "雨樋"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "装飾板を空中に浮かせると建築にならない。荷重の伝達と雨水の経路を見える部材で成立させる。"
+    }
+  },
+  {
+    "id": "d203",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "C04",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "食品と意匠の境界",
+    "visible": "冷蔵ケースは庇の奥の清潔側に収め、手洗いを必要とする作業は奥の不透明な壁で区切る。客の手が触れる意匠台は手前にあり、受渡し窓のみ両側を結ぶ。",
+    "cause": "食品の衛生と自由に触れる造形を同一の店で成立させる。",
+    "coverage": [
+      "architecture"
+    ],
+    "keywords": [
+      "ケース",
+      "壁",
+      "衛生"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "加工場を公開の舞台にすると衛生と作業安全が損なわれる。ケースと受渡し窓で必要な商品だけが境界を渡る。"
+    }
+  },
+  {
+    "id": "d204",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "close",
+      "wide"
+    ],
+    "refs": [
+      "N07",
+      "C09",
+      "M03",
+      "M07"
+    ],
+    "fromYear": 2070,
+    "name": "琺瑯の朱赤と青紫",
+    "visible": "ルーバーの広い面は光沢ある朱赤と乳白、端の小面は濃い青紫。輪郭の切れ目には細い乳白の余白。色は顔料の無関係な装飾でなく、見る方向で現れる輪郭を識別する。新しく平滑で錆を演出しない。",
+    "cause": "二つの意味が同じ材料の異なる面に割り当てられる。",
+    "coverage": [
+      "surfaces"
+    ],
+    "keywords": [
+      "琺瑯",
+      "朱赤",
+      "青紫"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "茶色い古材で全板を揃えると重なりの読みが弱くなる。高い色差と光沢面を方向別に選ぶ。これは当店の意匠で市の制服ではない。"
+    }
+  },
+  {
+    "id": "d205",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W08",
+      "C03",
+      "C07",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "庇の端の接合",
+    "visible": "ルーバーの縁を丸めた琺瑯鋼板と、裏に退避したボルト受け。板間に光と視線が通る隙間、熱膨張用の長穴は支持側だけ。手が届く位置には鋭い端を置かない。",
+    "cause": "異なる角度の輪郭を保つには板の位置と支持が必要。",
+    "coverage": [
+      "surfaces"
+    ],
+    "keywords": [
+      "接合",
+      "鋼板",
+      "隙間"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "面を一枚のプリントにすれば安価だが角度による変化がなくなる。板間距離を保つ架構と丸い端面が必要。"
+    }
+  },
+  {
+    "id": "d206",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C01",
+      "C07",
+      "M01",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "歩行面の弧",
+    "visible": "通行域の通常の灰色舗装から、店の凹部だけ新しい白っぽい緻密な舗装へ切替。立ち止まる足が多い弧状の摩耗と雨の流れを受ける細い排水部。宣伝文字を床に描かない。",
+    "cause": "新しい見る行為と旧通行の違いが足元に残る。",
+    "coverage": [
+      "surfaces"
+    ],
+    "keywords": [
+      "舗装",
+      "弧",
+      "摩耗"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "床を全面的なブランド模様にすれば公共通路まで広告化する。店の凹部だけ材を変えて歩行機能を保つ。"
+    }
+  },
+  {
+    "id": "d207",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "M06",
+      "C07",
+      "M07"
+    ],
+    "fromYear": 2070,
+    "name": "曇天で形が変わる光",
+    "visible": "昼の曇天の白い拡散光が琺瑯の広い面に鈍い反射を作り、端面の青紫は板間の遮蔽で少し暗い。受渡し面だけ中性色の直線灯。影の形だけで二面を成立させず、実際の色面で読む。",
+    "cause": "天候に左右され過ぎず、方向で形を読む商標。",
+    "coverage": [
+      "light"
+    ],
+    "keywords": [
+      "曇天",
+      "反射",
+      "光"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "強いスポットや晴天の影がないと読めない造形では曇りの日に機能しない。面の色差で形を作り、光は実際の物理条件に従わせる。"
+    },
+    "weather": [
+      "overcast"
+    ]
+  },
+  {
+    "id": "d208",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "M06",
+      "C04",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "食品の白色灯",
+    "visible": "冷蔵ケースの内側の均一な中性色光が商品の状態を見せる。庇の朱赤の反射はケースの外枠に弱く残るが、肉の色を赤い演出灯で誇張しない。",
+    "cause": "食品の状態を判断する光と店の意匠の光を分ける。",
+    "coverage": [
+      "light"
+    ],
+    "keywords": [
+      "食品",
+      "白色灯",
+      "反射"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "赤い照明を冷蔵ケースに入れると食品の色判断が変わる。ケースの光は独立させる。"
+    }
+  },
+  {
+    "id": "d209",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "background",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C09",
+      "W02",
+      "W07",
+      "N07",
+      "M07"
+    ],
+    "fromYear": 2070,
+    "name": "無印の隣店",
+    "visible": "隣の低価格店は白い壁と黒い小さな品目札だけで、派手な返し紋を使わない。客が速く受け取る小さな窓がある。造形庇と並ぶが美醜で客の人格を描き分けない。",
+    "cause": "新文化が繁盛しても別の商業美学と価格戦略が残る。",
+    "coverage": [
+      "background"
+    ],
+    "keywords": [
+      "隣店",
+      "無印",
+      "価格"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "街全体を同じ意匠に統一すると競争が消える。意匠に費用をかけない店を隣に置く。"
+    }
+  },
+  {
+    "id": "d210",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "background",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C09",
+      "N04",
+      "N07",
+      "M07"
+    ],
+    "fromYear": 2070,
+    "name": "模倣された反転の商標",
+    "visible": "通りの奥の別業者は同じような朱赤と青紫を使った平面看板を掲げるが、見る角度で変わらない。遠景なので細かな説明は読ませない。",
+    "cause": "新しい美意識は安価な模倣や表面だけの流行も生む。",
+    "coverage": [
+      "background"
+    ],
+    "keywords": [
+      "模倣",
+      "看板",
+      "奥"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全部の造形が本物の二面を持てば商業上の便乗がなくなる。平面印刷に置き換えた安価な模倣を背景に残す。"
+    }
+  },
+  {
+    "id": "d211",
+    "location": "station-south",
+    "zone": "turn-mark-shop",
+    "system": "turn-mark-trade",
+    "layer": "background",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C06",
+      "C07",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "駅南の通りの続き",
+    "visible": "奥へ向かう普通の舗装路と既存の柱列、北側への駅連絡橋の一部。新設の庇が各柱間で異なる高さにあり、海や工場内部は見えない。",
+    "cause": "既存の日本の都市に局所的な新産業が発生したことを地理で表す。",
+    "coverage": [
+      "background"
+    ],
+    "keywords": [
+      "柱列",
+      "駅",
+      "通り"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全面を異世界的な建築に取り替えれば歴史が切れる。旧柱と新設意匠の異なる寿命を同じ街路に残す。"
+    }
   }
 ]
