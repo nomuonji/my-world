@@ -26,3 +26,5 @@ test('rejected corridor is absent from the public catalog and all links',()=>{as
 test('adopted shipyard beach has a real asset without invented coordinates',()=>{const s=chooseScene(c,'shipyard-beach');assert.equal(s.id,'shipyard-beach');assert.equal(s.unlocated,true);assert.equal(sceneNode(validateSpatial(c),s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
 
 test('adopted hillside scene is a real asset without invented coordinates',()=>{const g=validateSpatial(c),s=chooseScene(c,'hillside-cemetery');assert.equal(s.id,'hillside-cemetery');assert.equal(s.unlocated,true);assert.equal(sceneNode(g,s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
+
+test('approved livestock gallery has a real image without fictitious coordinates',()=>{const s=chooseScene(c,'livestock-gallery');assert.equal(s.id,'livestock-gallery');assert.equal(s.unlocated,true);assert.equal(sceneNode(validateSpatial(c),s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
