@@ -752,5 +752,363 @@
     "phases": [
       "night"
     ]
+  },
+  {
+    "id": "d123",
+    "location": "north-housing",
+    "zone": "estate-office",
+    "system": "shared-estate",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W02",
+      "N05",
+      "C02"
+    ],
+    "fromYear": 2070,
+    "name": "引受け幅の募集票",
+    "visible": "一枚の募集票の左に引渡し価格、右に共同設備の更新見積りの幅。中央に現在の管理契約の期限と、既に支払い済みの積立分。未確定額は括弧付きの範囲として示す。",
+    "cause": "資産の現在価格と、その後の共同生活を成立させる負担を分ける。",
+    "keywords": [
+      "引受け幅",
+      "価格",
+      "募集票"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "住戸の安さだけを大きく印刷すると共有配管や屋根の更新費が次の住人に移る。価格と見積りの幅を同じ高さに並べ、将来額を確定値にしない。"
+    }
+  },
+  {
+    "id": "d124",
+    "location": "north-housing",
+    "zone": "estate-office",
+    "system": "shared-estate",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "W08",
+      "C03",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "配管の年代を示す断面模型",
+    "visible": "旧住戸の床と共用立管の小さな断面模型。専有部の交換済み継手は白、共用部の既設材は灰色の実材見本。色は実材の差で、模型の脇の小札が更新年月を示す。",
+    "cause": "自分の家の快適さが他の住戸と共有する部材に依存する。",
+    "keywords": [
+      "模型",
+      "立管",
+      "共有"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "新しい内装の模型だけでは共有部を買い手が確認できない。床下と立管を切り出した別の模型で、個別更新と共同更新の区別を具体化する。"
+    }
+  },
+  {
+    "id": "d125",
+    "location": "north-housing",
+    "zone": "estate-office",
+    "system": "shared-estate",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W01",
+      "W02",
+      "W07",
+      "C02"
+    ],
+    "fromYear": 2070,
+    "name": "高い部屋と高い維持費",
+    "visible": "売り手は眺望の良い住戸の写真を前へ出すが、買い手は古い共用設備の見積りの欄に指を置く。担当者は両方の資料を並べる。売買の成立は未定。",
+    "cause": "美しい住宅と将来の経済負担は同じ尺度ではない。",
+    "keywords": [
+      "眺望",
+      "管理費",
+      "買い手"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "担当者が美しい部屋を正解として案内すれば維持費の異議が消える。写真と管理資料を別々に見せ、所有者と購入者の判断の差を残す。"
+    }
+  },
+  {
+    "id": "d126",
+    "location": "north-housing",
+    "zone": "estate-office",
+    "system": "shared-estate",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "W06",
+      "C02"
+    ],
+    "fromYear": 2070,
+    "name": "鍵の束と管理の鍵",
+    "visible": "引渡し台に専有部の鍵を入れた封筒、別の金属輪に共同設備の管理用鍵の見本。管理用は受取人へ渡さない。鍵の用途名だけ表示し、鍵の切断寸法や個人情報は描かない。",
+    "cause": "所有した住戸と共同施設を管理する権限は異なる。",
+    "keywords": [
+      "鍵",
+      "専有",
+      "管理"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "鍵を一つの束として全て渡すと共用設備の操作権限を誤解させる。個人への引渡し物と管理者用の見本を物理的に分ける。"
+    }
+  },
+  {
+    "id": "d127",
+    "location": "north-housing",
+    "zone": "estate-office",
+    "system": "shared-estate",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C04",
+      "C07",
+      "W08",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "空室を売り急ぐ受付",
+    "visible": "古い管理棟の窓側に募集資料を置く低い棚。空室の写真が抜けた跡と、管理会社の事務机は別。入口に住民の設備故障を受け付ける小窓が残り、売買相談が専有しない。",
+    "cause": "住宅が資産として取引されても居住中の住民の保守は続く。",
+    "keywords": [
+      "空室",
+      "受付",
+      "故障"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "空室販売だけを前面にすると既存住人の維持相談が後回しになる。故障受付の小窓を残し、販売机は同じ建物の別の領域へ置く。"
+    }
+  },
+  {
+    "id": "d128",
+    "location": "north-housing",
+    "zone": "estate-office",
+    "system": "shared-estate",
+    "layer": "language",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N06",
+      "N05",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "安いのに高い家",
+    "visible": "住戸比較用の紙に手書きされた俗称『先安』と、引渡し価格・維持見積りの二つの欄を結ぶ鉛筆線。正式契約では俗称を使わず費用と期限を記す。",
+    "cause": "資産の時間差を住民が呼び名にし、判断の道具にする。",
+    "keywords": [
+      "先安",
+      "比較",
+      "維持"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "『高級』『格安』の広告語だけでは購入時と入居後の差を表せない。住民の比較用の語として残し、契約の確定条件とは分ける。"
+    }
+  },
+  {
+    "id": "d129",
+    "location": "north-housing",
+    "zone": "shared-kitchen",
+    "system": "household-time",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "W06",
+      "C04"
+    ],
+    "fromYear": 2070,
+    "name": "手空きの札",
+    "visible": "冷蔵庫横の小さな金属板に、買物、夕食、薬の受取などの作業札と時刻の磁石。名前は合意した世帯内の略名だけ。引受け未定の札は端に残る。",
+    "cause": "家事を見える仕事にするが、家族の愛情を貢献順位へ変えない。",
+    "keywords": [
+      "手空き",
+      "家事",
+      "磁石"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "家族別の得点表なら家事が親密さの競争になる。作業と時間だけを移動できる札にし、未定作業も消さずに残す。"
+    }
+  },
+  {
+    "id": "d130",
+    "location": "north-housing",
+    "zone": "shared-kitchen",
+    "system": "household-time",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "W08",
+      "C04"
+    ],
+    "fromYear": 2070,
+    "name": "手を貸す余裕がない夕方",
+    "visible": "一人が台所の椅子で勤務靴を脱ぎ、他の成人が夕食を温める。家事札の未定欄を見た後、先に座ることを選ぶ。隣の机に有償配達で受け取った食材の包み。",
+    "cause": "関係性を大切にしても疲労や家事の偏りが解消するとは限らない。",
+    "keywords": [
+      "夕食",
+      "疲労",
+      "配達"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員が自主的に働く食卓では生活時間の不一致が消える。座る人、調理する人、有償サービスの利用を同時に置き、疲労を非難の表情だけで描かない。"
+    },
+    "phases": [
+      "late-afternoon"
+    ]
+  },
+  {
+    "id": "d131",
+    "location": "north-housing",
+    "zone": "shared-kitchen",
+    "system": "household-time",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "W08",
+      "C05",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "サイズの違う三つの食器",
+    "visible": "棚に古い重い陶器、軽い樹脂の皿、買い足した別色の茶碗。手の力や食事量、洗浄の頻度に合わせて使い分けられ、一組で揃っていない。",
+    "cause": "同居は同じ物を使うことではなく、異なる生活の条件の共存。",
+    "keywords": [
+      "食器",
+      "茶碗",
+      "棚"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "一式の美しい揃いの食器は統一感を得るが、持ちやすさや各自の用途を同じと仮定する。異なる重量と形を残し、置場を共用する。"
+    }
+  },
+  {
+    "id": "d132",
+    "location": "north-housing",
+    "zone": "shared-kitchen",
+    "system": "household-time",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W06",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "一緒に住むことと介護",
+    "visible": "成人二人が居間の机で外部の有償支援の案内と世帯の予定を比較する。隣の成人は自分の使う日用品を選んでいる。介護の担当はまだ決まらない。",
+    "cause": "親しい人への愛情を自動的な無償介護の義務として演出しない。",
+    "keywords": [
+      "介護",
+      "時間",
+      "支援"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "家族がすぐ全負担を引き受ける美談では支援される側の希望と担い手の生活が消える。別の有償支援と時間を比較し、結論を保留する。"
+    }
+  },
+  {
+    "id": "d133",
+    "location": "north-housing",
+    "zone": "shared-kitchen",
+    "system": "household-time",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "C07",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "二人が違う時刻に使える台所",
+    "visible": "既存住戸の狭い台所の作業面を一部だけ延長。食事用の小卓とは別に、夜遅く帰る人が使う電子レンジ側の小面。配線口と換気経路は増設位置に合わせる。",
+    "cause": "家族の生活時間が合わないことが家具の配置を変える。",
+    "keywords": [
+      "台所",
+      "帰宅",
+      "小面"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "大きな食卓を一つ設ければ同時の食事は便利だが遅い帰宅者が調理する場所がない。短い補助面を独立させる。"
+    }
+  },
+  {
+    "id": "d134",
+    "location": "north-housing",
+    "zone": "shared-kitchen",
+    "system": "household-time",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "W07",
+      "W08",
+      "C02"
+    ],
+    "fromYear": 2070,
+    "name": "持ち出すときに困る道具",
+    "visible": "共同購入した卓上家電の保証書と、個人購入の小さな調理器具を別の封筒に保存。共有品の譲渡条件は簡単な合意メモ。写真には住所や氏名を出さない。",
+    "cause": "親密な関係が変わり得る以上、物の所有を曖昧な善意だけに依存させない。",
+    "keywords": [
+      "共同購入",
+      "所有",
+      "保証書"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全てを家族の物として無記録にすると同居解消時に費用負担が争点になる。高価な共同購入品だけ合意を残し、日用品全てを帳簿化しない。"
+    }
   }
 ]

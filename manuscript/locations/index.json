@@ -100,7 +100,9 @@
       "publishing",
       "performance",
       "personal-services",
-      "role-exchange"
+      "role-exchange",
+      "paid-entry",
+      "taste-market"
     ],
     "traits": "北に駅連絡橋、南に運河。旧架構の柱列と後から追加された庇。",
     "zones": {
@@ -227,6 +229,31 @@
           "night"
         ],
         "detail": "駅南の賃貸区画にある小さな趣味会の共同利用室。大道具置場と見学席、作業机。参加は催しごとの契約。『貸し役』は観客が本物の小さな役を任意で試せる一部の会の慣習であって市の一律制度ではない。有償の運営・安全業務は主催者が担う。"
+      },
+      "job-counter": {
+        "systems": [
+          "paid-entry"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "旧貨物線商業地の小さな職業相談・求人仲介店。『試し手』は一部の店が行う契約済みの短時間有償業務。体験見学と実労働を混同せず、法定の安全・賃金・雇用条件を守る。採用や安定収入は保証されない。"
+      },
+      "prize-shop": {
+        "systems": [
+          "taste-market"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "駅南の貸し展示販売室。作品を匿名で評価する会もあるが、展示販売時は許諾された作者名と価格を示す。『賞借り』は賞名や評者の言葉を商品広告に使う商取引の俗称。特定の賞が公共施設利用や生活の権利を左右しない。無断使用や評判の虚飾は争い得る。"
       }
     }
   },
@@ -243,7 +270,9 @@
       "ritual",
       "play",
       "memory-library",
-      "bathing"
+      "bathing",
+      "shared-estate",
+      "household-time"
     ],
     "traits": "旧集合住宅と学校、徒歩でつながる生活施設。",
     "zones": {
@@ -344,6 +373,32 @@
           "night"
         ],
         "detail": "団地の生活施設に隣接した旧銭湯の改修された受付・休憩室。撮影は着衣の公共ロビーのみ。浴室・脱衣室内、鏡越しの私的領域は不可。"
+      },
+      "estate-office": {
+        "systems": [
+          "shared-estate"
+        ],
+        "access": "staff-or-customer",
+        "anchors": [],
+        "day": [
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "団地の管理事務所に隣接した住宅の募集・引渡し窓口。住戸の所有と賃貸は既存の法制度に従う。ここで一部の管理事業者が用いる『引受け幅』は、専有部の引渡し価格とは別に今後数年の共同設備費の見積りと負担条件を比較する契約上の慣行。見積りは保証された将来額ではない。"
+      },
+      "shared-kitchen": {
+        "systems": [
+          "household-time"
+        ],
+        "access": "resident",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "北の団地の一住戸、複数の成人が合意のもとで使う台所と居間。世帯構成は場面ごとに異なる。『手空き』は作業を引き受けられる時間の俗称で、家族の愛情や法的責任の評点ではない。撮影は同意のある共同空間のみ。"
       }
     }
   },

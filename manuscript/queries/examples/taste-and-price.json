@@ -1,0 +1,28 @@
+{
+  "id": "taste-and-price",
+  "location": "station-south",
+  "zone": "prize-shop",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "customer",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "taste-market"
+  ],
+  "anchors": [],
+  "subject": "賞を持つ作品と無賞の小物を同じ売場で比較する。",
+  "detailIds": [
+    "d141",
+    "d142",
+    "d143",
+    "d145"
+  ]
+}
