@@ -101,7 +101,8 @@
         "gallery",
         "station",
         "dining",
-        "idol-square"
+        "idol-square",
+        "relay-gym"
       ]
     },
     {
@@ -139,7 +140,8 @@
         "club",
         "gallery",
         "dining",
-        "idol-square"
+        "idol-square",
+        "relay-gym"
       ]
     },
     {
@@ -231,6 +233,23 @@
       "query": "borrowed-monument-customer",
       "source": "565e7d48162b73de2cbd14b4231a64dbcc6712a8",
       "status": "観測試作・位置未確定",
+      "links": [
+        "station",
+        "club"
+      ]
+    },
+    {
+      "id": "relay-gym",
+      "title": "継ぎ競技",
+      "region": "north-housing",
+      "place": "北台地・団地外縁の旧集会棟",
+      "time": "2070年 · 初冬 · 夜",
+      "actor": "入口側の観客",
+      "description": "世代を越えて継がれた手動歩行人形の競技。造形と操作技術を競い、観客や帰宅者の生活が隣り合う。",
+      "file": "relay-gym.webp",
+      "query": "relay-gym-night",
+      "source": "db9357b0a59a517827cdff5056edf0c78073e8ff",
+      "status": "観測試作・北台地の模式配置",
       "links": [
         "station",
         "club"
@@ -379,6 +398,25 @@
         "y": 423,
         "label": "回収棟の公開入口",
         "scene": "discard-funeral"
+      },
+      {
+        "id": "north-exit",
+        "x": 501,
+        "y": 185,
+        "label": "駅北口"
+      },
+      {
+        "id": "north-junction",
+        "x": 501,
+        "y": 155,
+        "label": "北台地への通り"
+      },
+      {
+        "id": "relay-gym",
+        "x": 380,
+        "y": 155,
+        "label": "旧集会棟入口",
+        "scene": "relay-gym"
       }
     ],
     "edges": [
@@ -449,6 +487,18 @@
       [
         "industrial-turn",
         "discard-funeral"
+      ],
+      [
+        "station",
+        "north-exit"
+      ],
+      [
+        "north-exit",
+        "north-junction"
+      ],
+      [
+        "north-junction",
+        "relay-gym"
       ]
     ],
     "facades": {
@@ -499,6 +549,12 @@
         "y": 473,
         "w": 146,
         "h": 100
+      },
+      "relay-gym": {
+        "x": 380,
+        "y": 108,
+        "w": 140,
+        "h": 88
       }
     }
   }

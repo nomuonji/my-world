@@ -10,3 +10,5 @@ test('south exit performance links to the actual station exit',()=>{const g=vali
 test('industrial district is connected through the east street',()=>{const g=validateSpatial(c);assert.ok(walkPath(g,'station','discard-funeral').includes('industrial-turn'));});
 
 test('unlocated civic observations remain accessible without invented map coordinates',()=>{const g=validateSpatial(c);assert.equal(chooseScene(c,'borrowed-monument').region,'city-hall');assert.equal(sceneNode(g,'borrowed-monument'),undefined);const bad=structuredClone(c);bad.spatial.nodes[0].scene='borrowed-monument';assert.throws(()=>validateSpatial(bad),/spatial scene/);});
+
+test('north estate has a connected schematic access via north exit',()=>{const g=validateSpatial(c);assert.deepEqual(walkPath(g,'station','relay-gym'),['station','north-exit','north-junction','relay-gym']);assert.equal(direction(g,'station','relay-gym'),'西');assert.equal(chooseScene(c,'relay-gym').region,'north-housing');});

@@ -22,14 +22,14 @@ function drawMap(){
  ['path',{d:'M0 568 Q260 548 520 567T1000 548V622Q734 635 510 619T0 633Z',fill:'#91adb1'}],
  ['path',{d:'M0 250H1000',stroke:'#555d60','stroke-width':13}],
  ['path',{d:'M0 250H1000',stroke:'#dfdace','stroke-width':2,'stroke-dasharray':'6 8'}],
- ['path',{d:'M85 375H906 M501 250V559 M301 375V529 M695 375V504 M860 375V423',stroke:'#c2bdb0','stroke-width':38,fill:'none','stroke-linejoin':'round'}],
- ['path',{d:'M85 375H906 M501 250V559 M301 375V529 M695 375V504 M860 375V423',stroke:'#f7f4eb','stroke-width':26,fill:'none','stroke-linejoin':'round'}],
+ ['path',{d:'M85 375H906 M501 155V559 M380 155H501 M301 375V529 M695 375V504 M860 375V423',stroke:'#c2bdb0','stroke-width':38,fill:'none','stroke-linejoin':'round'}],
+ ['path',{d:'M85 375H906 M501 155V559 M380 155H501 M301 375V529 M695 375V504 M860 375V423',stroke:'#f7f4eb','stroke-width':26,fill:'none','stroke-linejoin':'round'}],
  ['path',{d:'M90 542H905',stroke:'#c9c4b6','stroke-width':15,fill:'none'}],
  ['path',{d:'M90 542H905',stroke:'#f5f2e9','stroke-width':10,fill:'none'}],
  ];
  for(const [tag,a] of shapes)base.append(svg(tag,a));
  // Anonymous building masses show scale without asserting unrecorded businesses.
- for(const [x,y,w,h] of [[325,65,80,35],[435,75,95,45],[570,57,95,52],[705,80,78,33],[250,181,84,32],[665,177,94,35],[850,288,92,51],[100,292,100,42],[92,449,65,53],[810,639,100,31],[915,644,61,23],[20,473,65,39],[30,514,65,25],[520,461,51,58]])base.append(svg('rect',{x,y,width:w,height:h,rx:4,fill:'#c3c0b4',stroke:'#a9a99e'}));
+ for(const [x,y,w,h] of [[435,75,95,45],[570,57,95,52],[705,80,78,33],[250,181,84,32],[665,177,94,35],[850,288,92,51],[100,292,100,42],[92,449,65,53],[810,639,100,31],[915,644,61,23],[20,473,65,39],[30,514,65,25],[520,461,51,58]])base.append(svg('rect',{x,y,width:w,height:h,rx:4,fill:'#c3c0b4',stroke:'#a9a99e'}));
  const label=(x,y,t,extra={})=>base.append(svg('text',{x,y,fill:'#57635b','font-size':13,'font-weight':600,...extra},t));
  label(480,36,'北台地・団地');label(29,217,'西低地・農地');label(25,238,'東西鉄道');label(85,358,'旧貨物線商業地');label(743,535,'運河北岸');label(35,602,'運河',{'font-size':18,fill:'#33565e'});label(788,555,'東工業地区');label(950,45,'↑ 北',{'font-size':14});
  const start=sceneNode(spatial,current.id)??(current.region==='region'?node('station'):null);const dest=selected&&sceneNode(spatial,selected);const path=dest&&start?walkPath(spatial,start.id,dest.id):[];
