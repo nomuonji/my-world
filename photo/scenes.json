@@ -178,7 +178,8 @@
         "meat",
         "gallery",
         "club",
-        "station"
+        "station",
+        "discard-funeral"
       ]
     },
     {
@@ -198,6 +199,24 @@
         "club",
         "meat",
         "gallery"
+      ]
+    },
+    {
+      "id": "discard-funeral",
+      "title": "捨て葬",
+      "region": "east-recycling",
+      "place": "東工業地区・回収代行店",
+      "time": "2070年 · 初冬 · 昼",
+      "actor": "回収受付の客",
+      "description": "炊飯器の最期を華麗に見送る有料の余興と、普通の回収受付。",
+      "file": "discard-funeral.webp",
+      "query": "discard-funeral-customer",
+      "source": "e1a33577465ed6ab7e4621bf10a06290c4ccb6c4",
+      "status": "観測試作",
+      "links": [
+        "salon",
+        "gallery",
+        "station"
       ]
     },
     {
@@ -330,6 +349,19 @@
         "y": 307,
         "label": "高架下の小広場",
         "scene": "idol-square"
+      },
+      {
+        "id": "industrial-turn",
+        "x": 860,
+        "y": 375,
+        "label": "東工業地区への通り"
+      },
+      {
+        "id": "discard-funeral",
+        "x": 860,
+        "y": 423,
+        "label": "回収棟の公開入口",
+        "scene": "discard-funeral"
       }
     ],
     "edges": [
@@ -392,6 +424,14 @@
       [
         "south-exit",
         "idol-square"
+      ],
+      [
+        "east-junction",
+        "industrial-turn"
+      ],
+      [
+        "industrial-turn",
+        "discard-funeral"
       ]
     ],
     "facades": {
@@ -436,6 +476,12 @@
         "y": 320,
         "w": 130,
         "h": 72
+      },
+      "discard-funeral": {
+        "x": 860,
+        "y": 473,
+        "w": 146,
+        "h": 100
       }
     }
   }

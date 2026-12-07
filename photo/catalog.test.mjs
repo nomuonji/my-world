@@ -6,3 +6,5 @@ test('all grounded photos are buildings in a connected walk graph; overlook is n
 test('walk edges follow orthogonal street segments instead of crossing buildings diagonally',()=>{const g=validateSpatial(c);for(const [a,b] of g.edges){const n=g.nodes.find(x=>x.id===a),m=g.nodes.find(x=>x.id===b);assert.ok(n.x===m.x||n.y===m.y,a+' → '+b);}});
 
 test('south exit performance links to the actual station exit',()=>{const g=validateSpatial(c);assert.deepEqual(walkPath(g,'station','idol-square'),['station','south-exit','idol-square']);});
+
+test('industrial district is connected through the east street',()=>{const g=validateSpatial(c);assert.ok(walkPath(g,'station','discard-funeral').includes('industrial-turn'));});
