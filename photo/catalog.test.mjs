@@ -18,3 +18,5 @@ test('adopted observations can be published without fictitious map coordinates',
 test('favorite portrait has a published asset without invented coordinates',()=>{const s=chooseScene(c,'favorite-portrait');assert.equal(s.id,'favorite-portrait');assert.equal(s.unlocated,true);assert.equal(sceneNode(validateSpatial(c),s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
 
 test('leaving-home observation has a published raster without invented coordinates',()=>{const s=chooseScene(c,'leaving-home');assert.equal(s.id,'leaving-home');assert.equal(s.unlocated,true);assert.equal(sceneNode(validateSpatial(c),s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
+
+test('mixed housing views have actual assets and no fictitious map pins',()=>{const g=validateSpatial(c);for(const id of ['mixed-housing-night','mixed-housing-corridor']){const s=chooseScene(c,id);assert.equal(s.id,id);assert.equal(s.unlocated,true);assert.equal(sceneNode(g,id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);}assert.equal(g.edges.length,39);});
