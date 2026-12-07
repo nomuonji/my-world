@@ -1,3 +1,4 @@
+import {walkPath} from './catalog.mjs';
 // Continuous street rendering from the same vector footprints and walk graph; no photograph is fabricated.
 export function edgePoint(g,a,b,t){const p=g.nodes.find(n=>n.id===a),q=g.nodes.find(n=>n.id===b);if(!p||!q||!g.edges.some(e=>e.includes(a)&&e.includes(b)))throw Error('Not a walk edge');t=Math.max(0,Math.min(1,t));return {x:p.x+(q.x-p.x)*t,y:p.y+(q.y-p.y)*t};}
 export function nearestEdge(g,x,y){let best=null;for(const [a,b] of g.edges){const p=g.nodes.find(n=>n.id===a),q=g.nodes.find(n=>n.id===b),dx=q.x-p.x,dy=q.y-p.y,t=Math.max(0,Math.min(1,((x-p.x)*dx+(y-p.y)*dy)/(dx*dx+dy*dy||1))),d=Math.hypot(x-p.x-t*dx,y-p.y-t*dy);if(!best||d<best.distance)best={a,b,t,distance:d};}return best;}
@@ -25,3 +26,6 @@ export function attachStreet(canvas,g){
  new ResizeObserver(render).observe(canvas);
  return {open(footprints,p,look){active=true;boxes=footprints;pitch=0;setPosition(p,look);},close(){active=false;},setPosition,turn,render,get yaw(){return yaw}};
 }
+
+// Resolve a route from an interpolated street position without jumping to the last photo.
+export function routeFrom(g,at,dest){if(!at)return [];if(at.id)return walkPath(g,at.id,dest);const p=edgePoint(g,at.a,at.b,at.t),get=id=>g.nodes.find(n=>n.id===id),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);const candidates=[at.a,at.b].map(id=>{const path=walkPath(g,id,dest);return {path,cost:path.length?dist(p,get(id))+path.slice(1).reduce((s,x,i)=>s+dist(get(path[i]),get(x)),0):Infinity};});return candidates.sort((a,b)=>a.cost-b.cost)[0].path;}
