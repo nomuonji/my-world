@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {fitView,zoomAt,centerAt,clampView} from './map-camera.mjs';
+test('fit centers a narrow viewport and retains all map bounds',()=>{assert.deepEqual(fitView(400,600),{k:.4,x:0,y:164});});
+test('zoom retains the geographic point beneath the cursor away from bounds',()=>{const v={k:2,x:-500,y:-300};const next=zoomAt(v,3,250,200,800,500);assert.equal((250-v.x)/v.k,(250-next.x)/next.k);assert.equal((200-v.y)/v.k,(200-next.y)/next.k);});
+test('pan cannot lose the map, zoom is bounded, and focus centers a reachable point',()=>{assert.deepEqual(clampView({k:2,x:1e6,y:-1e6},800,500),{k:2,x:0,y:-860});assert.equal(zoomAt({k:2,x:-500,y:-300},99,400,250,800,500).k,6);assert.deepEqual(centerAt({k:2,x:0,y:0},500,340,800,500),{k:2,x:-600,y:-430});});
