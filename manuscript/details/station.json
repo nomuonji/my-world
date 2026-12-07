@@ -278,5 +278,132 @@
       "role": "support",
       "rationale": "受付全体を強く照らすとケースの反射と通行者の眩しさが増える。短いアームで作業面に光を向け、拡散板で手元の視認性を確保する。"
     }
+  },
+  {
+    "id": "d179",
+    "location": "station",
+    "zone": "concourse",
+    "system": "repair",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "close",
+      "wide"
+    ],
+    "refs": [
+      "C04",
+      "C07",
+      "M01",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "駅の補修床と作業側の端",
+    "visible": "通勤線は平坦な石質板。受付凹部に落下金具が跳ねにくい弾性床。段差はなく擦れは通過方向へ伸びる。",
+    "cause": "歩行と作業の安全条件が異なる。",
+    "coverage": [
+      "surfaces"
+    ],
+    "keywords": [
+      "床",
+      "摩耗"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全床を同一にする方が安いが作業の落下と摩耗へ対応しづらい。作業側だけ替えられる材にする。"
+    }
+  },
+  {
+    "id": "d180",
+    "location": "station",
+    "zone": "concourse",
+    "system": "repair",
+    "layer": "people",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W03",
+      "W04",
+      "C04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "受付職人の立ち位置",
+    "visible": "客の手が届く手前に見本、工具は奥。袖口は作業に干渉しない。観測者が職人なら顔や胴体は写さない。",
+    "cause": "選択への参加と危険作業を分ける。",
+    "coverage": [
+      "people"
+    ],
+    "keywords": [
+      "職人",
+      "袖"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "工具と見本を同じ位置に置けば客が危険部へ触れる。見本の領域だけ共有する。"
+    }
+  },
+  {
+    "id": "d181",
+    "location": "station",
+    "zone": "concourse",
+    "system": "transit",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C06",
+      "C07",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "改札までの見通し",
+    "visible": "受付先の通勤導線が柱列の間をまっすぐ通り案内が見える。棚や待ち列は通路へ出ない。",
+    "cause": "修理以外の移動が同じ区画を使う。",
+    "coverage": [
+      "background"
+    ],
+    "keywords": [
+      "改札",
+      "通勤"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "受付の看板で改札を覆うと露出は増すが移動を妨げる。案内を遮らない配置。"
+    }
+  },
+  {
+    "id": "d182",
+    "location": "station",
+    "zone": "concourse",
+    "system": "commerce",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W07",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "新品の安価な販売棚",
+    "visible": "別の小棚に価格札と交換前提でない安い日用品。修繕品を選ばない通勤者も利用する。",
+    "cause": "商いを修理に統一しない。",
+    "coverage": [
+      "background"
+    ],
+    "keywords": [
+      "新品",
+      "棚"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全店舗を修理受付にすると買い替えの選択が消える。従来型の販売も同じ区画に残す。"
+    }
   }
 ]

@@ -466,5 +466,68 @@
       "role": "support",
       "rationale": "成功品だけを陳列すると未来の技術が無費用で発明されたことになる。加工不能品と再加工品、費用の差を残す。"
     }
+  },
+  {
+    "id": "d189",
+    "location": "east-recycling",
+    "zone": "breakroom",
+    "system": "night-work",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "C04",
+      "C07",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "食事机の清拭面",
+    "visible": "耐水の平滑天板。工具傷は入口収納側の金属棚だけ。机には飲料跡を拭いた痕、脚に交換ゴム足。",
+    "cause": "製造の汚れと食事を分ける。",
+    "coverage": [
+      "surfaces"
+    ],
+    "keywords": [
+      "机",
+      "清拭"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "工場の作業台を食卓へ流用すれば油や金属粉が入る。清拭可能な食事面を別にする。"
+    }
+  },
+  {
+    "id": "d190",
+    "location": "east-recycling",
+    "zone": "breakroom",
+    "system": "night-work",
+    "layer": "people",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "C04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "作業着を脱いだ休憩者",
+    "visible": "防護具と手袋を入口収納へ置き、食事時は清潔な中衣。肩を落とし背を椅子へ預ける。",
+    "cause": "働かない時間と衛生が姿勢・服に出る。",
+    "coverage": [
+      "people"
+    ],
+    "keywords": [
+      "作業着",
+      "休憩"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "防護具のまま食事すると清潔側への移行が消える。中衣と休む姿勢で区別する。"
+    }
   }
 ]
