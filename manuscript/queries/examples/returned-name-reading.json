@@ -1,0 +1,28 @@
+{
+  "id": "returned-name-reading",
+  "location": "north-housing",
+  "zone": "reading-room",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "spring",
+    "weather": "clear"
+  },
+  "observer": {
+    "actor": "visitor",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "memory-library"
+  ],
+  "anchors": [],
+  "subject": "昔の造語を現代の用例で読み直す閲覧席。",
+  "detailIds": [
+    "d078",
+    "d079",
+    "d081",
+    "d083"
+  ]
+}

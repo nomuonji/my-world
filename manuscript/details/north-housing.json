@@ -337,5 +337,417 @@
       "role": "expression",
       "rationale": "記念品を永久に追加できる棚は土地と手入れの有限性を無視する。入替と持ち帰りを可能にし、物を残さない選択も記憶からの排除としない。"
     }
+  },
+  {
+    "id": "d078",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "N06",
+      "C05",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "返し名の参照片",
+    "visible": "原本の小冊子に直接書き込まず、幅約5センチの紙片を別の中性紙フォルダに収める。元の刊行物の番号・頁、応答の年月、異なる用例。紙の色は年代で統一せず、保存材と実物の差を残す。",
+    "cause": "過去の言葉を現在の言葉が参照し直し、意味を増やしても原文を消さない。",
+    "keywords": [
+      "返し名",
+      "紙片",
+      "原本"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "原本に追記する方式は後世の解釈を原文と混同させる。別紙と参照番号なら元の記述、後年の応答、編集の誤りを互いに独立して残せる。寸法はこの室の収納に合わせた創作上の選択。"
+    }
+  },
+  {
+    "id": "d079",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "language",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "N06",
+      "W05"
+    ],
+    "fromYear": 2070,
+    "name": "年代の異なる同じ語",
+    "visible": "同じ短い造語について三年代の用例を横並びにした索引カード。最初の欄は余白が多く、二番目は日常の例、三番目には異議を含む用例。正解や一位の表示はない。",
+    "cause": "語が同じでも用法と関係は時間を越えて変化する。",
+    "keywords": [
+      "造語",
+      "索引",
+      "年代"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "最新定義で過去を上書きする辞書では語の意味の変化が見えない。年月と出典で用例を並べ、誤用だという異議も別の用例として辿れるようにする。"
+    }
+  },
+  {
+    "id": "d080",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W06",
+      "W07",
+      "C04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "寄贈されない手紙",
+    "visible": "成人の寄贈者が古い封筒の束を持参し、同意して公開する一冊だけを司書側へ移す。残りは持ち帰る布袋へ戻す。司書は内容を観客へ掲げない。",
+    "cause": "共有される関係の価値は、個人の記憶をすべて公共化する権利を生まない。",
+    "keywords": [
+      "寄贈",
+      "手紙",
+      "封筒"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全てを寄贈してもらう方が収蔵数は増えるが私的な関係の公開を迫る。寄贈対象を現物単位で選び、非公開資料を持ち帰れる受渡しにする。"
+    }
+  },
+  {
+    "id": "d081",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W06",
+      "W08",
+      "C07",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "棚の空白に限度がある",
+    "visible": "閲覧室の地域資料棚には可動式の仕切りと小さな未受入区画。奥に同じ長さの保存箱が並び、正面の新刊棚ほど密に展示しない。通路は貸出用台車が回れる幅。",
+    "cause": "過去を無限に所有できないという制約を収蔵空間に残す。",
+    "keywords": [
+      "棚",
+      "収蔵",
+      "仕切り"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "床から天井まで箱を詰めれば容量は増えるが選別、点検、貸出作業が困難になる。可動仕切りと未受入区画で保管と閲覧を分ける。"
+    }
+  },
+  {
+    "id": "d082",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W06",
+      "C04",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "参照が切れた箱",
+    "visible": "小冊子の所在が不明になった索引片は廃棄せず、小さな灰色の保留箱へ。出典番号の横に確認した日付だけ記録し、見つかったとは書かない。",
+    "cause": "関係の網目には途切れと不確実性もある。",
+    "keywords": [
+      "出典",
+      "保留",
+      "欠落"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "失われた出典を推測で補完すれば関係が続くように見えるが事実が変わる。保留箱に分け、発見した時だけ戻すことで欠落を可視にする。"
+    }
+  },
+  {
+    "id": "d083",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W05",
+      "W06",
+      "N06",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "知らない世代との笑い",
+    "visible": "閲覧席の成人が古い小冊子の一節に笑い、別紙に現代の使い方を書き始める。近くの読者は参考書を読み続けている。書いた紙は司書が受入判断する未提出の状態。",
+    "cause": "過去の人の意味が現代の日常を変えるが全員が同じ記憶を共有する必要はない。",
+    "keywords": [
+      "笑い",
+      "世代",
+      "用例"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "著者の肖像に礼をする記念施設なら過去を権威化する。短い用例を読んで笑い、別の用例を作る具体的な行為なら年代を越えた関係が自発的に続く。"
+    }
+  },
+  {
+    "id": "d084",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "C07",
+      "M06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "紙を休ませる光",
+    "visible": "閲覧机の乳白色の手元灯が紙面を均一に照らし、地域資料の保存棚は直射日光の入る窓から離す。窓の近くは一般貸出本を読む座席。",
+    "cause": "読めることと長く保存することの物理条件が異なる。",
+    "keywords": [
+      "古紙",
+      "保存",
+      "照明"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "すべての古紙を窓辺の明るい展示にする方が写真は美しいが光劣化を進める。保存棚を日射から離し、閲覧時だけ必要な照度を与える。"
+    }
+  },
+  {
+    "id": "d085",
+    "location": "north-housing",
+    "zone": "bath-foyer",
+    "system": "bathing",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W02",
+      "W08",
+      "C04"
+    ],
+    "fromYear": 2070,
+    "name": "湯の原価と入浴券",
+    "visible": "入浴券売機の脇の小札に利用料金、温水設備の点検による休館日、通常の回数券。燃料や水の情報は別の閲覧紙。浴場の選択は価格・時間・湯温からでき、徳の等級はない。",
+    "cause": "熱と水を消費する日常行為を認識できるが、人間の清潔さを倫理順位に変えない。",
+    "keywords": [
+      "入浴券",
+      "湯温",
+      "燃料"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "入浴者ごとに資源消費の点数を掲げれば生活上の必要が道徳競争になる。施設の供給条件を示して通常の券を売り、個々の身体に公開評価を付けない。"
+    }
+  },
+  {
+    "id": "d086",
+    "location": "north-housing",
+    "zone": "bath-foyer",
+    "system": "bathing",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "C04",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "休む椅子の向き",
+    "visible": "ロビーの壁向き一人椅子と、互いに少し斜めに向いた二脚。背の高い収納板が入口から浴室側への直接の視線を切る。椅子は同じ座高のものを基本にするが、立ち上がり用肘掛けのある席もある。",
+    "cause": "身体の状態と交流への希望を別の選択にする。",
+    "keywords": [
+      "椅子",
+      "ロビー",
+      "視線"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "浴後に全員で向き合う長椅子だけなら会話や他人の視線を避けられない。壁向きと斜め向きを併設し、身体機能に必要な椅子だけ形を変える。"
+    }
+  },
+  {
+    "id": "d087",
+    "location": "north-housing",
+    "zone": "bath-foyer",
+    "system": "bathing",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W05",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "顔を作らない時間",
+    "visible": "着衣の成人客が髪を整える鏡を使い、もう一人は鏡と反対方向に座って扇子で涼む。接客担当者は掃除の道具を片付け、どちらにも身だしなみを指示しない。",
+    "cause": "外見の自己評価と、単に身体を休める時間が同じ施設で共存する。",
+    "keywords": [
+      "鏡",
+      "扇子",
+      "休息"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員が鏡に向かって整えるロビーは身だしなみを退館条件のように扱う。鏡を使う場所と休息席を分け、他人の選択を観察対象にしない。"
+    }
+  },
+  {
+    "id": "d088",
+    "location": "north-housing",
+    "zone": "bath-foyer",
+    "system": "bathing",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "C04",
+      "W08",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "清掃時間の札",
+    "visible": "清掃用の小さな樹脂札を施設の扉の取っ手に掛ける。水滴でふやけない材質、作業中と利用可の二面。清掃者の氏名はなく、利用再開の見込み時刻だけ。",
+    "cause": "利用者が享受する清潔さと清掃の時間を結び付ける。",
+    "keywords": [
+      "清掃",
+      "札",
+      "水滴"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "いつでも入れる施設を装うと清掃中の床での転倒や作業妨害が起こる。防水札で作業中と再開時刻を伝え、従業員の個人評価とは切り離す。"
+    }
+  },
+  {
+    "id": "d089",
+    "location": "north-housing",
+    "zone": "bath-foyer",
+    "system": "bathing",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "W06",
+      "C05"
+    ],
+    "fromYear": 2070,
+    "name": "身だしなみの貸出棚",
+    "visible": "無料の共用くしは衛生上置かず、個包装の安価な購入品と、持参の道具を一時置く清潔な棚を設ける。高級な整髪品は別売。棚に髪型の優劣は書かない。",
+    "cause": "清潔を保つ最低条件と、装いに費用を掛ける好みを区別する。",
+    "keywords": [
+      "整髪",
+      "くし",
+      "棚"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "高級整髪品だけをサービスとして備えると外見の価値が入浴料金に混ざる。安価な購入品と持参品の置場を分け、美の選択を別取引にする。"
+    }
+  },
+  {
+    "id": "d090",
+    "location": "north-housing",
+    "zone": "bath-foyer",
+    "system": "bathing",
+    "layer": "architecture",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W01",
+      "C04",
+      "C07",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "熱源の境界",
+    "visible": "ロビーからガラス越しに設備の温度計の一部と配管が見えるが、操作弁は職員側。旧建物の開口を埋めた断熱パネル、配管の熱膨張を受ける支持金具。浴室や脱衣室への視線は通さない。",
+    "cause": "湯を作る設備が日常の背景になる一方、安全とプライバシーを維持する。",
+    "keywords": [
+      "熱源",
+      "温度計",
+      "配管"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "設備を完全な装飾用ガラス室にすると熱や操作の危険を招く。必要な計器だけ見せ、熱源と利用者の動線を物理的に分離する。"
+    }
+  },
+  {
+    "id": "d091",
+    "location": "north-housing",
+    "zone": "bath-foyer",
+    "system": "bathing",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "M06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "夜の帰り道の入口",
+    "visible": "夜、券売機の文字を読める白色灯、濡れた靴の踏み場を照らす低い灯り、室内の休憩灯。外の路地は店舗の照明の届く部分だけ明るく、色付きの演出はない。",
+    "cause": "出入りの安全、支払い、休憩という異なる行為が明るさを決める。",
+    "keywords": [
+      "夜",
+      "券売",
+      "灯り"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "外壁全面を明るくすると閉店後も光が周辺住戸に漏れる。入口の必要箇所だけ照らし、閉店時は防犯上必要な灯りに切替える。"
+    }
   }
 ]

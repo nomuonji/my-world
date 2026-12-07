@@ -156,5 +156,211 @@
       "role": "support",
       "rationale": "壁全体の更新は費用が大きく、点検扉の漏水には局所対応で足りる場合がある。水密ゴムと蝶番を交換し、点検権限のある側だけから触れる。"
     }
+  },
+  {
+    "id": "d092",
+    "location": "east-recycling",
+    "zone": "breakroom",
+    "system": "night-work",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W02",
+      "C04",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "休憩を守る扉",
+    "visible": "製造側の通路から休憩室の間に手洗いと作業着収納の区画。休憩室の扉は視線を遮る不透明材、上部は必要な防火・換気条件を守る。呼出表示は室内から確認できる。",
+    "cause": "働く身体を常時監視される作業から一時的に離す。",
+    "keywords": [
+      "休憩室",
+      "扉",
+      "手洗い"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "休憩席を製造ラインの窓際に並べる方が呼出しは簡単だが、休憩者が常に稼働を見続ける。清潔側の独立室と必要時の呼出表示を組み合わせる。"
+    }
+  },
+  {
+    "id": "d093",
+    "location": "east-recycling",
+    "zone": "breakroom",
+    "system": "night-work",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W02",
+      "C04"
+    ],
+    "fromYear": 2070,
+    "name": "交替の確認票",
+    "visible": "個人の評点ではなく引継ぎ対象の設備番号と、停止・点検済み・要確認を記した短い作業票。食事机には持ち込まず入口の小棚に置く。個人の勤務記録は別管理。",
+    "cause": "仕事の責任と人間の価値を同じ評価票にしない。",
+    "keywords": [
+      "引継ぎ",
+      "設備番号",
+      "票"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "作業員別の達成率表を休憩室へ掲げると休息時間まで比較される。引継ぎ対象を設備の状態に限定し、個人の評価は公開の食事空間から外す。"
+    }
+  },
+  {
+    "id": "d094",
+    "location": "east-recycling",
+    "zone": "breakroom",
+    "system": "night-work",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W04",
+      "W05",
+      "C04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "会話を断る夜勤者",
+    "visible": "二人が夜食の容器を開いて会話し、一人は壁際で目を閉じて座る。椅子を寄せる誘いを断っても作業の引継ぎ票は同じ棚から受け取れる。全員が疲労を隠して笑わない。",
+    "cause": "同じ職場の連帯と休息を選ぶ自由を両立する。",
+    "keywords": [
+      "夜食",
+      "休憩",
+      "会話"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "団らんを休憩の必須行事にすると疲労した人は休めない。個席と共用卓を分け、業務情報へのアクセスは参加の有無と連動させない。"
+    }
+  },
+  {
+    "id": "d095",
+    "location": "east-recycling",
+    "zone": "breakroom",
+    "system": "night-work",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W08",
+      "C04",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "帰宅できない時間の時刻表",
+    "visible": "休憩室の時計の下に終電と始発の時刻を記した紙、臨時の送迎便の連絡欄。端の紙だけ更新され、古い時刻表は撤去済み。個人名は書かない。",
+    "cause": "深夜勤務は街の移動の時間制約と家庭生活に接続する。",
+    "keywords": [
+      "終電",
+      "始発",
+      "時計"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "時計だけでは勤務終了後の帰宅可能性が分からない。実際に使う交通時間を近くに置くことで待ち時間と交替の調整を可能にする。時刻は架空の具体便として固定しない。"
+    }
+  },
+  {
+    "id": "d096",
+    "location": "east-recycling",
+    "zone": "breakroom",
+    "system": "night-work",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W05",
+      "C04"
+    ],
+    "fromYear": 2070,
+    "name": "夜食の湯沸し",
+    "visible": "湯沸し器の隣に残り湯の受け皿、使用済みの食器を置く別の棚。食品を扱う清潔な面と作業用手袋の収納は離す。夜食の品揃えは日勤より少ない。",
+    "cause": "夜の生を支える小さな快適さは準備・片付け・衛生を必要とする。",
+    "keywords": [
+      "湯沸し",
+      "夜食",
+      "食器"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "温かい飲み物の自販機だけでは深夜に売切れた場合の選択がない。湯沸しを使えるが清掃・補充の担当と衛生区画を維持する。"
+    }
+  },
+  {
+    "id": "d097",
+    "location": "east-recycling",
+    "zone": "breakroom",
+    "system": "night-work",
+    "layer": "language",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W05",
+      "W06",
+      "N06",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "夜だけ通じる名",
+    "visible": "交替の机の端に、始発までの短い休憩時間を呼ぶ夜勤者の俗称『朝残り』が手書きされた飲食の持ち寄り札。公式の休憩記録では開始・終了時刻を普通に記す。",
+    "cause": "同じ時間の経験から言葉が発生するが、労働条件の記録を曖昧にしない。",
+    "keywords": [
+      "朝残り",
+      "夜勤",
+      "呼び名"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "俗称を勤怠制度の正式用語にすれば残業や休憩の意味が曖昧になる。仲間内の食事の呼び名と公式時刻を分け、言葉の遊びを制度の隠蔽にしない。"
+    }
+  },
+  {
+    "id": "d098",
+    "location": "east-recycling",
+    "zone": "breakroom",
+    "system": "night-work",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "M06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "夜勤と夜の光",
+    "visible": "窓外の工場の作業灯は設備側へ向き、休憩室では天井の明るい食事灯と眩しさを抑えた壁際灯が別々に点灯する。夜の窓を昼間の青空にしない。",
+    "cause": "異なる作業と休息の要求が同じ建物の照明を分ける。",
+    "keywords": [
+      "夜勤",
+      "灯り",
+      "窓"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "工場の高照度灯を休憩室まで延長すると休息時の眩しさが増える。食事と通路の視認性を維持し、壁際だけ照度を抑える。"
+    }
   }
 ]
