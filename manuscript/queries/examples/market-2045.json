@@ -1,0 +1,27 @@
+{
+  "id": "market-2045",
+  "location": "canal-market",
+  "zone": "sales",
+  "time": {
+    "year": 2045,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "customer",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "food"
+  ],
+  "anchors": [],
+  "subject": "2045年、処理費の試験表示と返却容器を選ばない客。",
+  "detailIds": [
+    "d150",
+    "d151",
+    "d152"
+  ]
+}

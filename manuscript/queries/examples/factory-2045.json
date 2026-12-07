@@ -1,0 +1,27 @@
+{
+  "id": "factory-2045",
+  "location": "east-recycling",
+  "zone": "factory",
+  "time": {
+    "year": 2045,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "worker",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "industry"
+  ],
+  "anchors": [],
+  "subject": "2045年、従来の専用品と互換試作の並行生産。",
+  "detailIds": [
+    "d156",
+    "d157",
+    "d158"
+  ]
+}

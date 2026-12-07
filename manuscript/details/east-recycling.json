@@ -374,5 +374,97 @@
     "phases": [
       "night"
     ]
+  },
+  {
+    "id": "d156",
+    "location": "east-recycling",
+    "zone": "factory",
+    "system": "industry",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "C01",
+      "C03",
+      "W08",
+      "M03"
+    ],
+    "fromYear": 2045,
+    "toYear": 2045,
+    "name": "二社の部品をまたぐ治具",
+    "visible": "検査台に異なる穴幅を持つ二社の留め具の現物見本。試作中の調整用治具に交換可能な一枚の薄板。完成品の箱とは違う試作札。",
+    "cause": "部品互換性は現場の寸法差を測って商用試験を繰り返す過程から成立する。",
+    "keywords": [
+      "治具",
+      "二社",
+      "試作"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "共通規格を最初から存在させると金型費と不適合の調整が消える。試作治具と二社の現物を残し、適合の可否を確定しない。"
+    }
+  },
+  {
+    "id": "d157",
+    "location": "east-recycling",
+    "zone": "factory",
+    "system": "industry",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W07",
+      "W08",
+      "C01",
+      "C03"
+    ],
+    "fromYear": 2045,
+    "toYear": 2045,
+    "name": "専用品の注文が多い工場",
+    "visible": "工場の担当者が通常の専用品の発注票の束と、試作品の少数の発注票を別トレーへ置く。機械の主な稼働は従来品。試作セルだけ部材を替える。",
+    "cause": "互換市場への移行は従来の利益を失わずに試す必要があり、一斉転換ではない。",
+    "keywords": [
+      "専用品",
+      "受注",
+      "試作"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全ラインを新規格に変更すれば旧商品の需要と投資回収が無かったことになる。受注量の異なる生産を別のセルで並行する。"
+    }
+  },
+  {
+    "id": "d158",
+    "location": "east-recycling",
+    "zone": "factory",
+    "system": "industry",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W08",
+      "C01",
+      "M03"
+    ],
+    "fromYear": 2045,
+    "toYear": 2045,
+    "name": "試作を終える理由",
+    "visible": "試作品の不適合トレーに、穴位置が合わなかった品と再加工できる品を区別する仕切り。作業台の脇の試作費メモは予定と実績の二欄。",
+    "cause": "規格化には失敗品・材料費・時間という負担があり、全ての試作は成功しない。",
+    "keywords": [
+      "不適合",
+      "試作費",
+      "再加工"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "成功品だけを陳列すると未来の技術が無費用で発明されたことになる。加工不能品と再加工品、費用の差を残す。"
+    }
   }
 ]
