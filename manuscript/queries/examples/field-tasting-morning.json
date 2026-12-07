@@ -1,0 +1,25 @@
+{
+  "id": "field-tasting-morning",
+  "location": "west-lowland",
+  "zone": "field-tasting",
+  "time": {
+    "year": 2070,
+    "phase": "morning",
+    "season": "early-winter",
+    "weather": "clear"
+  },
+  "observer": {
+    "actor": "visitor",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "crop-tasting"
+  ],
+  "anchors": [],
+  "subject": "初冬の朝、河川低地の集荷所のガラス張りの小試食室。横長の台に、同じ蕪の選抜系統を三種類、実物と一口大の加熱片を組にして並べる。白、薄桃、紫の葉柄などの差は自然な範囲。料理人が小さな皿を持って真剣に比較し、生産者は横にいる。外の屋根付き通常出荷列と畑は一つの連続した遠景。",
+  "detailIds": [
+    "d317"
+  ]
+}

@@ -1,0 +1,810 @@
+[
+  {
+    "id": "d301",
+    "location": "north-housing",
+    "zone": "relay-gym",
+    "system": "relay-games",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "night"
+    ],
+    "layer": "object",
+    "coverage": [
+      "subject"
+    ],
+    "name": "継承歩行機",
+    "visible": "高さ約90cm、丸い足先三本、外から見えるクランクと手持ちハンドル。白い平板と赤い肘状部材。",
+    "cause": "競技に必要な重心制御と修理可能な接合が同じ造形になる。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "N03",
+      "N06",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "電動ロボットでは制御を購入できる者が有利になる。手動は身体技能を競い、貸出機でも参加可能。"
+    }
+  },
+  {
+    "id": "d302",
+    "location": "north-housing",
+    "zone": "relay-gym",
+    "system": "relay-games",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "night"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "鳥型の対抗機",
+    "visible": "同寸法の群青塗装アルミ外皮、羽根ではなく三本の脚と尾端に握り。",
+    "cause": "同じ競技規格の中で異なるチームが美しさを争う。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "N03",
+      "N06",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全機同じ制服色では継承と改造の文化が失われる。外皮は変更できるが支持機構は規格内。"
+    }
+  },
+  {
+    "id": "d303",
+    "location": "north-housing",
+    "zone": "relay-gym",
+    "system": "relay-games",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "night"
+    ],
+    "layer": "interaction",
+    "coverage": [
+      "people"
+    ],
+    "name": "交代選手",
+    "visible": "作業帰りの紺のスラックスの成人が人形から手を離し、次の選手がハンドルを握る。",
+    "cause": "時間枠で役を交代し、身体技能が別の人に受け継がれる。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "N03",
+      "N06",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "舞台用衣装で統一するより仕事帰りにそのまま寄れる負担の低さを優先。"
+    }
+  },
+  {
+    "id": "d304",
+    "location": "north-housing",
+    "zone": "relay-gym",
+    "system": "relay-games",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "night"
+    ],
+    "layer": "object",
+    "coverage": [
+      "surfaces"
+    ],
+    "name": "曲線競技床",
+    "visible": "低い灰白色ゴム床に細い朱・藍の二本の曲線、ゴールに機械式通過板。",
+    "cause": "転倒時の衝撃低減と手動で読める競技境界。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "N03",
+      "N06",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "光る大型電子盤より消耗品が少なく小会場で運営しやすい。"
+    }
+  },
+  {
+    "id": "d305",
+    "location": "north-housing",
+    "zone": "relay-gym",
+    "system": "relay-games",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "night"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "architecture"
+    ],
+    "name": "小体育室",
+    "visible": "旧集会棟の低い梁、外窓、壁沿いの狭い観客席と一方向の退出路。",
+    "cause": "集合住宅に近い小規模な会なので既存区画を時間貸しする。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "N03",
+      "N06",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "専用アリーナ新設は少人数の会費では支えにくい。"
+    }
+  },
+  {
+    "id": "d306",
+    "location": "north-housing",
+    "zone": "relay-gym",
+    "system": "relay-games",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "night"
+    ],
+    "layer": "light",
+    "coverage": [
+      "light"
+    ],
+    "name": "競技灯",
+    "visible": "梁下の白色作業灯を競技面に集中、観客席は弱い既存照明。",
+    "cause": "手動リンクの位置を正確に読み、窓への漏光を減らす。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "N03",
+      "N06",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "色付き舞台灯では接触境界が見づらい。"
+    }
+  },
+  {
+    "id": "d307",
+    "location": "north-housing",
+    "zone": "relay-gym",
+    "system": "relay-games",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "night"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "background"
+    ],
+    "name": "普通の帰宅",
+    "visible": "窓の外の暗い団地棟、通路を買い物袋を提げた住民が通り過ぎる。",
+    "cause": "競技は暮らしの選択肢で全員の義務ではない。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "N03",
+      "N06",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全住民が観客になる祝祭風景ではなく、通常の帰宅経路を保持。"
+    }
+  },
+  {
+    "id": "d308",
+    "location": "north-housing",
+    "zone": "relay-gym",
+    "system": "relay-games",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "night"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "点検机",
+    "visible": "予備の丸足、六角工具、小さな重量計、番号付き貸出機を載せる低い机。",
+    "cause": "形の競争と安全・予算の下限を分離する。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "N03",
+      "N06",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "高価な専用機だけを並べると参加の入口が狭くなる。"
+    }
+  },
+  {
+    "id": "d309",
+    "location": "station-south",
+    "zone": "unfinished-shop",
+    "system": "continuation-trade",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "object",
+    "coverage": [
+      "subject"
+    ],
+    "name": "途中の劇場模型",
+    "visible": "60cm程度の舞台箱、群青の客席と白木の骨組み、半分未装着の緋色の垂幕。",
+    "cause": "完成状態ではないことが、次の作り手にとって商品の価値になる。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N06",
+      "M02",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "完成模型の販売なら追加制作の余白を価格に含めない。空の部分が購入後の自由を生む。"
+    }
+  },
+  {
+    "id": "d310",
+    "location": "station-south",
+    "zone": "unfinished-shop",
+    "system": "continuation-trade",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "展示盆",
+    "visible": "縁が低い乳白色の浅箱と透明防塵蓋。制作物と外した部材を一つの盆に収める。",
+    "cause": "途中工程の脆い物と部材の紛失を防ぎ、持ち帰りを可能にする。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N06",
+      "M02",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "完成品用の吊り下げ包装では未固定部品が落下する。"
+    }
+  },
+  {
+    "id": "d311",
+    "location": "station-south",
+    "zone": "unfinished-shop",
+    "system": "continuation-trade",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "interaction",
+    "coverage": [
+      "people"
+    ],
+    "name": "継続か分岐か",
+    "visible": "成人客が垂幕を仮止めし、店員は対照的な別色の布を指して選択を待つ。",
+    "cause": "前作者の意図の継承と新作者の自由を売買契約上分ける。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N06",
+      "M02",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "店員が正解の形を指導する教室ではなく、客が別の形を選べる店。"
+    }
+  },
+  {
+    "id": "d312",
+    "location": "station-south",
+    "zone": "unfinished-shop",
+    "system": "continuation-trade",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "architecture"
+    ],
+    "name": "階段棚",
+    "visible": "低い盆を前面に引き出す段差のある鋼製棚。奥の棚も手元から見える。",
+    "cause": "未完成物は側面・接合面から判断する必要がある。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N06",
+      "M02",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "正面だけ見せる完成品ショーケースより工程が比較しやすい。"
+    }
+  },
+  {
+    "id": "d313",
+    "location": "station-south",
+    "zone": "unfinished-shop",
+    "system": "continuation-trade",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "object",
+    "coverage": [
+      "surfaces"
+    ],
+    "name": "保管面",
+    "visible": "盆の内側に切り欠き付きの交換フェルト、棚の手前に傷止めのゴム縁。",
+    "cause": "不規則な途中作品のずれと振動を防ぐ。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N06",
+      "M02",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "発泡梱包を作品ごとに捨てるより期限付き委託で繰り返し使える。"
+    }
+  },
+  {
+    "id": "d314",
+    "location": "station-south",
+    "zone": "unfinished-shop",
+    "system": "continuation-trade",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "light",
+    "coverage": [
+      "light"
+    ],
+    "name": "作業灯",
+    "visible": "窓の曇天光と斜め上の白色の演色性の高い作業灯。",
+    "cause": "未塗装部分と塗装済み部分の色差を正確に見る。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N06",
+      "M02",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "赤や青の演出照明では現物の色を判断できない。"
+    }
+  },
+  {
+    "id": "d315",
+    "location": "station-south",
+    "zone": "unfinished-shop",
+    "system": "continuation-trade",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "background"
+    ],
+    "name": "完成品の競合棚",
+    "visible": "背景に箱入りの完成玩具、無地の画材、短い価格札。客が箱を手に取る。",
+    "cause": "時間を買うか制作する機会を買うかは客により異なる。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N06",
+      "M02",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "未完成品だけの理念店にすると通常の需要と商業上の競合が見えない。"
+    }
+  },
+  {
+    "id": "d316",
+    "location": "station-south",
+    "zone": "unfinished-shop",
+    "system": "continuation-trade",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "権利の控え",
+    "visible": "盆端の小さな二つ折りカード。名前を大きく宣伝せず作品IDと引渡し範囲。",
+    "cause": "匿名・有名性と制作の自由を分離し、店の取引を追跡可能にする。",
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N06",
+      "M02",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "巨大な作者肖像や理念札では、次工程の契約確認という目的に合わない。"
+    }
+  },
+  {
+    "id": "d317",
+    "location": "west-lowland",
+    "zone": "field-tasting",
+    "system": "crop-tasting",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "morning"
+    ],
+    "layer": "object",
+    "coverage": [
+      "subject"
+    ],
+    "name": "選抜の現物",
+    "visible": "同じ蕪の三系統、自然な根形と葉柄の差、各一点の洗浄済み見本と小さな加熱片。",
+    "cause": "外見だけでなく味に価値を置く購買を具体的にする。",
+    "refs": [
+      "W01",
+      "W02",
+      "W03",
+      "W05",
+      "W06",
+      "W08",
+      "N06",
+      "M02"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "極端な色の未来野菜を作るより同一作物の比較と長期の選抜が意味を持つ。"
+    }
+  },
+  {
+    "id": "d318",
+    "location": "west-lowland",
+    "zone": "field-tasting",
+    "system": "crop-tasting",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "morning"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "比較皿",
+    "visible": "白い釉薬の小皿三枚、形と大きさが同じ、番号のみ刻む。",
+    "cause": "名前や外見の人気から味の比較を一時的に離す。",
+    "refs": [
+      "W01",
+      "W02",
+      "W03",
+      "W05",
+      "W06",
+      "W08",
+      "N06",
+      "M02"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "豪華なパッケージでは先入観を増やす。"
+    }
+  },
+  {
+    "id": "d319",
+    "location": "west-lowland",
+    "zone": "field-tasting",
+    "system": "crop-tasting",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "morning"
+    ],
+    "layer": "interaction",
+    "coverage": [
+      "people"
+    ],
+    "name": "仕入れの商談",
+    "visible": "料理人が箸で加熱片を食べ、生産者は箱の現物を示し、別の客は通常品の袋を持つ。",
+    "cause": "美味しさへの支払意思と安定供給の交渉を同じ日常に置く。",
+    "refs": [
+      "W01",
+      "W02",
+      "W03",
+      "W05",
+      "W06",
+      "W08",
+      "N06",
+      "M02"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員が希少品に感動する広告写真では価格と供給の対立が消える。"
+    }
+  },
+  {
+    "id": "d320",
+    "location": "west-lowland",
+    "zone": "field-tasting",
+    "system": "crop-tasting",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "morning"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "architecture"
+    ],
+    "name": "試食室と搬出庇",
+    "visible": "集荷棟の端に独立ガラス室、外はトラック用の屋根付き搬送場、客側は別入口。",
+    "cause": "土や荷役と飲食の衛生・安全を分ける。",
+    "refs": [
+      "W01",
+      "W02",
+      "W03",
+      "W05",
+      "W06",
+      "W08",
+      "N06",
+      "M02"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "荷役面にテーブルを置く催事では通常出荷を妨げる。"
+    }
+  },
+  {
+    "id": "d321",
+    "location": "west-lowland",
+    "zone": "field-tasting",
+    "system": "crop-tasting",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "morning"
+    ],
+    "layer": "object",
+    "coverage": [
+      "surfaces"
+    ],
+    "name": "食品用の面",
+    "visible": "手前の継ぎ目の少ない白い作業面と取り外し可能な金属製水切り。",
+    "cause": "土付き農産物の受入れと加熱済み試食の面を混同しない。",
+    "refs": [
+      "W01",
+      "W02",
+      "W03",
+      "W05",
+      "W06",
+      "W08",
+      "N06",
+      "M02"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "農家風の荒木台より清掃と水はけを優先。"
+    }
+  },
+  {
+    "id": "d322",
+    "location": "west-lowland",
+    "zone": "field-tasting",
+    "system": "crop-tasting",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "morning"
+    ],
+    "layer": "light",
+    "coverage": [
+      "light"
+    ],
+    "name": "冬の朝光",
+    "visible": "東寄りの低い光が窓枠の影を作り、白い天井面で反射して皿を照らす。",
+    "cause": "冬の日照と食品の色を確認する必要による。",
+    "refs": [
+      "W01",
+      "W02",
+      "W03",
+      "W05",
+      "W06",
+      "W08",
+      "N06",
+      "M02"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "夕焼け風の暖色演出は品物の比較に不向き。"
+    }
+  },
+  {
+    "id": "d323",
+    "location": "west-lowland",
+    "zone": "field-tasting",
+    "system": "crop-tasting",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "morning"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "background"
+    ],
+    "name": "日常出荷",
+    "visible": "窓の奥に青灰の物流箱、集荷車、休閑田と河川堤防。",
+    "cause": "小規模な食味市場は都市の通常供給の一部にすぎない。",
+    "refs": [
+      "W01",
+      "W02",
+      "W03",
+      "W05",
+      "W06",
+      "W08",
+      "N06",
+      "M02"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "試食室の背景を観光農園にすると日々の出荷の支配的な役割を隠す。"
+    }
+  },
+  {
+    "id": "d324",
+    "location": "west-lowland",
+    "zone": "field-tasting",
+    "system": "crop-tasting",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "morning"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "普通品の袋",
+    "visible": "安価な通常規格の蕪を入れた透明袋と短い価格表示を客側に置く。",
+    "cause": "希少系統の価値は全員に強制しない。",
+    "refs": [
+      "W01",
+      "W02",
+      "W03",
+      "W05",
+      "W06",
+      "W08",
+      "N06",
+      "M02"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "試食品だけを販売する高級専門店では通常の生活費との比較がなくなる。"
+    }
+  }
+]
