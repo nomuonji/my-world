@@ -126,5 +126,179 @@
       "role": "expression",
       "rationale": "新しい結論を貼るたび旧案を捨てると異議の経緯を確認できない。磁石と紙ポケットで現行案・保留・不採用を同じ議題に残す。"
     }
+  },
+  {
+    "id": "d117",
+    "location": "city-hall",
+    "zone": "trade-desk",
+    "system": "provenance-dispute",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N04",
+      "W02",
+      "C02",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "一致しない二つの番号",
+    "visible": "公開棚の匿名化した架空見本に、販促紙の大きな番号と元荷札の小さな番号が別紙で示される。照合表では一致、不明、異なるの三状態を文字で区別。",
+    "cause": "表示の美しさではなく、元の工程記録と結び付くかが争点になる。",
+    "keywords": [
+      "番号",
+      "照合",
+      "来歴"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "高級包装を偽物と見なすだけでは外見から責任を推定してしまう。番号と記録を分けて照合し、不明状態を残す。"
+    }
+  },
+  {
+    "id": "d118",
+    "location": "city-hall",
+    "zone": "trade-desk",
+    "system": "provenance-dispute",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W07",
+      "N04",
+      "C04"
+    ],
+    "fromYear": 2070,
+    "name": "広告を信じた買い手",
+    "visible": "買い手が商品スリーブを相談机に置き、職員は公開見本を指しながら提出先と必要な記録を説明する。個別の契約内容はカメラから読めない。結論は未決。",
+    "cause": "文化的な期待と法的・契約上の証拠を切り分ける。",
+    "keywords": [
+      "相談",
+      "包装",
+      "証拠"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "職員が包装だけを見て詐欺と断定する構図では公正な確認が失われる。相談は記録の取得と手続の案内に限定し、相手方の説明の余地を残す。"
+    }
+  },
+  {
+    "id": "d119",
+    "location": "city-hall",
+    "zone": "trade-desk",
+    "system": "provenance-dispute",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C04",
+      "W02",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "公開見本と個別相談",
+    "visible": "入口の見本棚と奥の個別相談机の間に半透明の仕切り。入口から相談者の書類は読めず、順番札と退出経路は見える。",
+    "cause": "公共の知識を共有しても個人の紛争を見世物にしない。",
+    "keywords": [
+      "仕切り",
+      "公開",
+      "相談"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全ての相談を開放カウンターで行えば簡単だが、書類や相手方の情報が他人に漏れる。匿名教材と相談席を分ける。"
+    }
+  },
+  {
+    "id": "d120",
+    "location": "city-hall",
+    "zone": "trade-desk",
+    "system": "provenance-dispute",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "N04",
+      "W07"
+    ],
+    "fromYear": 2070,
+    "name": "判定保留の受領控え",
+    "visible": "受付番号と次に提出する資料だけを記す控え。印影は受領の意味であり、有罪・無罪や商品の徳を示す色印はない。",
+    "cause": "疑いを受け付ける行為と、確定した判断は異なる。",
+    "keywords": [
+      "受領",
+      "保留",
+      "印影"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "受付した時点で赤い不正認定を付ければ当事者の信用を不当に損なう。受領と審査結果の文書を分ける。"
+    }
+  },
+  {
+    "id": "d121",
+    "location": "city-hall",
+    "zone": "trade-desk",
+    "system": "provenance-dispute",
+    "layer": "language",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N04",
+      "N06",
+      "W02"
+    ],
+    "fromYear": 2070,
+    "name": "来歴語の範囲",
+    "visible": "公開棚の短い説明カードに『引取予定』と『引取済』の違いを、空の容器と戻った処理票の小さな図で説明。商品の格付けにはしない。",
+    "cause": "新しい文化の語が曖昧な広告へ使われた時、具体的な意味を取り戻す。",
+    "keywords": [
+      "引取",
+      "予定",
+      "用語"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "長い理念ポスターはどの表示が証拠かを教えない。二つの状態を実物の図と結び付けて説明する。"
+    }
+  },
+  {
+    "id": "d122",
+    "location": "city-hall",
+    "zone": "trade-desk",
+    "system": "provenance-dispute",
+    "layer": "light",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "C07",
+      "M06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "書類が見える相談灯",
+    "visible": "個別相談机の局所灯は紙の反射を避ける斜めの光。見本棚の照明は均一で、奥の相談者の手元は入口から読めない距離。",
+    "cause": "記録の確認と他人からの遮蔽が照明と配置を決める。",
+    "keywords": [
+      "相談灯",
+      "紙",
+      "光"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "スポットライトで相談者を強調すると紛争を舞台化する。書類を読む面だけ明るくし、公開教材と相談領域を分離する。"
+    }
   }
 ]

@@ -1,0 +1,28 @@
+{
+  "id": "provenance-consultation",
+  "location": "city-hall",
+  "zone": "trade-desk",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "visitor",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "provenance-dispute"
+  ],
+  "anchors": [],
+  "subject": "公開見本から来歴の表示と記録の違いを知る。",
+  "detailIds": [
+    "d117",
+    "d118",
+    "d119",
+    "d121"
+  ]
+}
