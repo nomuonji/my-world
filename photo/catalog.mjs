@@ -1,7 +1,7 @@
 export function validateCatalog(c){
  if(c?.schema!==1||!Array.isArray(c.scenes)||!Array.isArray(c.regions))throw Error('Invalid photo catalog');
  const ids=new Set(),regions=new Set(c.regions.map(r=>r.id)),files=new Set();
- for(const s of c.scenes){if(!/^[a-z0-9-]+$/.test(s.id)||ids.has(s.id)||!regions.has(s.region)||!s.title||!s.time||!s.actor||!s.description||!s.status||!Array.isArray(s.links)||!/^[-a-z0-9]+\.webp$/.test(s.file)||files.has(s.file))throw Error('Invalid scene '+s.id);ids.add(s.id);files.add(s.file);if(s.source!==null&&!/^[a-f0-9]{40}$/.test(s.source))throw Error('Invalid source '+s.id);if(s.query!==null&&!/^[a-z0-9-]+$/.test(s.query))throw Error('Invalid query '+s.id);}
+ for(const s of c.scenes){if(!/^[a-z0-9-]+$/.test(s.id)||ids.has(s.id)||!regions.has(s.region)||(s.unlocated!==undefined&&typeof s.unlocated!=='boolean')||!s.title||!s.time||!s.actor||!s.description||!s.status||!Array.isArray(s.links)||!/^[-a-z0-9]+\.webp$/.test(s.file)||files.has(s.file))throw Error('Invalid scene '+s.id);ids.add(s.id);files.add(s.file);if(s.source!==null&&!/^[a-f0-9]{40}$/.test(s.source))throw Error('Invalid source '+s.id);if(s.query!==null&&!/^[a-z0-9-]+$/.test(s.query))throw Error('Invalid query '+s.id);}
  if(!ids.has(c.start))throw Error('Invalid start');
  for(const s of c.scenes)if(s.links.some(id=>!ids.has(id)||id===s.id)||new Set(s.links).size!==s.links.length)throw Error('Invalid links '+s.id);
  return c;
@@ -32,7 +32,7 @@ export function unpackStoredPhotos(c,buffer){
 export function validateSpatial(c){
  const g=c.spatial;
  if(g?.schema!==1||g.unit!=='schematic'||!Array.isArray(g.bounds)||g.bounds.length!==2||!g.bounds.every(n=>Number.isFinite(n)&&n>0)||!Array.isArray(g.nodes)||!Array.isArray(g.edges))throw Error('Invalid spatial plan');
- const ids=new Set(),seen=new Set(),scenes=new Set(c.scenes.filter(s=>s.region!=='region'&&c.regions.some(r=>r.id===s.region&&Number.isFinite(r.x)&&Number.isFinite(r.y))).map(s=>s.id)),[w,h]=g.bounds;
+ const ids=new Set(),seen=new Set(),scenes=new Set(c.scenes.filter(s=>!s.unlocated&&s.region!=='region'&&c.regions.some(r=>r.id===s.region&&Number.isFinite(r.x)&&Number.isFinite(r.y))).map(s=>s.id)),[w,h]=g.bounds;
  for(const n of g.nodes){if(!/^[a-z0-9-]+$/.test(n.id)||ids.has(n.id)||!n.label||!Number.isFinite(n.x)||!Number.isFinite(n.y)||n.x<0||n.y<0||n.x>w||n.y>h)throw Error('Invalid spatial node');ids.add(n.id);if(n.scene){if(!scenes.has(n.scene)||seen.has(n.scene))throw Error('Invalid spatial scene');seen.add(n.scene);const f=g.facades?.[n.scene];if(!f||![f.x,f.y,f.w,f.h].every(Number.isFinite)||f.w<=0||f.h<=0||f.x-f.w/2<0||f.x+f.w/2>w||f.y-f.h/2<0||f.y+f.h/2>h)throw Error('Invalid facade');}}
  if(seen.size!==scenes.size)throw Error('Missing spatial scene');
  const edgeIds=new Set();for(const e of g.edges){if(!Array.isArray(e)||e.length!==2||e[0]===e[1]||e.some(id=>!ids.has(id)))throw Error('Invalid spatial edge');const k=[...e].sort().join('/');if(edgeIds.has(k))throw Error('Duplicate spatial edge');edgeIds.add(k);}

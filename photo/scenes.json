@@ -256,6 +256,61 @@
       ]
     },
     {
+      "id": "facing-windows",
+      "title": "向かい窓",
+      "region": "north-housing",
+      "place": "北台地・団地の中庭",
+      "time": "2070年 · 初冬 · 夕方",
+      "actor": "帰宅途中の通行者",
+      "description": "向かいの棟の住人のために作られた窓の舞台。赤い帆と月、魚の影絵、木の動物が、普通のカーテンや生活灯と並ぶ。",
+      "file": "facing-windows.webp",
+      "query": "facing-windows-evening",
+      "source": "c5e38d2ca2c865a971af04d3b525bc193445eb19",
+      "status": "採用観測・位置未確定",
+      "unlocated": true,
+      "links": [
+        "window-workshop",
+        "relay-gym"
+      ]
+    },
+    {
+      "id": "canal-life",
+      "title": "運河街の夕暮れ",
+      "region": "canal-market",
+      "place": "汐継市・運河沿い（構想景観）",
+      "time": "未来の汐継市 · 夕暮れ",
+      "actor": "運河沿いの通行者",
+      "description": "食堂、工房、舞台、鉄道と水辺が入り混じる都市景観。生成された構想写真として採用。個々の施設や地理、季節の連続性は未確定。",
+      "file": "canal-life.webp",
+      "query": null,
+      "source": null,
+      "status": "採用構想景観・地理と原稿の整合未確定",
+      "unlocated": true,
+      "links": [
+        "meat",
+        "dining",
+        "idol-square"
+      ]
+    },
+    {
+      "id": "window-workshop",
+      "title": "向かい窓の工房",
+      "region": "north-housing",
+      "place": "北台地・団地集会室",
+      "time": "2070年 · 初冬 · 夕方",
+      "actor": "工房を訪れた客",
+      "description": "向かい窓の舞台を注文し、離れた位置から輪郭を試す。赤い帆と月、木の動物、魚形の素材、交換枠を制作する集会室の小商い。",
+      "file": "window-workshop.webp",
+      "query": "window-stage-maker-evening",
+      "source": "c5e38d2ca2c865a971af04d3b525bc193445eb19",
+      "status": "観測試作・位置未確定",
+      "unlocated": true,
+      "links": [
+        "facing-windows",
+        "relay-gym"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
