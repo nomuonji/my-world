@@ -311,6 +311,25 @@
       ]
     },
     {
+      "id": "favorite-portrait",
+      "title": "贔屓額",
+      "region": "canal-market",
+      "place": "運河北岸市場・小食堂",
+      "time": "2070年 · 初冬 · 夕方",
+      "actor": "食堂を訪れた客",
+      "description": "店と常連が贔屓する地元の成人舞踊団の肖像。額の下では演者たちがいつもの定食を食べ、周囲の客も各自の時間を過ごす。",
+      "file": "favorite-portrait.webp",
+      "query": "favorite-portrait-diner",
+      "source": "99af9870876fdd8087164e42cae80c16132e2de9",
+      "status": "観測試作・位置未確定",
+      "unlocated": true,
+      "links": [
+        "dining",
+        "club",
+        "idol-square"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",

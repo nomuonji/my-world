@@ -1,0 +1,317 @@
+[
+  {
+    "id": "d451",
+    "location": "canal-market",
+    "zone": "favorite-diner",
+    "system": "favorite-portrait",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "object",
+    "coverage": [
+      "subject"
+    ],
+    "name": "大きな贔屓額",
+    "visible": "壁の上半分に横長の濃紺木製額。中に地元の成人五人の舞踊団が、精密に仕立てた青白・朱のフリルと幾何学的刺繍の舞台衣装で、真剣な構えの集団肖像。年齢・体格が異なる。商業写真館の端正な照明、背景は単色。",
+    "cause": "有名性ではなく店と常連が選んだ美的対象に、正式な肖像制作費を支払う。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N08",
+      "C09",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "有名人ポスターや皮肉の写真ではなく、実在する身近な演者の技術と意匠を肖像にする。"
+    }
+  },
+  {
+    "id": "d452",
+    "location": "canal-market",
+    "zone": "favorite-diner",
+    "system": "favorite-portrait",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "interaction",
+    "coverage": [
+      "people"
+    ],
+    "name": "肖像と食事",
+    "visible": "額に写る成人のうち二人が、舞台衣装の上に普通の短いコートを羽織り、他の一人はスポーツジャージで定食を食べる。衣装の裾は椅子の内側に収める。",
+    "cause": "遠い偶像を消費するのでなく、同じ店に通う他人を贔屓する。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N08",
+      "C09",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "演者全員が撮影用のポーズをとる構図より、飯を食べる人としての生活を残す。"
+    }
+  },
+  {
+    "id": "d453",
+    "location": "canal-market",
+    "zone": "favorite-diner",
+    "system": "favorite-portrait",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "interaction",
+    "coverage": [
+      "people"
+    ],
+    "name": "食堂の主人",
+    "visible": "白い作業シャツと紺の前掛けの中年店主が、客の前に湯気のある定食盆を置く。演者に特別な敬礼をしない。",
+    "cause": "贔屓は慈善や身分ではなく通常の商いの中の選択。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N08",
+      "C09",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "舞台で表彰する代わりに、食堂の仕事をそのまま続ける。"
+    }
+  },
+  {
+    "id": "d454",
+    "location": "canal-market",
+    "zone": "favorite-diner",
+    "system": "favorite-portrait",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "食事の盆",
+    "visible": "漆調の黒い樹脂盆、焼き魚、白飯、味噌汁、漬物。普通の価格の定食。",
+    "cause": "食事の採算と衛生が店の継続条件。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N08",
+      "C09",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "特殊な儀礼料理では贔屓のない客が使いにくい。"
+    }
+  },
+  {
+    "id": "d455",
+    "location": "canal-market",
+    "zone": "favorite-diner",
+    "system": "favorite-portrait",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "贔屓額の下の小写真",
+    "visible": "大額の下に稽古場で足を揃えた小さな写真一枚、短い公演案内のみ。額は商品広告や政治標語で埋めない。",
+    "cause": "舞台の練習と写真が別の活動として結びつく。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N08",
+      "C09",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "スポンサーのロゴを巨大に並べる広告では演者の肖像が従属する。"
+    }
+  },
+  {
+    "id": "d456",
+    "location": "canal-market",
+    "zone": "favorite-diner",
+    "system": "favorite-portrait",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "architecture"
+    ],
+    "name": "市場食堂の構造",
+    "visible": "昔の市場建屋の小区画、低い天井、厨房側の受け渡し口、壁沿いの四人掛け席、外へ出るガラス戸。額は客席壁で調理面から離れる。",
+    "cause": "衛生・狭い面積・家賃の制約内に肖像を置く。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N08",
+      "C09",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "専用展示施設を建てず、既存の客席の壁面を活用する。"
+    }
+  },
+  {
+    "id": "d457",
+    "location": "canal-market",
+    "zone": "favorite-diner",
+    "system": "favorite-portrait",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "object",
+    "coverage": [
+      "surfaces"
+    ],
+    "name": "材質",
+    "visible": "淡いクリーム色の洗浄可能な壁、濃い木目の樹脂天板、床の灰色長尺シート、額だけ艶のある濃紺木材。",
+    "cause": "食堂の清掃と肖像の仕上げに異なる材質が必要。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N08",
+      "C09",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "店全体を古材の芸術空間にするより通常営業の維持費を抑える。"
+    }
+  },
+  {
+    "id": "d458",
+    "location": "canal-market",
+    "zone": "favorite-diner",
+    "system": "favorite-portrait",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "light",
+    "coverage": [
+      "light"
+    ],
+    "name": "光源",
+    "visible": "窓からの薄い冬の拡散光、天井の白色照明、額上の控えめな反射防止灯。",
+    "cause": "写真の顔と衣装を見やすくし、食事の手元を暗くしない。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N08",
+      "C09",
+      "M05"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "劇場のスポットライトでは食堂の照度と落ち着きを失う。"
+    }
+  },
+  {
+    "id": "d459",
+    "location": "canal-market",
+    "zone": "favorite-diner",
+    "system": "favorite-portrait",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "background"
+    ],
+    "name": "関心のない客",
+    "visible": "背景に作業着の成人が新聞を読み、別の客がスマートフォンで注文を確認。ガラス戸の先は市場の通路と台車。",
+    "cause": "贔屓文化は社会の唯一の価値基準ではない。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "N08",
+      "C09",
+      "M05"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全客が演者に注目する祝祭の演出では普通の商売と価値観の差が消える。"
+    }
+  }
+]
