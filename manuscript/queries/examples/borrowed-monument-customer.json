@@ -1,0 +1,22 @@
+{
+  "id": "borrowed-monument-customer",
+  "location": "city-hall",
+  "zone": "borrowed-monument",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "visitor",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "borrowed-honor"
+  ],
+  "anchors": [],
+  "subject": "市役所前の普通の広場。巨大な青銅風の洗濯ばさみで作った月桂冠の中央に、布団叩きを王笏のように掲げる成人男性。『貸し銅像』という日常のくだらない功績を過剰に称える民間の記念撮影。家族が笑いながら撮影し、行政窓口に向かう人は素通りする。普通の庁舎の建築と異様に威厳のある偽の記念碑が同じ一枚にある。"
+}

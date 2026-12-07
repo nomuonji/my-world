@@ -300,5 +300,245 @@
       "role": "support",
       "rationale": "スポットライトで相談者を強調すると紛争を舞台化する。書類を読む面だけ明るくし、公開教材と相談領域を分離する。"
     }
+  },
+  {
+    "id": "d248",
+    "location": "city-hall",
+    "zone": "borrowed-monument",
+    "system": "borrowed-honor",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W05",
+      "W07",
+      "C02",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "貸し銅像の巨大な冠",
+    "visible": "古い花崗岩の低い台と、そこに独立固定した高さ約2mの青銅色の巨大な月桂冠。葉は洗濯ばさみの輪郭を巨大化した着脱可能な薄い金属風樹脂。冠の中央に生身の成人が立つ。公的な銅像ではなく民間の撮影用具。",
+    "cause": "歴史的偉人にだけ許された外形を、小さな生活の誇りにも過剰に貸し出す。",
+    "coverage": [
+      "subject"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "王冠を頭にかぶせるだけでは仮装になる。巨大な栄誉の輪を独立支持し、人間がその中心へ一時的に入ることで人と記念碑の尺度を衝突させる。"
+    }
+  },
+  {
+    "id": "d249",
+    "location": "city-hall",
+    "zone": "borrowed-monument",
+    "system": "borrowed-honor",
+    "layer": "interaction",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W05",
+      "W07",
+      "C02",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "布団を十年干した人の像",
+    "visible": "中年の男性がくすんだ普段着の上に貸し出し用の銅色の短い肩掛けを着け、白い実物大の布団叩きを王笏のように持ち、必要以上に堂々と胸を張る。家族らしい成人がスマートフォンで撮り笑い、通りすがりの人は見ずに庁舎へ入る。",
+    "cause": "何でもない生活の仕事に偉人の姿勢を当てることで権威の外形を笑い、本人もその笑いに参加する。",
+    "coverage": [
+      "subject"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "俳優が働く人を物真似するのではなく本人が自分の道具を選んで演じる。笑いの対象を本人の弱さではなく形式の過剰さに置く。"
+    }
+  },
+  {
+    "id": "d250",
+    "location": "city-hall",
+    "zone": "borrowed-monument",
+    "system": "borrowed-honor",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W05",
+      "W07",
+      "C02",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "持参する功績の道具",
+    "visible": "台の脇の貸出棚に金属色の枠をつけた日用品の見本、巨大な靴べら、普通の買い物袋、折りたたんだ布。撮影者は持参した軽い安全な道具を使える。小さな料金札と予約表だけ。",
+    "cause": "表彰の対象を専門家が決めず本人が選ぶ。道具の誇張を少額サービスとして貸す。",
+    "coverage": [
+      "nearby"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "功績を審査する投票板や点数を置くと名誉を公的資格に変えてしまう。道具を選ぶ商いと時間予約だけを残す。"
+    }
+  },
+  {
+    "id": "d251",
+    "location": "city-hall",
+    "zone": "borrowed-monument",
+    "system": "borrowed-honor",
+    "layer": "people",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W05",
+      "W07",
+      "C02",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "受付と無関心",
+    "visible": "一人の民間スタッフが普通の防寒上着に小さな事業者名札を付け、低い台の端と撮影時間を確認する。奥の市役所職員は通行する住民へ案内するが余興を表彰しない。",
+    "cause": "施設の貸出と撮影業務は別の仕事であり、行政の権威を商売の認定に使わない。",
+    "coverage": [
+      "people"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "市長役の衣装でスタッフに認定状を配らせると公的認定との区別が難しい。普通の受付と行政職員を分ける。"
+    }
+  },
+  {
+    "id": "d252",
+    "location": "city-hall",
+    "zone": "borrowed-monument",
+    "system": "borrowed-honor",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W05",
+      "W07",
+      "C02",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "広場の端の撮影台",
+    "visible": "古い日本の市役所の庇と庁舎正面の普通のガラス自動扉。主動線から離れた公開広場の片隅に低い一段の台、隣に平坦な撮影位置。冠の支持脚は台の奥の鋼板に固定。避難・出入口を塞がない。",
+    "cause": "役所の機能を維持しながら余剰空間だけを民間の文化に貸す。",
+    "coverage": [
+      "architecture"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "階段上の高い台では転倒・移動困難を増やす。低い台と平坦位置で同じ冠の背景を使う。実施設計の安全性は未検証。"
+    }
+  },
+  {
+    "id": "d253",
+    "location": "city-hall",
+    "zone": "borrowed-monument",
+    "system": "borrowed-honor",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W05",
+      "W07",
+      "C02",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "銅像の偽物の艶",
+    "visible": "冠の青銅色には緑青風の塗りと洗濯ばさみの継ぎ目が見える。庁舎の灰色の石床は普通の磨耗、撮影台の縁は滑りにくい交換帯。",
+    "cause": "本物の記念碑を模倣するが偽物であること自体を楽しむ。",
+    "coverage": [
+      "surfaces"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "本物の重い青銅を鋳造するより交換可能な軽い造形を使う。継ぎ目を隠し切らず、使用痕を残す。"
+    }
+  },
+  {
+    "id": "d254",
+    "location": "city-hall",
+    "zone": "borrowed-monument",
+    "system": "borrowed-honor",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W05",
+      "W07",
+      "C02",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "威厳のない昼の光",
+    "visible": "初冬の曇天、庁舎の広場を均一に照らす拡散光。冠の光沢は金属風の塗料の反射。ステージ照明や後光はない。",
+    "cause": "異様な記念碑が行政の日常と同じ天候の下に存在する。",
+    "coverage": [
+      "light"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "舞台のスポットライトで特別な英雄に見せず、通行人と同じ光に置く。"
+    }
+  },
+  {
+    "id": "d255",
+    "location": "city-hall",
+    "zone": "borrowed-monument",
+    "system": "borrowed-honor",
+    "layer": "background",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W05",
+      "W07",
+      "C02",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "表彰とは別の庁舎",
+    "visible": "ガラス扉の奥には番号札を取る普通の待合の一部、庁舎前には自転車と通行する成人。遠い街区や実在の市章は特定しない。",
+    "cause": "娯楽が公共サービスの権利や利用順序を決めない。",
+    "coverage": [
+      "background"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "庁舎全体を祭りに変えるより、普通の行政機能が並行する場所で記念碑の過剰さを見せる。"
+    }
   }
 ]
