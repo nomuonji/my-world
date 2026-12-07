@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "start": "meat",
+  "regions": [
+    {
+      "id": "region",
+      "title": "都市概観",
+      "x": 50,
+      "y": 5
+    },
+    {
+      "id": "north-housing",
+      "title": "北台地・団地",
+      "x": 49,
+      "y": 19
+    },
+    {
+      "id": "station",
+      "title": "汐継駅",
+      "x": 48,
+      "y": 38
+    },
+    {
+      "id": "station-south",
+      "title": "駅南商業地",
+      "x": 48,
+      "y": 55
+    },
+    {
+      "id": "canal-market",
+      "title": "運河北岸市場",
+      "x": 24,
+      "y": 73
+    },
+    {
+      "id": "east-recycling",
+      "title": "東工業地区",
+      "x": 83,
+      "y": 83
+    },
+    {
+      "id": "west-lowland",
+      "title": "西低地・農地",
+      "x": 10,
+      "y": 48
+    },
+    {
+      "id": "city-hall",
+      "title": "市役所（位置未確定）",
+      "x": null,
+      "y": null
+    },
+    {
+      "id": "coastal-port",
+      "title": "沿岸漁港（市外）",
+      "x": null,
+      "y": null
+    },
+    {
+      "id": "upland-valley",
+      "title": "山間製材所（市外）",
+      "x": null,
+      "y": null
+    }
+  ],
+  "scenes": [
+    {
+      "id": "meat",
+      "title": "豚のかえし",
+      "region": "station-south",
+      "place": "駅南・旧貨物線商業地",
+      "time": "2070年 · 初冬 · 昼",
+      "actor": "買い物客",
+      "description": "通りと受渡し口で別の意味を持つ食肉店の庇。",
+      "file": "meat.webp",
+      "query": "turn-mark-customer",
+      "source": "b6220c515c55f8591e274036a518bd0364482378",
+      "status": "観測試作",
+      "links": [
+        "club",
+        "gallery",
+        "station",
+        "salon"
+      ]
+    },
+    {
+      "id": "club",
+      "title": "貸し役の共同利用室",
+      "region": "station-south",
+      "place": "駅南・旧貨物線商業地",
+      "time": "2070年 · 初冬 · 夕方",
+      "actor": "見学者",
+      "description": "自分たちの舞台を本気で作る人々。見学から参加へ。",
+      "file": "club.webp",
+      "query": "borrowed-role-evening",
+      "source": "c6471a4998246147c2fe6c2a1518df8188712549",
+      "status": "観測試作・派生クエリ",
+      "links": [
+        "meat",
+        "gallery",
+        "station",
+        "dining"
+      ]
+    },
+    {
+      "id": "dining",
+      "title": "一日が交差する食堂",
+      "region": "canal-market",
+      "place": "運河北岸・公共食堂",
+      "time": "2070年 · 初冬 · 朝",
+      "actor": "食堂の客",
+      "description": "仕事を終えた人とこれから働く人の食事。音の異なる返却口。",
+      "file": "dining.webp",
+      "query": null,
+      "source": "c6471a4998246147c2fe6c2a1518df8188712549",
+      "status": "観測試作・派生クエリ",
+      "links": [
+        "meat",
+        "club",
+        "station"
+      ]
+    },
+    {
+      "id": "station",
+      "title": "駅の修理受付",
+      "region": "station",
+      "place": "汐継駅・コンコース",
+      "time": "2070年 · 初冬 · 夕方",
+      "actor": "受付の観測",
+      "description": "通勤の導線と身近な修理の商い。",
+      "file": "station.webp",
+      "query": "station-worker-evening",
+      "source": null,
+      "status": "初期試作・コンパイル未検証",
+      "links": [
+        "meat",
+        "club",
+        "gallery",
+        "dining"
+      ]
+    },
+    {
+      "id": "gallery",
+      "title": "賞と値段のあいだ",
+      "region": "station-south",
+      "place": "駅南・貸し展示販売室",
+      "time": "2070年 · 初冬 · 昼",
+      "actor": "買い物客",
+      "description": "作品を評価する人と買う人の尺度が異なる売場。",
+      "file": "gallery.webp",
+      "query": "taste-and-price",
+      "source": "e65c50147479b9b1146f0f6243d6337e028c07cd",
+      "status": "観測試作",
+      "links": [
+        "meat",
+        "club",
+        "salon",
+        "station"
+      ]
+    },
+    {
+      "id": "salon",
+      "title": "裏晴れ",
+      "region": "station-south",
+      "place": "駅南・理美容店",
+      "time": "2070年 · 初冬 · 昼",
+      "actor": "予約客",
+      "description": "通常カットと、別の外見を試すための兼用席。",
+      "file": "salon.webp",
+      "query": "counter-style-customer",
+      "source": "c6471a4998246147c2fe6c2a1518df8188712549",
+      "status": "観測試作",
+      "links": [
+        "meat",
+        "gallery",
+        "club",
+        "station"
+      ]
+    },
+    {
+      "id": "overlook",
+      "title": "汐継市の遠景",
+      "region": "region",
+      "place": "都市の概観",
+      "time": "未来の汐継市 · 夕暮れ",
+      "actor": "俯瞰",
+      "description": "都市の世界観を探る初期の視覚仮説。地理の厳密な測量図ではない。",
+      "file": "overlook.webp",
+      "query": null,
+      "source": null,
+      "status": "初期試作・正本との整合未検証",
+      "links": [
+        "station",
+        "meat",
+        "dining",
+        "club"
+      ]
+    }
+  ]
+}

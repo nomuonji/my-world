@@ -1,0 +1,23 @@
+name: Photo world explorer
+on:
+  pull_request:
+    paths: ['photo/**', 'index.html', '.github/workflows/photo.yml']
+  push:
+    branches: [main]
+    paths: ['photo/**', 'index.html', '.github/workflows/photo.yml']
+permissions:
+  contents: read
+jobs:
+  photo:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test photo/catalog.test.mjs
+      - run: npm install --no-save playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8000 --bind 127.0.0.1 >/tmp/photo-http.log 2>&1 &
+          node photo/browser.test.mjs
