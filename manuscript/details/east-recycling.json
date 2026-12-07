@@ -57,5 +57,80 @@
     "name": "水位の痕跡",
     "visible": "運河側の水位刻線と過去の水位跡、点検扉へ続く柵内の足場。歩道側は普通の舗装。",
     "cause": "風景は水の物理と保守の結果。"
+  },
+  {
+    "id": "d065",
+    "location": "east-recycling",
+    "zone": "factory",
+    "system": "industry",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "C04",
+      "M06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "検査光の理由",
+    "visible": "金属部品の傷を見るための横からの細い光と、作業者の眼を守る遮光板。床全体は普通の均一照明。検査台の外に劇的な光を作らない。",
+    "cause": "見え方は検査の機能に従う。",
+    "keywords": [
+      "検査",
+      "光",
+      "傷"
+    ]
+  },
+  {
+    "id": "d066",
+    "location": "east-recycling",
+    "zone": "sorting",
+    "system": "waste",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W08",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "交換できない材料",
+    "visible": "複合材の断面が剥離し、分離困難な素材として別トレーに置かれる。規格品の青い蓋とは異なる、接着された多層の端面。",
+    "cause": "世界の循環には材料技術による限界がある。",
+    "keywords": [
+      "複合材",
+      "断面",
+      "廃棄"
+    ]
+  },
+  {
+    "id": "d067",
+    "location": "east-recycling",
+    "zone": "pumpwalk",
+    "system": "utilities",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W08",
+      "C06",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "点検扉の交換部",
+    "visible": "古いコンクリート壁の穴に新しいステンレスの扉を埋め、外周に水密ゴム。蝶番側だけ塗膜が新しく、歩道から触れない位置。",
+    "cause": "インフラの寿命は外観より部位ごとの更新で延びる。",
+    "keywords": [
+      "扉",
+      "ゴム",
+      "水"
+    ]
   }
 ]

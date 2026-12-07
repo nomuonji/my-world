@@ -277,5 +277,229 @@
     "name": "身体を商品にする仕事の裏側",
     "visible": "施術台の横に清潔な櫛と使用済みの櫛の分別、タイマー、料金の小票。美容広告より作業の衛生と時間が手元に表れる。",
     "cause": "美の背後には労働・衛生・費用がある。"
+  },
+  {
+    "id": "d048",
+    "location": "station-south",
+    "zone": "workshop",
+    "system": "repair",
+    "layer": "language",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N06",
+      "N02",
+      "W06"
+    ],
+    "fromYear": 2070,
+    "name": "裏側だけの署名",
+    "visible": "修繕品の内側に修理店番号・年月・交換箇所を小さな布片で縫う。客が目にする正面に署名はなく、次回の修理者が裏を開いたときに読む。",
+    "cause": "関係を記録することと自己顕示を分ける。",
+    "keywords": [
+      "署名",
+      "布",
+      "裏側"
+    ]
+  },
+  {
+    "id": "d049",
+    "location": "station-south",
+    "zone": "workshop",
+    "system": "repair",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N02",
+      "C03",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "ねじをなくさない皿",
+    "visible": "分解したねじを外した順に並べる細長い磁性皿。異径のねじが一列に混ざらず、修理対象と同じ方向に置かれる。皿の角は落下防止に折り返す。",
+    "cause": "修理の知恵は道具と手順に刻まれる。",
+    "keywords": [
+      "ねじ",
+      "分解",
+      "工具"
+    ]
+  },
+  {
+    "id": "d050",
+    "location": "station-south",
+    "zone": "clothing",
+    "system": "fashion",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "N02",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "肩と袖口の異なる寿命",
+    "visible": "日常着の肩は元の布のまま、机に接する袖口だけが交換できる細幅の返し縫い。装飾の継ぎ目は表に出るが、肌側は平滑で痒くならない。",
+    "cause": "身体の快適さと装いの美意識を両立する。",
+    "keywords": [
+      "袖口",
+      "縫い目",
+      "服"
+    ]
+  },
+  {
+    "id": "d051",
+    "location": "station-south",
+    "zone": "street",
+    "system": "media",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W07",
+      "N04",
+      "N06"
+    ],
+    "fromYear": 2070,
+    "name": "広告面の返却規格",
+    "visible": "広告札の共通の四隅に再使用できる差込金具。外された紙の端に別の商売の色が残り、裏面に前回の掲出期間を短く印刷する。店の意匠は揃えない。",
+    "cause": "媒体の保守と広告の内容は別の商売。",
+    "keywords": [
+      "広告",
+      "紙",
+      "金具"
+    ]
+  },
+  {
+    "id": "d052",
+    "location": "station-south",
+    "zone": "press",
+    "system": "publishing",
+    "layer": "language",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "N06",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "言葉の余白",
+    "visible": "小冊子のページに一行の新語、二つの異なる用例、その下に空白。客が余白へ別の用例を鉛筆で書く。著者が全ての意味を決める辞典にしない。",
+    "cause": "言葉が読者の使用によって変わる。",
+    "keywords": [
+      "辞典",
+      "新語",
+      "余白"
+    ]
+  },
+  {
+    "id": "d053",
+    "location": "station-south",
+    "zone": "press",
+    "system": "publishing",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W07",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "売れ残りの紙の束",
+    "visible": "前号の売れ残りを一部だけ裁断し、次号の試刷りに使う。紙の裏側に旧広告の色が透ける。販売版の紙は別の棚に残す。",
+    "cause": "文化の実験は材料費と売れ残りの現実を持つ。",
+    "keywords": [
+      "紙",
+      "売れ残り",
+      "印刷"
+    ]
+  },
+  {
+    "id": "d054",
+    "location": "station-south",
+    "zone": "stage",
+    "system": "performance",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W03",
+      "W05",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "道具を本気で作る人",
+    "visible": "舞台用の奇妙な鳥の被り物。目の穴は演者の視野を確保する位置、裏は発汗を逃がす布、外側は安価な紙材を細かく貼り合わせる。縫い付けた補修跡は装飾ではない。",
+    "cause": "くだらない表現を成立させる真剣な技術。",
+    "keywords": [
+      "衣装",
+      "被り物",
+      "鳥"
+    ]
+  },
+  {
+    "id": "d055",
+    "location": "station-south",
+    "zone": "stage",
+    "system": "performance",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W08",
+      "M06",
+      "C07"
+    ],
+    "fromYear": 2070,
+    "name": "稽古用と本番用の灯り",
+    "visible": "稽古中は舞台全面の白い作業灯、客席は安全な足元灯。演出灯の色は切替の対象であって常時のムードではない。機材の配線は天井の既設レールへ沿う。",
+    "cause": "舞台の美は労働・安全・電力の上に成立する。",
+    "keywords": [
+      "稽古",
+      "照明",
+      "舞台"
+    ]
+  },
+  {
+    "id": "d056",
+    "location": "station-south",
+    "zone": "salon",
+    "system": "personal-services",
+    "layer": "architecture",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "鏡の向きの選択",
+    "visible": "通路から客の顔を直接見られない斜めの鏡。希望者だけ正面の大型鏡に移る。受付と施術台の間に細い収納壁。",
+    "cause": "身体と美意識への参加は自分で選ぶ。",
+    "keywords": [
+      "鏡",
+      "顔",
+      "施術"
+    ]
   }
 ]
