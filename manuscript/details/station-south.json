@@ -2696,5 +2696,586 @@
       "role": "support",
       "rationale": "全面を異世界的な建築に取り替えれば歴史が切れる。旧柱と新設意匠の異なる寿命を同じ街路に残す。"
     }
+  },
+  {
+    "id": "d212",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "N07",
+      "M07"
+    ],
+    "fromYear": 2070,
+    "name": "髪の見え方を切り替える鏡の翼",
+    "visible": "一脚の施術椅子を中心に、腰から頭上まで届く細長い三枚の鏡が扇状に回転する。中央は通常の正面鏡、両翼は側面と後頭部を映す。鏡の背面は柿色、縁は青緑で、客が翼を回すと見える顔の範囲と店の色面が一緒に変わる。鏡像は実際の位置に対応する。",
+    "cause": "正面の他者評価だけでなく、自分の姿の異なる読み方を選べることを売る。",
+    "coverage": [
+      "subject"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "固定された巨大鏡と完成写真では正面の美意識が支配する。本人が操作する翼で横・後ろ・正面を同じ髪型として比較できる。"
+    }
+  },
+  {
+    "id": "d213",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "W05",
+      "N07",
+      "N08",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "一つの髪型の二つの顔",
+    "visible": "施術済みの成人女性の黒髪は片側だけ長い前髪と、内側の薄い青緑色の毛束を持つ。耳へ髪を掛ければ青緑と短い側面が現れ、戻せば黒い滑らかな輪郭になる。鏡の中と実物の髪型を矛盾させない。",
+    "cause": "服装規範のある職場と、別の美意識を持つ余暇を同じ身体で行き来する欲望。",
+    "coverage": [
+      "subject"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "派手なウィッグと普段の髪型を別々に売るより、一つのカットと分け目で変化する方が客自身の行為になる。色と型はこの客の選択で普遍的な流行ではない。"
+    }
+  },
+  {
+    "id": "d214",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "object",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W03",
+      "W04",
+      "N08",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "施術者と衣装造形者の共同仕上げ",
+    "visible": "美容師が櫛を置き、別の造形者は客の前に二種類の着脱式の耳周りの髪飾りを見せる。客が一方を自分で選ぶ。美容師は切った髪の形、造形者は髪飾りの重さと固定位置を担当する。",
+    "cause": "美を外から評価するだけでなく、異なる職業が同じ顧客の外見を作る。",
+    "coverage": [
+      "subject"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "美容師の後ろに演者を立たせても商売は融合しない。取り付け位置と髪型が連動するサービスを共同で売る。"
+    }
+  },
+  {
+    "id": "d215",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W05",
+      "W06",
+      "N07",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "断面の髪型見本",
+    "visible": "台の上に人の頭を模した三つの白い扁平な曲面板。上部に黒い繊維束、内側に鮮明な色。客が束を持ち上げると側面の色が出る。皮膚や目を模した写実的な人形ではない。",
+    "cause": "髪型を他人の顔写真からではなく自分で操作できる構造として売る。",
+    "coverage": [
+      "nearby"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "モデル写真だけでは顔立ちの好みとカットの機能が混ざる。顔のない断面見本で色の露出と動きを比較する。"
+    }
+  },
+  {
+    "id": "d216",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "W07",
+      "N05",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "通常カットと変化の追加料金",
+    "visible": "受付机に通常のカット料金と可変カット・髪飾りの追加料金を短く示す小さい価格札。施術の時間も別欄。大きな理念の標語はない。",
+    "cause": "異なる美意識を試すことは任意の商取引である。",
+    "coverage": [
+      "nearby"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全客に造形料金を負担させると文化が義務になる。通常カットと追加サービスを分けて売る。"
+    }
+  },
+  {
+    "id": "d217",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W08",
+      "C04",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "髪飾りの重さの試着台",
+    "visible": "青緑色の細い棒に、柿色の小さな曲面飾りを二種類掛ける。裏の留め具は丸く、毛束を傷めない。客の耳や頭皮に当たる場所は樹脂で覆う。",
+    "cause": "奇抜な形を長時間着用する身体の制約。",
+    "coverage": [
+      "nearby"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "金属装飾を大きくするだけでは重さと頭皮への圧迫が増す。中空樹脂と小さな留め具で形を保つ。"
+    }
+  },
+  {
+    "id": "d218",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "C04",
+      "M03",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "清潔な施術道具",
+    "visible": "白い薄い引出しの開いた部分に櫛と鋏、別の閉じた容器に使用済み道具。飾りの試着台と刃物を置く面を分ける。",
+    "cause": "複数の職種が同じ店で働いても衛生上の責任は分かれる。",
+    "coverage": [
+      "nearby"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全道具を飾りとして一面に並べると清潔品と使用済み品が混ざる。作業面と回収容器を分ける。"
+    }
+  },
+  {
+    "id": "d219",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "interaction",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W05",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "通常カットの客",
+    "visible": "奥の別の成人客は目立たない短い黒髪と紺の仕事着。鏡の翼を中央だけに戻し、普通に会計を待つ。",
+    "cause": "派手さを求めない人にも同じ店を利用する理由がある。",
+    "coverage": [
+      "people"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員を派手な髪にすると美意識が制服になる。通常客を同じ価格・動線の市場に残す。"
+    }
+  },
+  {
+    "id": "d220",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W03",
+      "N08",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "造形者の袖と身体の向き",
+    "visible": "造形者は黒い細身の上着に柿色の短い肩パネル、袖口に青緑の小さな留め具。客の背中を回り込まず前方から飾りを示し、客が自分で耳へ手を伸ばせる距離に立つ。",
+    "cause": "服は施術を妨げず、作り手の美意識が店の製品と連動する。",
+    "coverage": [
+      "people"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "舞台衣装のまま接客すると袖や装飾が髪に触れる。動作の邪魔にならない肩と袖に色面を移す。"
+    }
+  },
+  {
+    "id": "d221",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "interaction",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "客の手が鏡を選ぶ",
+    "visible": "成人客の片手が鏡翼の丸い取っ手を軽く握り、もう一方で髪を耳に掛ける。美容師は一歩退く。過剰な笑顔や驚き顔を演じない。",
+    "cause": "施術後の姿を客が試し、選択を自分で行う。",
+    "coverage": [
+      "people"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "美容師が鏡を持ったまま完成を宣言すると客は評価を受ける側に留まる。鏡の操作を客へ渡す。"
+    }
+  },
+  {
+    "id": "d222",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "N07",
+      "N08",
+      "C07",
+      "M01",
+      "M07"
+    ],
+    "fromYear": 2070,
+    "name": "扇形の施術室",
+    "visible": "長方形の旧店舗に三脚の施術席を直線に置かず、浅い扇形にずらす。各鏡翼の開閉域は重ならず、背後の通路と受付からの視線を遮らない。鏡背面の柿色の面が断続的な店内の大きな造形になる。",
+    "cause": "複数角度の外見を試すサービスが店の平面を変える。",
+    "coverage": [
+      "architecture"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "壁面に固定鏡を一列に並べる方式では客は同じ方向を向く。翼の可動範囲と人の動線から扇形の配置を決める。"
+    }
+  },
+  {
+    "id": "d223",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "C04",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "見られる席と見られない席",
+    "visible": "入口側の低い青緑色の曲面隔壁は通行人から施術中の顔への視線を遮る。受付は見える。本人が希望した場合だけ店頭側の完成鏡へ移動できる。",
+    "cause": "外見の公開と施術サービスは別の選択。",
+    "coverage": [
+      "architecture"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全ガラスの美容室なら通行人に完成姿を宣伝できるが、客が見世物になる。顔の高さだけを遮り動線は開く。"
+    }
+  },
+  {
+    "id": "d224",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "W08",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "旧梁から独立した鏡の支持",
+    "visible": "鏡翼は床固定の細いアルミの柱で支え、回転軸と止め具が見える。旧天井の鉄梁とは別。上部に必要な配線と換気口。鏡の重量は床へ伝わる。",
+    "cause": "大型可動鏡の安全性と既存店舗の制約。",
+    "coverage": [
+      "architecture"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "天井から鏡を吊ると旧梁の補強が必要になる。床固定の支柱と停止位置で可動範囲を制御する。"
+    }
+  },
+  {
+    "id": "d225",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "close",
+      "wide"
+    ],
+    "refs": [
+      "N07",
+      "M07",
+      "C07"
+    ],
+    "fromYear": 2070,
+    "name": "柿色と青緑の異なる面",
+    "visible": "鏡背面は光沢のある柿色焼付塗装、薄い縁と取っ手は青緑。床側の黒いゴムと鏡表面の銀色が色面を区切る。店頭の食肉店の朱赤・青紫を流用しない。",
+    "cause": "表裏の転換と操作点を目で区別できる店固有の美意識。",
+    "coverage": [
+      "surfaces"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全体を同じ色にすれば翼の向きと操作点が読みにくい。背面と縁に異なる色を配し、鏡表面の光学機能を保つ。"
+    }
+  },
+  {
+    "id": "d226",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "C04",
+      "C07",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "髪が集まらない床の継ぎ目",
+    "visible": "施術椅子周りの淡い灰色樹脂床は継ぎ目が少なく、椅子脚との境目に丸い黒ゴム。掃き集める髪は作業中の一席の足元だけ。",
+    "cause": "短い髪の清掃と可動部の安全。",
+    "coverage": [
+      "surfaces"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "装飾的なタイルの深い目地では髪が残る。平滑な床と丸い境界で清掃できる。"
+    }
+  },
+  {
+    "id": "d227",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W08",
+      "M03",
+      "M07"
+    ],
+    "fromYear": 2070,
+    "name": "鏡翼の回転軸",
+    "visible": "磨いたアルミの軸と薄い黒ゴムの停止部。指が入らないように縁を覆い、取っ手には手の当たる艶がある。鏡の背は傷を誇張しない。",
+    "cause": "操作される鏡の位置精度と安全。",
+    "coverage": [
+      "surfaces"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "ヒンジを隠して浮いた鏡にすると可動機構が読めず挟み込み対策もない。支持と止め具を物理的に見せる。"
+    }
+  },
+  {
+    "id": "d228",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "M06",
+      "M07"
+    ],
+    "fromYear": 2070,
+    "name": "色を試す二種類の白色光",
+    "visible": "鏡の縁に細い中性色の拡散灯、入口の高窓から曇天の自然光。演出用の青緑色の照明は使わず、髪の色は色素そのもの。鏡翼の向きに応じて光の反射が変わる。",
+    "cause": "仕事場や屋外でも成立する外見を確認する。",
+    "coverage": [
+      "light"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "色付き照明だけで髪色を見せると店外で再現できない。実際の色と異なる白色光の条件で比較する。"
+    },
+    "weather": [
+      "overcast"
+    ]
+  },
+  {
+    "id": "d229",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "M06",
+      "C04"
+    ],
+    "fromYear": 2070,
+    "name": "顔を照らす局所灯",
+    "visible": "客の顔に対して左右から弱い白色灯が当たり、片側だけを劇的に照らさない。床は窓光の影と椅子の影のみ。",
+    "cause": "髪型の選択が広告照明の錯覚に依存しない。",
+    "coverage": [
+      "light"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "顔の一方を強いスポットで照らすと造形比較が不公平になる。均一な局所灯を使う。"
+    }
+  },
+  {
+    "id": "d230",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "background",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C09",
+      "N04",
+      "W07",
+      "M07"
+    ],
+    "fromYear": 2070,
+    "name": "模倣された二面美容広告",
+    "visible": "窓の外の遠い店に柿色と青緑の平面広告。二面の髪型を並べた印刷で、実物の可動機構はない。隣には通常の白い理髪店の小さな回転灯。",
+    "cause": "文化が広がると安価な広告模倣と従来の店が競合する。",
+    "coverage": [
+      "background"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全店が独自機構を持つ世界は商業上の模倣と価格差を消す。平面広告と旧来店を遠景に残す。"
+    }
+  },
+  {
+    "id": "d231",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "background",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W08",
+      "C04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "次の客のための片付け",
+    "visible": "奥の空席では従業員が施術椅子の足元を掃き、鏡翼を中央位置へ戻す。予約待ちの椅子とは離れている。",
+    "cause": "美のサービスは次の利用者のための有償作業を含む。",
+    "coverage": [
+      "background"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全席を完成した演出空間として描くと業務時間の差がなくなる。使った席と準備中の席を区別する。"
+    }
+  },
+  {
+    "id": "d232",
+    "location": "station-south",
+    "zone": "counter-style-salon",
+    "system": "counter-style",
+    "layer": "background",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C06",
+      "C07",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "駅南の窓外",
+    "visible": "高窓の向こうに旧貨物線の柱列と曇天、通りを歩く冬服の成人。海や遠隔地の設備は見えない。",
+    "cause": "新しい美容産業も同じ街の地理と時間を共有する。",
+    "coverage": [
+      "background"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全面を異世界の街へ置き換えると既存の汐継市から切れる。旧柱列と別の店舗の断片を残す。"
+    }
   }
 ]
