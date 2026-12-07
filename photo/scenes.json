@@ -238,44 +238,68 @@
       },
       {
         "id": "club",
-        "x": 365,
-        "y": 330,
+        "x": 337,
+        "y": 349,
         "label": "共同利用室",
         "scene": "club"
       },
       {
         "id": "gallery",
-        "x": 635,
-        "y": 330,
+        "x": 663,
+        "y": 349,
         "label": "貸し展示販売室",
         "scene": "gallery"
       },
       {
         "id": "meat",
-        "x": 407,
-        "y": 437,
+        "x": 395,
+        "y": 407,
         "label": "豚のかえし",
         "scene": "meat"
       },
       {
         "id": "salon",
-        "x": 631,
-        "y": 437,
+        "x": 646,
+        "y": 407,
         "label": "裏晴れ",
         "scene": "salon"
       },
       {
         "id": "market-turn",
         "x": 301,
-        "y": 510,
+        "y": 542,
         "label": "市場へ"
       },
       {
         "id": "dining",
         "x": 215,
-        "y": 531,
+        "y": 542,
         "label": "公共食堂",
         "scene": "dining"
+      },
+      {
+        "id": "club-turn",
+        "x": 337,
+        "y": 375,
+        "label": "共同利用室前"
+      },
+      {
+        "id": "meat-turn",
+        "x": 395,
+        "y": 375,
+        "label": "食肉店前"
+      },
+      {
+        "id": "salon-turn",
+        "x": 646,
+        "y": 375,
+        "label": "理美容店前"
+      },
+      {
+        "id": "gallery-turn",
+        "x": 663,
+        "y": 375,
+        "label": "展示販売室前"
       }
     ],
     "edges": [
@@ -289,26 +313,42 @@
       ],
       [
         "junction",
+        "meat-turn"
+      ],
+      [
+        "meat-turn",
+        "club-turn"
+      ],
+      [
+        "club-turn",
         "west-junction"
       ],
       [
         "junction",
+        "salon-turn"
+      ],
+      [
+        "salon-turn",
+        "gallery-turn"
+      ],
+      [
+        "gallery-turn",
         "east-junction"
       ],
       [
-        "junction",
+        "club-turn",
         "club"
       ],
       [
-        "junction",
+        "gallery-turn",
         "gallery"
       ],
       [
-        "west-junction",
+        "meat-turn",
         "meat"
       ],
       [
-        "east-junction",
+        "salon-turn",
         "salon"
       ],
       [
@@ -329,25 +369,25 @@
       },
       "club": {
         "x": 337,
-        "y": 286,
+        "y": 306,
         "w": 128,
         "h": 86
       },
       "gallery": {
         "x": 663,
-        "y": 286,
+        "y": 306,
         "w": 128,
         "h": 86
       },
       "meat": {
         "x": 395,
-        "y": 467,
+        "y": 450,
         "w": 128,
         "h": 86
       },
       "salon": {
         "x": 646,
-        "y": 467,
+        "y": 450,
         "w": 128,
         "h": 86
       },
