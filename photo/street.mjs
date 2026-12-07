@@ -4,7 +4,7 @@ export function edgePoint(g,a,b,t){const p=g.nodes.find(n=>n.id===a),q=g.nodes.f
 export function nearestEdge(g,x,y){let best=null;for(const [a,b] of g.edges){const p=g.nodes.find(n=>n.id===a),q=g.nodes.find(n=>n.id===b),dx=q.x-p.x,dy=q.y-p.y,t=Math.max(0,Math.min(1,((x-p.x)*dx+(y-p.y)*dy)/(dx*dx+dy*dy||1))),d=Math.hypot(x-p.x-t*dx,y-p.y-t*dy);if(!best||d<best.distance)best={a,b,t,distance:d};}return best;}
 export function bearing(a,b){return Math.atan2(b.x-a.x,-(b.y-a.y));}
 export function neighbors(g,id){return g.edges.flatMap(([a,b])=>a===id?[b]:b===id?[a]:[]);}
-export function readFootprints(svg){return [...svg.querySelectorAll('[data-building]')].map((e,i)=>{const v=k=>Number(e.getAttribute(k));return {x:v('x'),y:v('y'),w:v('width'),d:v('height'),h:4+(i*7%12),kind:i%4};});}
+export function readFootprints(svg){return [...svg.querySelectorAll('[data-building]')].map((e,i)=>{const v=k=>Number(e.getAttribute(k));return {x:v('x'),y:v('y'),w:v('width'),d:v('height'),h:Number(e.getAttribute('data-height'))||4+(i*7%12),kind:({housing:0,commercial:2,industrial:1,civic:3,station:1,market:2}[e.getAttribute('data-kind')]??i%4)};});}
 export function attachStreet(canvas,g){
  const ctx=canvas.getContext('2d');let boxes=[],pos={x:501,y:375},yaw=0,pitch=0,active=false,drag=null;
  const palette=[['#c5c4b7','#a6aaa2','#d7d7cc'],['#b4c1c2','#879c9d','#d0dbd9'],['#c3b3a1','#a99887','#d8cbbc'],['#a6b1ac','#80938c','#c4cec4']];
