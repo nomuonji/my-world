@@ -1298,5 +1298,141 @@
       "role": "support",
       "rationale": "全床を濡れた石材にすると休憩区画も滑る。湿潤部と乾燥部を分ける。"
     }
+  },
+  {
+    "id": "d233",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "object",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W06",
+      "N06",
+      "M03",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "借り恥の用例をつなぐ索引扇",
+    "visible": "閲覧机の端に、深い群青の琺瑯台座と水平な金属軸で立つ片手大の扇形索引器。幅5cmほどの紙片を六枚の開閉式の薄い透明ホルダーに差し、手で一枚ずつ扇状に開ける。三枚に同じ短い語『借り恥』と異なる発行年、後の用例が見える。原本は机に平置き。台座は固定、指が回転軸に触れない。",
+    "cause": "言葉の意味を固定した定義から引き離し、過去の用例と現代の用例を同じ机上で比較する。",
+    "coverage": [
+      "subject"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "壁一面に言葉を掲示すると閲覧者の個人的な探究が公共の説教になる。机上の小さな扇なら一人でも二人でも選んだ用例を物理的に重ねられる。量産された棚全体ではなく地域資料用の少数器具に限る。"
+    }
+  },
+  {
+    "id": "d234",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "N06"
+    ],
+    "fromYear": 2070,
+    "name": "他人の恥を借りる語",
+    "visible": "二人の成人読者が、古い地域ミニコミ誌の小さな風刺挿絵（奇妙な衣装の人を見物する人々）と現在の用例を同じ扇形索引器で読む。一人は普通の灰色のコートに派手な手製の鳥の仮面を袋から半分出して笑う。もう一人はその場で紙片に一文を書き、仮面を指す。",
+    "cause": "架空の地域語『借り恥』は2030年代の一部の刊行物では他人の恥ずかしい行動に巻き込まれること、後年の一部の趣味会では自分から同じ舞台に立つことにも使われる。否定的用法も残る。",
+    "coverage": [
+      "people"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "作者の肖像や正しい定義を神聖視するのではなく、世代の違う用法が現在の行為を変える。仮面は実際に使うものとし、読者全員が参加したり賛同したりする必要はない。語義はこの世界の局所的創作で実在資料とはしない。"
+    }
+  },
+  {
+    "id": "d235",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "background",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W04",
+      "W07",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "隣席の異論",
+    "visible": "同じ机の端で別の成人が一般の本を読み、話の輪に入らない。扇の別片には異なる用例が一つ保留されたまま。受付への返却は小さな一枚のトレイ。",
+    "cause": "参加や意味の改変を望まない人にも同じ施設利用権がある。",
+    "coverage": [
+      "nearby"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "すべての利用者が語の共同制作をするように描けば新しい権威になる。通常の読書と未採用の異論を残す。"
+    }
+  },
+  {
+    "id": "d236",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "surface",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W01",
+      "W08",
+      "C03",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "小さな索引修理",
+    "visible": "透明ホルダーの一枚だけに黄ばんだ旧部品があり、隣の浅い引出しの新しいホルダーは無色。金属軸は左右の交換ねじで固定。",
+    "cause": "司書が紙片を入れ替える日常の維持作業と調達費がある。",
+    "coverage": [
+      "surfaces"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "紙片を永久固定する大型装置より、傷んだホルダーを個別交換する小型索引器が小予算の閲覧室に合う。"
+    }
+  },
+  {
+    "id": "d237",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "background",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W07",
+      "W08",
+      "C06",
+      "C07"
+    ],
+    "fromYear": 2070,
+    "name": "団地の普通の図書室",
+    "visible": "学校と共用していない既存の団地図書施設。普通の新刊棚と低い地域資料の索引卓だけが別造形。窓外には北台地の向かいの集合住宅の白い外壁、春の日差し。",
+    "cause": "一部の編集慣習が日常の公共施設に加わるが、全用途を支配しない。",
+    "coverage": [
+      "background"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "地域語のための豪華な専用施設では利用頻度と維持費が合わない。既存の貸出空間の一角だけを転用する。"
+    }
   }
 ]
