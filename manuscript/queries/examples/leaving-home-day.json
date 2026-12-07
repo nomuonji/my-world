@@ -1,0 +1,25 @@
+{
+  "id": "leaving-home-day",
+  "location": "north-housing",
+  "zone": "leaving-court",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "visitor",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "leaving-home-rite"
+  ],
+  "anchors": [],
+  "subject": "昼の日本の団地玄関。共同生活を終え別々の家へ引っ越す二人の成人の友人（40代の女性と50代の男性）が、一人ずつ選んだ異なる美しい晴れ着で堂々と立ち、それぞれ朱色と群青の陶器の鳥を胸の高さに持つ。二羽は独立した台座で立ち、尾の輪郭を寄せると円を成す。少し離れた友人が記念写真を撮る。脇には荷札を分けた段ボールと台車、通常の引越し作業員。何の式か見慣れないが、全員真面目で、普通の昼の暮らしが続く。婚礼・葬儀ではない。思想標語なし。",
+  "detailIds": [
+    "d461"
+  ]
+}

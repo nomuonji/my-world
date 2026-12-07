@@ -1,0 +1,290 @@
+[
+  {
+    "id": "d461",
+    "location": "north-housing",
+    "zone": "leaving-court",
+    "system": "leaving-home-rite",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "object",
+    "coverage": [
+      "subject"
+    ],
+    "name": "二羽の玄関飾り",
+    "visible": "手のひら二つ分の大きさの陶器の鳥二羽。朱色の鳥と群青の鳥、異なる方向に伸びる尾。並べると尾の輪郭が一つの円を成すが、単独でも台座に立つ。二人は一羽ずつ持つ。",
+    "cause": "共同生活の意味を終了後もそれぞれが所有し、新しい玄関へ持ち込める。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "M04",
+      "M05",
+      "C02",
+      "C07"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "一体の記念碑や破壊儀式ではどちらかが独占するか、共有した時間そのものを否定する。"
+    }
+  },
+  {
+    "id": "d462",
+    "location": "north-housing",
+    "zone": "leaving-court",
+    "system": "leaving-home-rite",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "interaction",
+    "coverage": [
+      "people"
+    ],
+    "name": "離家の晴れ着",
+    "visible": "40代と50代の成人の友人二人。片方は新しい藍色の詰襟に銀の波形の織り、もう片方は朱と白の大柄な着物風の上着と黒いワイドパンツ。揃いの制服や婚礼衣装ではない。",
+    "cause": "相手に合わせることより別々の暮らしの始まりを形にする。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "M04",
+      "M05",
+      "C02",
+      "C07"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "同色のペアルックや婚礼の白黒だと関係の継続を中心に見せる。"
+    }
+  },
+  {
+    "id": "d463",
+    "location": "north-housing",
+    "zone": "leaving-court",
+    "system": "leaving-home-rite",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "記念撮影の友人",
+    "visible": "普通の冬の服の友人が小さなカメラを構え、別の友人が二人の立ち位置を指で少し直す。二人は堂々としているが大げさに泣かない。",
+    "cause": "観客を集めるためでなく、選んだ人と自分たちの門出を記録する。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "M04",
+      "M05",
+      "C02",
+      "C07"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "式場の演出スタッフの大行列では費用と普通の引越しから離れる。"
+    }
+  },
+  {
+    "id": "d464",
+    "location": "north-housing",
+    "zone": "leaving-court",
+    "system": "leaving-home-rite",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "搬出の荷物",
+    "visible": "段ボール二組を青・赤の短い荷札で分け、折り畳んだ毛布、通常の運搬台車を壁側に置く。",
+    "cause": "家財は実際に分けて搬出する必要がある。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "M04",
+      "M05",
+      "C02",
+      "C07"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "記念品だけの舞台では離家という生活上の出来事が見えない。"
+    }
+  },
+  {
+    "id": "d465",
+    "location": "north-housing",
+    "zone": "leaving-court",
+    "system": "leaving-home-rite",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "architecture"
+    ],
+    "name": "団地玄関",
+    "visible": "既存のコンクリート団地の公開側玄関前、ひさし、普通の郵便受けと手すり。式は脇の広い部分、出入口は空ける。",
+    "cause": "晴れ舞台を住まいの日常から切り離さず、避難・搬出・通行を優先する。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "M04",
+      "M05",
+      "C02",
+      "C07"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "専用チャペルでは住居の終了と撮影が同じ日常にない。"
+    }
+  },
+  {
+    "id": "d466",
+    "location": "north-housing",
+    "zone": "leaving-court",
+    "system": "leaving-home-rite",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "object",
+    "coverage": [
+      "surfaces"
+    ],
+    "name": "陶器と衣装",
+    "visible": "陶器の鳥は光沢のある釉薬、尾の形の違い、独立した平底。晴れ着は精密に縫われた新品の布。背景の住宅は通常のコンクリートと塗装金属。",
+    "cause": "記念物と普段の建物は用途・予算が異なるため質感が異なる。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "M04",
+      "M05",
+      "C02",
+      "C07"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全景を古材や修理部品に統一すると生活の特別な支出が見えない。"
+    }
+  },
+  {
+    "id": "d467",
+    "location": "north-housing",
+    "zone": "leaving-court",
+    "system": "leaving-home-rite",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "light",
+    "coverage": [
+      "light"
+    ],
+    "name": "冬の日中",
+    "visible": "薄い雲の下の拡散光。玄関ひさしの影、陶器と刺繍には柔らかな反射。",
+    "cause": "普通の搬出時刻に手持ちカメラで撮れる光。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "M04",
+      "M05",
+      "C02",
+      "C07"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "夕焼けの舞台照明で感動を強制せず、昼の生活を保つ。"
+    }
+  },
+  {
+    "id": "d468",
+    "location": "north-housing",
+    "zone": "leaving-court",
+    "system": "leaving-home-rite",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "day"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "background"
+    ],
+    "name": "別の暮らし",
+    "visible": "背景に買い物袋を持つ住民、作業服の引越し担当者、手すりに続く通常の通路。誰も立ち止まる義務はない。",
+    "cause": "個別の関係の節目は他人の暮らしを占有しない。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "M04",
+      "M05",
+      "C02",
+      "C07"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員が祝福する祝祭にすると同意と無関心の余地がなくなる。"
+    }
+  }
+]
