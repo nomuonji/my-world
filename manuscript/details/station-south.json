@@ -1009,7 +1009,10 @@
     "accountability": {
       "role": "expression",
       "rationale": "総合順位だけを一枚貼る方式は異なる美意識を一つに畳む。複数の理由を別札として残し、売値とは別にする。"
-    }
+    },
+    "coverage": [
+      "subject"
+    ]
   },
   {
     "id": "d142",
@@ -1039,7 +1042,10 @@
     "accountability": {
       "role": "expression",
       "rationale": "評判を本体に永久印刷するより、期限と範囲のある帯にすれば広告契約が終わった後も作品は販売できる。無断使用の可能性は残る。"
-    }
+    },
+    "coverage": [
+      "nearby"
+    ]
   },
   {
     "id": "d143",
@@ -1068,7 +1074,11 @@
     "accountability": {
       "role": "expression",
       "rationale": "受賞品だけを売れる商品として描くと経済と評価が一対一になる。賞のない品の使い方を見て買う行為を同じ売場に置く。"
-    }
+    },
+    "coverage": [
+      "subject",
+      "people"
+    ]
   },
   {
     "id": "d144",
@@ -1098,7 +1108,10 @@
     "accountability": {
       "role": "expression",
       "rationale": "賞を純粋な名誉だけとして見せると出展者が払う費用が消える。会場費・手数料・広告の対価を別に記録し、売上と比較できる。"
-    }
+    },
+    "coverage": [
+      "nearby"
+    ]
   },
   {
     "id": "d145",
@@ -1127,7 +1140,10 @@
     "accountability": {
       "role": "expression",
       "rationale": "全棚の露出を完全に均等にすると商業上の空間価値が消える。棚の位置による価格差は残し、公共の通行経路は取引から外す。"
-    }
+    },
+    "coverage": [
+      "architecture"
+    ]
   },
   {
     "id": "d146",
@@ -1156,7 +1172,10 @@
     "accountability": {
       "role": "expression",
       "rationale": "褒め言葉だけを切り出して作者の全評価にすれば虚飾が生じる。元の文章へ戻れる冊子を置くことで、引用された意味と全文を区別する。"
-    }
+    },
+    "coverage": [
+      "nearby"
+    ]
   },
   {
     "id": "d147",
@@ -1248,5 +1267,740 @@
       "role": "expression",
       "rationale": "将来の文化用語を大きな看板で掲げれば歴史を遡って制度化してしまう。店内で取り違えを減らす私的な呼び名から始める。"
     }
+  },
+  {
+    "id": "d159",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "M01",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "倉庫の柱と貸し棚",
+    "visible": "柱の足元の旧ボルト穴と保護板。棚は柱に直接穿孔せず、独立した鋼管架構で横桟を移せる。",
+    "cause": "短期展示契約と既存建物の寿命を分ける。",
+    "coverage": [
+      "architecture"
+    ],
+    "keywords": [
+      "柱",
+      "棚"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "柱へ棚板を直付けすると出展替えで穴が増える。自立棚なら契約終了後も躯体を残せる。"
+    }
+  },
+  {
+    "id": "d160",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W07",
+      "C04",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "貸せない通路",
+    "visible": "入口側の有料区画は床の小さな金属目印内に収まり、奥への直線通路が残る。立看板は棚幅を超えない。",
+    "cause": "立地の価格差と通行権を分ける。",
+    "coverage": [
+      "architecture"
+    ],
+    "keywords": [
+      "通路",
+      "区画"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "入口を最高額出展者が占有すると奥の店が客を失う。広告の自由は区画内に限り、通路は貸出対象外にする。"
+    }
+  },
+  {
+    "id": "d161",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "M01",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "旧窓の下半分",
+    "visible": "旧倉庫の窓の下半分に透明な内窓、上の既設桟は残る。後付け庇は雨の吹込みを減らし、棚は開閉域を避ける。",
+    "cause": "採光・断熱と既存構造の保守。",
+    "coverage": [
+      "architecture"
+    ],
+    "keywords": [
+      "窓",
+      "庇"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "窓を商品棚で塞げば売場は増えるが換気・点検が難しい。内窓と自立棚で用途を保つ。"
+    }
+  },
+  {
+    "id": "d162",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "close",
+      "wide"
+    ],
+    "refs": [
+      "W07",
+      "C07",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "展示机の交換天板",
+    "visible": "木の集成材に陶器の底でできた弧状の細傷。天板の固定は裏のねじ、脚の接合は六角ボルト。",
+    "cause": "出展者の配置変更と家具の更新を分離する。",
+    "coverage": [
+      "surfaces"
+    ],
+    "keywords": [
+      "天板",
+      "傷"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "溶接一体の専用台は変更時に全体を交換する。摩耗する天板と長寿命の脚を別にする。"
+    }
+  },
+  {
+    "id": "d163",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C01",
+      "C07",
+      "M01",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "貨物床の二種類の摩耗",
+    "visible": "灰色コンクリートに旧荷役の浅い溝を平らに埋めた帯。現在の歩行線は靴で鈍く光り、棚の下は艶が少ない。",
+    "cause": "物流時代と現在の歩行の使用痕が違う。",
+    "coverage": [
+      "surfaces"
+    ],
+    "keywords": [
+      "床",
+      "摩耗"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全面に古びた加工をすると使い方の差が消える。荷役跡の補修と現在の摩耗を区別し、段差は残さない。"
+    }
+  },
+  {
+    "id": "d164",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W05",
+      "W06",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "陶器の底の製作痕",
+    "visible": "安価な小物の接地環は無釉。釉は縁で止まる。高額置物も焼成の制約は同じだが仕上げは精密。",
+    "cause": "評判とは独立した素材と焼成の条件。",
+    "coverage": [
+      "surfaces"
+    ],
+    "keywords": [
+      "陶器",
+      "釉"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "底まで均一な釉を描けば窯棚への接着や接地を説明できない。無釉の接地面と釉面を分ける。"
+    }
+  },
+  {
+    "id": "d165",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "people",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W03",
+      "W05",
+      "C04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "作者の袖と指",
+    "visible": "成人作者の綿袖は手首の少し上に折る。清潔な手で可動部を指すが品を掴まない。制作中の陶土の薄い痕は作業用エプロンにだけ残る。",
+    "cause": "制作経験が販売の身体動作に現れる。",
+    "coverage": [
+      "people"
+    ],
+    "keywords": [
+      "作者",
+      "袖"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "汚れた衣装で作家らしさを演出するより、袖の長さと操作を示す手で実際の仕事を伝える。"
+    }
+  },
+  {
+    "id": "d166",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "people",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "C05",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "新品派の服の客",
+    "visible": "奥の成人客は継ぎ目の目立たない新品の濃色コート。別客は異素材で直した袖口。善悪を表情や衣装に割り振らない。",
+    "cause": "異なる美意識が同じ市場にいる。",
+    "coverage": [
+      "people"
+    ],
+    "keywords": [
+      "コート",
+      "服"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員を継ぎはぎの服にすると修繕が制服になる。新品の仕立てを好む客も同じ売場に残す。"
+    },
+    "seasons": [
+      "early-winter"
+    ]
+  },
+  {
+    "id": "d167",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "people",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W03",
+      "W04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "迷う手の位置",
+    "visible": "観測者の掌が小物の重心を受け、別の指が可動部を試す。作者の手は品から数センチ離れて操作位置だけ示す。",
+    "cause": "触れて理解する参加と購入を迫る接客を分ける。",
+    "coverage": [
+      "people"
+    ],
+    "keywords": [
+      "掌",
+      "指"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "作者が客の手を握って操作すると客の判断を奪う。手の距離を残し、自分で試せるようにする。"
+    }
+  },
+  {
+    "id": "d168",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "people",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W05",
+      "W07",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "買わない比較客",
+    "visible": "奥の客が値札の高さへ首を傾ける。財布は閉じたまま、店員は別の接客を続ける。",
+    "cause": "来場と購入は一致しない。",
+    "coverage": [
+      "people"
+    ],
+    "keywords": [
+      "財布",
+      "比較"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員が商品を持ち笑う売場は購買の不確実性を消す。見て帰れる人を背景に置く。"
+    }
+  },
+  {
+    "id": "d169",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "close",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "M06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "陶器の釉を読む展示灯",
+    "visible": "棚上の短い白色直線灯が釉に狭い反射帯を作る。値札も同じ光で読め、評価札の有無で照明を変えない。",
+    "cause": "色を比較できる展示条件。",
+    "coverage": [
+      "light"
+    ],
+    "keywords": [
+      "釉",
+      "展示灯"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "強い暖色スポットは釉色を変え、高額品を豪華に見せる。同じ色の局所灯で比較条件を整える。"
+    }
+  },
+  {
+    "id": "d170",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "M06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "曇天の窓と棚の影",
+    "visible": "曇った昼、広い旧窓から拡散光が床に広がる。棚灯の下だけ小さく明るく、柱の反対側に穏やかな影。直射光なし。",
+    "cause": "自然光と局所灯の位置で陰影を決める。",
+    "coverage": [
+      "light"
+    ],
+    "keywords": [
+      "曇天",
+      "影"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "金色の映画照明は曇天と窓の方向を無視する。窓と棚灯の光量差に従う。"
+    },
+    "weather": [
+      "overcast"
+    ]
+  },
+  {
+    "id": "d171",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W05",
+      "W06",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "無賞の小物の機構",
+    "visible": "掌ほどの無釉陶製の丸い鳥。背の薄い木の回転羽根を指で回すと胴の横穴から異なる模様が順に出る。軸は陶器に干渉しない。",
+    "cause": "使い方が評判とは別の購入理由になる。",
+    "coverage": [
+      "subject"
+    ],
+    "keywords": [
+      "無賞",
+      "小物"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "ただ可愛い置物では作者の説明に必然性がない。回転機構で触る楽しさを生む。この店の創作仮説。"
+    }
+  },
+  {
+    "id": "d172",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "W07",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "独立した作者カード",
+    "visible": "名刺大の厚紙に作品名・許諾された作者名・年。価格札や広告帯とは別の木の溝に立つ。",
+    "cause": "作者表示と広告契約を独立させる。",
+    "coverage": [
+      "nearby"
+    ],
+    "keywords": [
+      "作者",
+      "カード"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "作者名・値段・賞を一枚の販促札にすると作者表示まで広告契約に従属する。カードを分ける。"
+    }
+  },
+  {
+    "id": "d173",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W08",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "梱包を待つ薄紙",
+    "visible": "机下に折り目付き緩衝紙と寸法別の仕切り箱。品の大きさに合わせて取り出し、床に紙を散らさない。",
+    "cause": "破損防止と小口販売の費用。",
+    "coverage": [
+      "nearby"
+    ],
+    "keywords": [
+      "梱包",
+      "薄紙"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全商品に専用箱を作ると少量出展の原価が上がる。汎用の緩衝紙と仕切りを用意する。"
+    }
+  },
+  {
+    "id": "d174",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W07",
+      "W08",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "借り棚の利用票",
+    "visible": "棚側面に幅、利用期間、引渡し時刻だけの小札。棚価格は場所で異なり作者の人格評価は記さない。",
+    "cause": "立地の価格と作品評価が別取引になる。",
+    "coverage": [
+      "nearby"
+    ],
+    "keywords": [
+      "貸出",
+      "棚"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "賞順位を棚位置と自動連動させれば評者が商業アクセスを支配する。貸出条件と賞札を分ける。"
+    }
+  },
+  {
+    "id": "d175",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W05",
+      "W07",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "奥の売れ残り棚",
+    "visible": "同じ陶製の短い動物が数点残り、売れた品の空白が一つ。隣は冊子の棚。会計帳は通路から読めない。",
+    "cause": "販売の偏りと小規模生産の現実。",
+    "coverage": [
+      "background"
+    ],
+    "keywords": [
+      "在庫",
+      "売れ残り"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "背景を豪華な成功作品で埋めると在庫の負担が消える。空きと売れ残りを同じ棚に残す。"
+    }
+  },
+  {
+    "id": "d176",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W07",
+      "N04",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "広告帯の回収箱",
+    "visible": "奥の作業側に契約終了で外した紙帯の回収箱。商品箱は別に重ね、次の広告紙は乾いた棚。",
+    "cause": "評価を売る契約にも期限と廃棄がある。",
+    "coverage": [
+      "background"
+    ],
+    "keywords": [
+      "帯",
+      "回収"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "賞帯を本体に永久固定すれば期限が消える。帯を外し箱を再使用する。"
+    }
+  },
+  {
+    "id": "d177",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C06",
+      "C07",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "外の連絡橋の一片",
+    "visible": "北向きの窓越しに駅連絡橋の高架の一部。海や遠方の工場内部は見えない。窓際棚は採光を遮らない高さ。",
+    "cause": "旧貨物線商業地の地理が遠景を決める。",
+    "coverage": [
+      "background"
+    ],
+    "keywords": [
+      "連絡橋",
+      "高架"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "海や山を同時に背景へ置けば位置が崩れる。北側窓の視線に通る構造だけにする。"
+    }
+  },
+  {
+    "id": "d178",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "interaction",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W07",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "棚を返す出展者",
+    "visible": "奥の成人が空の軽量棚を台車へ移し、次の利用者の場所を空ける。客の通路とは交差しない。",
+    "cause": "展示が短期契約で入れ替わる。",
+    "coverage": [
+      "background"
+    ],
+    "keywords": [
+      "台車",
+      "入替"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "常設の完成展示だけでは場所を借りる時間が見えない。搬出と空き区画を背景に残す。"
+    }
+  },
+  {
+    "id": "d183",
+    "location": "station-south",
+    "zone": "club-room",
+    "system": "role-exchange",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W03",
+      "W04",
+      "C07",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "作業机の用途差",
+    "visible": "片側に切傷のある交換板、反対に飲み物用の平滑面。役札は切断作業から離した乾いた面。",
+    "cause": "共同制作と見学の用途を分ける。",
+    "coverage": [
+      "surfaces"
+    ],
+    "keywords": [
+      "机",
+      "傷"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "工具と飲み物を同じ面に置けば札や道具を汚す。用途で面を分け摩耗部だけ替える。"
+    }
+  },
+  {
+    "id": "d184",
+    "location": "station-south",
+    "zone": "club-room",
+    "system": "role-exchange",
+    "layer": "people",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W03",
+      "W04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "途中から来た人の服",
+    "visible": "初冬の来訪者はコートのまま見学椅子へ。常連は袖を上げるが見学者に役や衣装を求めない。",
+    "cause": "参加の深さが身体の準備に出る。",
+    "coverage": [
+      "people"
+    ],
+    "keywords": [
+      "コート",
+      "袖"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員が会の衣装なら見学者も参加済みになる。外出着と作業姿勢の違いを残す。"
+    },
+    "seasons": [
+      "early-winter"
+    ]
+  },
+  {
+    "id": "d185",
+    "location": "station-south",
+    "zone": "club-room",
+    "system": "role-exchange",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "M06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "昼の共同利用室",
+    "visible": "窓光と必要な作業灯。机は手元が見えるが見学席を舞台灯で照らさない。",
+    "cause": "作業と見学の違う光条件。",
+    "coverage": [
+      "light"
+    ],
+    "keywords": [
+      "昼",
+      "光"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全員を演出灯で照らすと見学者も演者になる。昼の窓光と作業灯を分ける。"
+    },
+    "phases": [
+      "day",
+      "late-afternoon"
+    ]
   }
 ]

@@ -1202,5 +1202,101 @@
       "role": "support",
       "rationale": "無償奉仕として外部講師を毎回招く設定では持続性が失われる。回数と謝金を予算上の別項目にする。"
     }
+  },
+  {
+    "id": "d186",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "W08",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "資料机の縁",
+    "visible": "紙を引っ掛けない丸い木縁。筆記場所に交換薄板、保存箱は資料と接触する用途に合った紙材。",
+    "cause": "閲覧の摩耗と保管の劣化対策。",
+    "coverage": [
+      "surfaces"
+    ],
+    "keywords": [
+      "資料",
+      "木縁"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "古紙に合わせ古材で統一すると保存条件を損なう。接触面に適した材を選ぶ。"
+    }
+  },
+  {
+    "id": "d187",
+    "location": "north-housing",
+    "zone": "reading-room",
+    "system": "memory-library",
+    "layer": "background",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W06",
+      "W07",
+      "C04",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "一般の貸出棚",
+    "visible": "奥の成人は普通の貸出本を読み、地域語の寄稿机には来ない。司書の台車は返却棚へ向かう。",
+    "cause": "地域文化が全利用者の目的ではない。",
+    "coverage": [
+      "background"
+    ],
+    "keywords": [
+      "貸出",
+      "読書"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全読者が古い語を調べる図書館は用途を単一化する。普通の貸出を背景に残す。"
+    }
+  },
+  {
+    "id": "d188",
+    "location": "north-housing",
+    "zone": "bath-foyer",
+    "system": "bathing",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "close",
+      "wide"
+    ],
+    "refs": [
+      "C04",
+      "C07",
+      "M01",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "濡れた入口の切替え床",
+    "visible": "入口は滑りにくい小床材、休憩席の下は乾いた平滑材。境界は平らで水跡は入口だけ。",
+    "cause": "水と休息の異なる条件。",
+    "coverage": [
+      "surfaces"
+    ],
+    "keywords": [
+      "床",
+      "水跡"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全床を濡れた石材にすると休憩区画も滑る。湿潤部と乾燥部を分ける。"
+    }
   }
 ]

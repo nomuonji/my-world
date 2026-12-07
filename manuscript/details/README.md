@@ -5,3 +5,7 @@
 
 ## 説明責任
 全記録に `accountability: {role, rationale}` を必須化した。`role` は `expression`（文明の文化・制度が具体的に表出する細部）または `support`（実用・物理・歴史による成立条件）。`rationale` は実際に選択可能な別案と、それを選ばない機構・条件を短く記す。詳細は [制作規律](../AGENTS.md)。説明は `--trace` で読める。別案は誤描画を避けるため画像プロンプトに直接混ぜない。CIは欠落、空欄、役割不正、既存説明の丸写しを検出するが、因果の妥当性はエージェントの実物レビューで判断する。
+
+
+## 視覚領域
+任意の coverage は subject, nearby, people, architecture, surfaces, light, background の配列。未指定時は旧layerから保守的に推定。任意の seasons / weather / phases は観測可能な条件を列挙する。各細部は同じ区画、制度、年代、縮尺の制約と説明責任を維持する。別案はtraceに保存し画像へ混ぜない。
