@@ -529,5 +529,305 @@
       "role": "support",
       "rationale": "防護具のまま食事すると清潔側への移行が消える。中衣と休む姿勢で区別する。"
     }
+  },
+  {
+    "id": "d238",
+    "location": "east-recycling",
+    "zone": "discard-funeral",
+    "system": "discard-rites",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "W05",
+      "W08",
+      "C04",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "口葬台車",
+    "visible": "濃紫の光沢ある大きな口の輪郭、乳白の歯と金色の歯が交互に並ぶ水平な開口部をもつ低い手押し台車。口の中央には十数年使った白い炊飯器一台が固定ベルトで載る。口は動かない軽い造形殻であり、車輪と独立した平らな鋼製荷台が荷重を支える。",
+    "cause": "ごく安価な家電の最期に分不相応な豪華さを与えること自体が商品。",
+    "coverage": [
+      "subject"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "普通の無装飾台車に花を置くだけでは葬式の模倣に終わる。飲み込む巨大な口を移動する小道具とし、荷を支える工業用の台車とは構造を分離する。"
+    }
+  },
+  {
+    "id": "d239",
+    "location": "east-recycling",
+    "zone": "discard-funeral",
+    "system": "discard-rites",
+    "layer": "interaction",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "W05",
+      "W08",
+      "C04",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "家電を見送る客",
+    "visible": "買い替えを済ませた中年の夫婦の片方が古い炊飯器に最後の一礼をし、もう片方はこらえきれず笑う。別の成人が短い使い方の思い出を話している。誰も泣くことを強いられない。",
+    "cause": "物との関係の終わりを奇妙な公共の余興にして他人と共有する。",
+    "coverage": [
+      "subject"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員に厳粛な黙祷を求めれば教化になる。笑う人、真面目な人、素通りする人が同じ空間に残る。"
+    }
+  },
+  {
+    "id": "d240",
+    "location": "east-recycling",
+    "zone": "discard-funeral",
+    "system": "discard-rites",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "W05",
+      "W08",
+      "C04",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "色彩の可搬式花輪",
+    "visible": "花の代わりに新品同然の艶のある大きな赤いコンセント形・橙色のスイッチ形・白い湯気形の板を、小さな輪に差す。台車に着脱し、次回も使う。配線や通電はない。",
+    "cause": "廃家電のかつての働きを、使い捨ての供花でなく職人の反復利用する商品意匠にする。",
+    "coverage": [
+      "nearby"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "本物の廃電線を束ねると引っ掛かりと汚染が増える。丸めた再使用可能な軽い板で製品の形を戯画化する。"
+    }
+  },
+  {
+    "id": "d241",
+    "location": "east-recycling",
+    "zone": "discard-funeral",
+    "system": "discard-rites",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "W05",
+      "W08",
+      "C04",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "普通の回収容器",
+    "visible": "隣に白い交換角金具の青灰色の物流箱と通常の台秤、検品済みの小型家電。演出用の台車とは別。",
+    "cause": "回収業の処理基準と余興の販売を混同しない。",
+    "coverage": [
+      "nearby"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "すべての廃品を一つずつ儀礼台車に載せれば通常回収が遅れる。量を扱う標準容器と追加サービスの小道具を分ける。"
+    }
+  },
+  {
+    "id": "d242",
+    "location": "east-recycling",
+    "zone": "discard-funeral",
+    "system": "discard-rites",
+    "layer": "people",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "W05",
+      "W08",
+      "C04",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "葬列の二人",
+    "visible": "有償の運営者二人が黒い作業ズボンと、短いラズベリー色・乳白色の肩掛け衣装を作業着の上に着る。一人は押し手、もう一人は人と荷の安全を見ながら軽い拍子木を持つ。スタッフの手袋・安全靴は実用品。",
+    "cause": "実際に回収をする仕事に、馬鹿馬鹿しいほど華やかな役を演者として重ねる。",
+    "coverage": [
+      "people"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "長い裾の僧衣や車輪に絡む帯は避け、短い着脱衣装を既存作業着の上に着ける。"
+    }
+  },
+  {
+    "id": "d243",
+    "location": "east-recycling",
+    "zone": "discard-funeral",
+    "system": "discard-rites",
+    "layer": "people",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "W05",
+      "W08",
+      "C04",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "普通に捨てる人",
+    "visible": "隣の一般受付には何も演出せず壊れた扇風機を預ける成人。制服姿の回収担当者が普通に受付する。別の人は待たずに帰る。",
+    "cause": "奇妙な儀礼を選ぶ自由と選ばない自由を残す。",
+    "coverage": [
+      "people"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "すべての客を行列へ参加させると嫌な客に追加時間を課す。通常窓口を並行させる。"
+    }
+  },
+  {
+    "id": "d244",
+    "location": "east-recycling",
+    "zone": "discard-funeral",
+    "system": "discard-rites",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "W05",
+      "W08",
+      "C04",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "回収棟の公開側",
+    "visible": "既存の工業用鉄骨架構と波板外壁の前に幅のある屋根付き受渡し場。見送りの短い公開区画は車両の搬入動線と低い固定柵で分かれ、処理棟のシャッターは閉じている。",
+    "cause": "有料の見送りは回収工程そのものを公開する必要がない。",
+    "coverage": [
+      "architecture"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "稼働ラインの横で客を歩かせるより清潔側の屋根下だけを利用し、車両と人の動線を分ける。"
+    }
+  },
+  {
+    "id": "d245",
+    "location": "east-recycling",
+    "zone": "discard-funeral",
+    "system": "discard-rites",
+    "layer": "surface",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "W05",
+      "W08",
+      "C04",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "華美な殻と普通の床",
+    "visible": "鏡面の紫色塗装と丸い金色樹脂歯には手の触れた曇りと補修した一箇所。床は排水溝と摩耗した黄色い区画線のある灰色コンクリート。",
+    "cause": "豪華さのための費用は小道具に集中し、受渡し場は既存の保守可能な素材を使う。",
+    "coverage": [
+      "surfaces"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "工場全体を金色に改装するより再利用できる交換殻に投資し、通常の床と排水を残す。"
+    }
+  },
+  {
+    "id": "d246",
+    "location": "east-recycling",
+    "zone": "discard-funeral",
+    "system": "discard-rites",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "W05",
+      "W08",
+      "C04",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "工場の昼と艶",
+    "visible": "初冬の曇った昼の光が屋根の側面から入り、金色の歯の光沢に周囲が映る。受付の実用白色灯。派手な色は塗料と衣装自体の色で、発光していない。",
+    "cause": "奇妙な風俗を演出照明なしに普通の昼の産業施設として成立させる。",
+    "coverage": [
+      "light"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "暗い劇場で色照明を当てれば回収の日常が消える。曇天の拡散光と既設灯だけにする。"
+    }
+  },
+  {
+    "id": "d247",
+    "location": "east-recycling",
+    "zone": "discard-funeral",
+    "system": "discard-rites",
+    "layer": "background",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W04",
+      "W05",
+      "W08",
+      "C04",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "処理施設の境界",
+    "visible": "遠景に工業棟の普通の排気ダクトと配送用の閉じた扉。柵の向こうで規格箱を積み替える担当者が一人。汚染物の内部や処理工程を見せない。",
+    "cause": "有料余興を支える実際の回収仕事が隣に存在する。",
+    "coverage": [
+      "background"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "背景まで祝祭に変えると廃棄の負担が消える。普通の工業設備と管理された作業側を対置する。"
+    }
   }
 ]

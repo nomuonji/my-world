@@ -1,0 +1,24 @@
+{
+  "id": "discard-funeral-customer",
+  "location": "east-recycling",
+  "zone": "discard-funeral",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "customer",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "discard-rites"
+  ],
+  "anchors": [
+    "F01"
+  ],
+  "subject": "東工業地区の回収受付で、壊れた炊飯器一台を巨大な紫と金の口形の台車で見送る『捨て葬』。回収担当者が着脱衣装を着て有償の余興を進める。真面目に礼をする客と笑う客、普通の受付を選ぶ客が同じ場にいる。商業街や駅の風景ではなく、広い工業施設の受渡し場。"
+}
