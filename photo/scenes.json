@@ -362,29 +362,9 @@
       "status": "採用構想景観・位置未確定",
       "unlocated": true,
       "links": [
-        "mixed-housing-corridor",
         "facing-windows",
         "window-workshop",
         "favorite-portrait"
-      ]
-    },
-    {
-      "id": "mixed-housing-corridor",
-      "title": "衣装屋のある廊下",
-      "region": "north-housing",
-      "place": "汐継市・雑居団地（位置未確定）",
-      "time": "未来の汐継市 · 夜",
-      "actor": "向かい側の通路からの観測",
-      "description": "衣装の仕立て屋とスナック、帰宅者、食事中の住民が共用廊下を挟んで同居する。先の構想景観を近い視点で展開した追加観測。建物内の連続性は未確定。",
-      "file": "mixed-housing-corridor.webp",
-      "query": null,
-      "source": null,
-      "status": "追加構想景観・位置未確定",
-      "unlocated": true,
-      "links": [
-        "mixed-housing-night",
-        "window-workshop",
-        "facing-windows"
       ]
     },
     {
