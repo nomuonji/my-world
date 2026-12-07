@@ -1,0 +1,28 @@
+{
+  "id": "night-shift-break",
+  "location": "east-recycling",
+  "zone": "breakroom",
+  "time": {
+    "year": 2070,
+    "phase": "night",
+    "season": "early-winter",
+    "weather": "rain"
+  },
+  "observer": {
+    "actor": "worker",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "night-work"
+  ],
+  "anchors": [],
+  "subject": "夜勤の朝残り、夜食を食べる人と一人で休む人。",
+  "detailIds": [
+    "d092",
+    "d094",
+    "d095",
+    "d097"
+  ]
+}

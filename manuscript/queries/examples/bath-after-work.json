@@ -1,0 +1,28 @@
+{
+  "id": "bath-after-work",
+  "location": "north-housing",
+  "zone": "bath-foyer",
+  "time": {
+    "year": 2070,
+    "phase": "night",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "customer",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "bathing"
+  ],
+  "anchors": [],
+  "subject": "着衣の入浴客の休息と、設備を維持する作業。",
+  "detailIds": [
+    "d085",
+    "d086",
+    "d088",
+    "d091"
+  ]
+}

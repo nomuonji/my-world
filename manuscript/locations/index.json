@@ -99,7 +99,8 @@
       "media",
       "publishing",
       "performance",
-      "personal-services"
+      "personal-services",
+      "role-exchange"
     ],
     "traits": "北に駅連絡橋、南に運河。旧架構の柱列と後から追加された庇。",
     "zones": {
@@ -213,6 +214,19 @@
           "late-afternoon"
         ],
         "detail": "商業地の理美容店。鏡と施術台、受付、作業者用収納。"
+      },
+      "club-room": {
+        "systems": [
+          "role-exchange"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "駅南の賃貸区画にある小さな趣味会の共同利用室。大道具置場と見学席、作業机。参加は催しごとの契約。『貸し役』は観客が本物の小さな役を任意で試せる一部の会の慣習であって市の一律制度ではない。有償の運営・安全業務は主催者が担う。"
       }
     }
   },
@@ -227,7 +241,9 @@
       "care",
       "education",
       "ritual",
-      "play"
+      "play",
+      "memory-library",
+      "bathing"
     ],
     "traits": "旧集合住宅と学校、徒歩でつながる生活施設。",
     "zones": {
@@ -303,6 +319,31 @@
           "late-afternoon"
         ],
         "detail": "共同墓地に接した記憶の作業所。"
+      },
+      "reading-room": {
+        "systems": [
+          "memory-library"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "北台地の既存図書施設にある地域資料の閲覧室。『返し名』はある言葉に後世の別の用例を付して元資料への参照を返す局所的な編集慣習。原本は書き換えず、同意のある地域刊行物と匿名化された寄稿のみを収蔵。貸出一般資料は別棚。"
+      },
+      "bath-foyer": {
+        "systems": [
+          "bathing"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "団地の生活施設に隣接した旧銭湯の改修された受付・休憩室。撮影は着衣の公共ロビーのみ。浴室・脱衣室内、鏡越しの私的領域は不可。"
       }
     }
   },
@@ -383,7 +424,8 @@
       "industry",
       "waste",
       "logistics",
-      "utilities"
+      "utilities",
+      "night-work"
     ],
     "traits": "工業施設、回収棟、運河南岸の設備。",
     "zones": {
@@ -435,6 +477,20 @@
           "night"
         ],
         "detail": "ポンプ・変電設備の柵外歩道。制御室内は見えない。"
+      },
+      "breakroom": {
+        "systems": [
+          "night-work"
+        ],
+        "access": "staff",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "東工業地区の部品工場の休憩室。作業区画からは着替えと手洗いを経て入る清潔側。窓から設備の外壁は見えるが、製造ライン内部は見えない。夜勤の担当者も日勤の担当者も利用する。"
       }
     }
   },

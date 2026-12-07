@@ -593,5 +593,211 @@
       "role": "expression",
       "rationale": "通路に面した全面鏡は通行者の視線を集客に利用する。施術の鏡を斜めにし、大型鏡の利用を選べる配置で本人の見せ方を守る。"
     }
+  },
+  {
+    "id": "d071",
+    "location": "station-south",
+    "zone": "club-room",
+    "system": "role-exchange",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W03",
+      "W04",
+      "N03",
+      "M05"
+    ],
+    "fromYear": 2070,
+    "name": "貸し役の札",
+    "visible": "半券ほどの厚紙を横に二つ折り。表の左には役名、右には所要時間と必要技能。裏に返却先。『拍子木』『背景の戸を閉める』など、本番に必要な小役だけを机上に並べる。見学券は別の無地札。",
+    "cause": "観客が当事者になる入口を用意するが、参加の有無を人格の評価にしない。",
+    "keywords": [
+      "貸し役",
+      "半券",
+      "拍子木"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "会員証のように人に付ける札なら内部と外部の身分を可視化するだけになる。役に対して札を用意して終われば戻すことで、参加の機会と帰属を分離できる。"
+    }
+  },
+  {
+    "id": "d072",
+    "location": "station-south",
+    "zone": "club-room",
+    "system": "role-exchange",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "断ったあとも座れる",
+    "visible": "主催者から役札を勧められた初参加の成人が手のひらを軽く横へ向けて断る。その手元の机には見学券と飲み物が残り、席は変わらない。別の成人が札を取る。",
+    "cause": "参加しないことを拒絶や降格に変えない。",
+    "keywords": [
+      "見学",
+      "断る",
+      "席"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "参加者専用席と外部見学席を上下に分けると、断ることが公然の降格になる。同じ席を使い続けられるようにすることで勧誘が命令になるのを防ぐ。"
+    }
+  },
+  {
+    "id": "d073",
+    "location": "station-south",
+    "zone": "club-room",
+    "system": "role-exchange",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W03",
+      "W04",
+      "C04",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "会の中と外の境界",
+    "visible": "床に固定しない木製の机が内側にまとまり、外周は靴や荷物を置ける細い棚と通路。見学者は椅子を作業机の方向にも入口側にも回せる。扉は開いたまま固定しない。",
+    "cause": "身体の向きと通路で、参加の濃度を選べる。",
+    "keywords": [
+      "椅子",
+      "入口",
+      "見学"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "円形に固定した椅子だけなら来訪者は全員の視線を受けて入る。机と椅子の独立、入口に近い空間が、観察から参加までの移行と退出を可能にする。"
+    }
+  },
+  {
+    "id": "d074",
+    "location": "station-south",
+    "zone": "club-room",
+    "system": "role-exchange",
+    "layer": "language",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "N06",
+      "W05"
+    ],
+    "fromYear": 2070,
+    "name": "内輪語の二つの面",
+    "visible": "古い活動の呼び名を記した紙札の下に、新参者が意味を知らず別の意味に使った短い例が挟まる。常連の旧用例も消さず、受付の説明札は普通の日本語。",
+    "cause": "仲間の語が更新される一方、語を知らない人を排除しない。",
+    "keywords": [
+      "内輪語",
+      "呼び名",
+      "新参"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "内輪語だけで受付を運用すると理解が所属試験になる。実用案内を共通語で残し、活動内の呼び名だけ複数用例を併存させる。"
+    }
+  },
+  {
+    "id": "d075",
+    "location": "station-south",
+    "zone": "club-room",
+    "system": "role-exchange",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W07",
+      "C04",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "会の売上の四つの受け皿",
+    "visible": "会場費、主催作業、材料費、次の試作に分けた小さな会計票と金属の釣銭箱。金額は催しごとに違う。参加者の徳や貢献順位の欄はない。",
+    "cause": "趣味を無償の献身だけで成立させず、費用を会の参加条件にする。",
+    "keywords": [
+      "会計",
+      "参加費",
+      "材料費"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "寄付箱だけでは運営者の準備時間が無償だと見なされやすい。費目を別にして催しの対価を示せば、楽しさと労働を同じ場で扱える。"
+    }
+  },
+  {
+    "id": "d076",
+    "location": "station-south",
+    "zone": "club-room",
+    "system": "role-exchange",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W03",
+      "W05",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "常連の縄張り",
+    "visible": "長く参加している成人が自分たちの道具を新参者の手から少し引き寄せる。主催者は共有用の別道具を机へ置くが、私物まで渡すよう命じない。会話はまだ和解していない。",
+    "cause": "連帯は他人の所有や親しさを強制的に平等にすることではない。",
+    "keywords": [
+      "常連",
+      "私物",
+      "共有"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員が快く私物を共有する場面では集団の閉鎖性が消える。貸出可能な共有品と個人所有品を分けることで新参者の参加条件だけを改善し、不一致を残す。"
+    }
+  },
+  {
+    "id": "d077",
+    "location": "station-south",
+    "zone": "club-room",
+    "system": "role-exchange",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "M06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "活動が終わった机の光",
+    "visible": "夜、参加者のいる作業机だけ直線型の白い灯り。使っていない半分の机は消灯し、出口の誘導灯と受付灯は残る。照明を一括で落とさない。",
+    "cause": "部屋の使用料と電気代、退出の安全が光の配置に現れる。",
+    "keywords": [
+      "夜",
+      "照明",
+      "机"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "雰囲気のため全室をスポットライトで照らすより、使用中の机と安全動線を別回路にした方が少人数でも開けられる。"
+    }
   }
 ]

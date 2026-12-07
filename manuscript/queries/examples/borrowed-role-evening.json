@@ -1,0 +1,28 @@
+{
+  "id": "borrowed-role-evening",
+  "location": "station-south",
+  "zone": "club-room",
+  "time": {
+    "year": 2070,
+    "phase": "late-afternoon",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "visitor",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "role-exchange"
+  ],
+  "anchors": [],
+  "subject": "貸し役の半券を勧められた新参者が見学を選ぶ。",
+  "detailIds": [
+    "d071",
+    "d072",
+    "d073",
+    "d076"
+  ]
+}
