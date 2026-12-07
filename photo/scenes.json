@@ -462,6 +462,25 @@
       ]
     },
     {
+      "id": "used-room-market",
+      "title": "中古居室市場",
+      "region": "station-south",
+      "place": "汐継市・居室流通施設（位置未確定）",
+      "time": "未来の汐継市 · 夜",
+      "actor": "市場の来訪者",
+      "description": "個人の美意識と生活の痕跡を残した居室を一単位として取引する市場。様々な内装と搬送設備が同居する構想景観。",
+      "file": "used-room-market.webp",
+      "query": null,
+      "source": null,
+      "status": "採用構想景観・位置未確定",
+      "unlocated": true,
+      "links": [
+        "truck-market",
+        "sumo-housing",
+        "facing-windows"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
