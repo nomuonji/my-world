@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "world": "shio-tsugi",
+  "edition": "v1",
+  "requiredCoverage": [
+    "territory",
+    "history",
+    "transport",
+    "energy",
+    "water",
+    "nature",
+    "food",
+    "commerce",
+    "industry",
+    "labor",
+    "housing",
+    "family",
+    "care",
+    "health",
+    "education",
+    "language",
+    "fashion",
+    "art",
+    "leisure",
+    "media",
+    "law",
+    "governance",
+    "conflict",
+    "ritual",
+    "religion",
+    "memory",
+    "waste",
+    "ecology",
+    "time",
+    "object",
+    "micro",
+    "architecture"
+  ],
+  "scenes": [
+    {
+      "group": "01-geography",
+      "id": "01-territory",
+      "title": "都市圏の全体",
+      "coverage": [
+        "territory",
+        "geography",
+        "transport"
+      ],
+      "refs": [
+        "C06",
+        "C01",
+        "M01"
+      ]
+    },
+    {
+      "group": "01-geography",
+      "id": "02-countryside",
+      "title": "都市を支える農村",
+      "coverage": [
+        "territory",
+        "nature",
+        "food"
+      ],
+      "refs": [
+        "C06",
+        "C04",
+        "N01",
+        "M01"
+      ]
+    },
+    {
+      "group": "02-history",
+      "id": "03-transition",
+      "title": "文明の変化の途中",
+      "coverage": [
+        "history",
+        "architecture",
+        "labor"
+      ],
+      "refs": [
+        "C01",
+        "C03",
+        "N02",
+        "M01"
+      ]
+    },
+    {
+      "group": "03-infrastructure",
+      "id": "04-station",
+      "title": "汐継駅・受渡し階",
+      "coverage": [
+        "transport",
+        "commerce",
+        "people"
+      ],
+      "refs": [
+        "C06",
+        "C02",
+        "N02",
+        "N05",
+        "M02"
+      ]
+    },
+    {
+      "group": "03-infrastructure",
+      "id": "05-water-and-power",
+      "title": "水・電力・保守の裏面",
+      "coverage": [
+        "energy",
+        "water",
+        "nature"
+      ],
+      "refs": [
+        "C04",
+        "C06",
+        "W01",
+        "M01"
+      ]
+    },
+    {
+      "group": "04-economy",
+      "id": "06-market",
+      "title": "食料市場と調理",
+      "coverage": [
+        "food",
+        "commerce",
+        "ethics"
+      ],
+      "refs": [
+        "N01",
+        "N04",
+        "N05",
+        "C04",
+        "M02"
+      ]
+    },
+    {
+      "group": "04-economy",
+      "id": "07-factory",
+      "title": "交換部品の生産工場",
+      "coverage": [
+        "industry",
+        "labor",
+        "technology"
+      ],
+      "refs": [
+        "C03",
+        "N02",
+        "C04",
+        "M03"
+      ]
+    },
+    {
+      "group": "04-economy",
+      "id": "08-repair",
+      "title": "手継ぎ工房",
+      "coverage": [
+        "craft",
+        "labor",
+        "aesthetics"
+      ],
+      "refs": [
+        "N02",
+        "N04",
+        "C03",
+        "M03"
+      ]
+    },
+    {
+      "group": "05-home",
+      "id": "09-household",
+      "title": "団地の一室",
+      "coverage": [
+        "housing",
+        "family",
+        "care"
+      ],
+      "refs": [
+        "C05",
+        "C07",
+        "N02",
+        "M03"
+      ]
+    },
+    {
+      "group": "05-home",
+      "id": "10-care",
+      "title": "ケアと病院",
+      "coverage": [
+        "health",
+        "care",
+        "institutions"
+      ],
+      "refs": [
+        "C02",
+        "C04",
+        "W02",
+        "W04",
+        "M04"
+      ]
+    },
+    {
+      "group": "06-culture",
+      "id": "11-school",
+      "title": "教育と技術の伝承",
+      "coverage": [
+        "education",
+        "language",
+        "generations"
+      ],
+      "refs": [
+        "N02",
+        "N03",
+        "N06",
+        "C05"
+      ]
+    },
+    {
+      "group": "06-culture",
+      "id": "12-fashion",
+      "title": "服飾と新旧の美意識",
+      "coverage": [
+        "fashion",
+        "identity",
+        "aesthetics"
+      ],
+      "refs": [
+        "W02",
+        "N02",
+        "N04",
+        "C05"
+      ]
+    },
+    {
+      "group": "06-culture",
+      "id": "13-play",
+      "title": "遊びの発明と参加",
+      "coverage": [
+        "leisure",
+        "art",
+        "satire"
+      ],
+      "refs": [
+        "N03",
+        "N06",
+        "W03",
+        "W05",
+        "M05"
+      ]
+    },
+    {
+      "group": "06-culture",
+      "id": "14-media",
+      "title": "広告と言語の生態",
+      "coverage": [
+        "media",
+        "language",
+        "commerce"
+      ],
+      "refs": [
+        "N01",
+        "N04",
+        "N06",
+        "C05"
+      ]
+    },
+    {
+      "group": "07-institutions",
+      "id": "15-government",
+      "title": "行政と社会的な対立",
+      "coverage": [
+        "law",
+        "governance",
+        "conflict"
+      ],
+      "refs": [
+        "C02",
+        "C04",
+        "W02",
+        "W04",
+        "N04"
+      ]
+    },
+    {
+      "group": "07-institutions",
+      "id": "16-ritual",
+      "title": "記憶と死者への関係",
+      "coverage": [
+        "ritual",
+        "memory",
+        "religion"
+      ],
+      "refs": [
+        "W06",
+        "N06",
+        "C05"
+      ]
+    },
+    {
+      "group": "08-limits",
+      "id": "17-waste",
+      "title": "回収と見えない負担",
+      "coverage": [
+        "waste",
+        "ecology",
+        "labor"
+      ],
+      "refs": [
+        "W01",
+        "W08",
+        "N01",
+        "N04",
+        "C04"
+      ]
+    },
+    {
+      "group": "08-limits",
+      "id": "18-night",
+      "title": "閉店後の街と孤独",
+      "coverage": [
+        "time",
+        "maintenance",
+        "everyday"
+      ],
+      "refs": [
+        "C06",
+        "C07",
+        "W05",
+        "W08",
+        "M06"
+      ]
+    },
+    {
+      "group": "09-details",
+      "id": "19-object",
+      "title": "一つの物の履歴",
+      "coverage": [
+        "object",
+        "micro",
+        "material"
+      ],
+      "refs": [
+        "N02",
+        "N05",
+        "C03",
+        "M03"
+      ]
+    },
+    {
+      "group": "09-details",
+      "id": "20-junction",
+      "title": "建物の接合部",
+      "coverage": [
+        "object",
+        "micro",
+        "architecture"
+      ],
+      "refs": [
+        "C01",
+        "C03",
+        "C07",
+        "M01"
+      ]
+    }
+  ]
+}
