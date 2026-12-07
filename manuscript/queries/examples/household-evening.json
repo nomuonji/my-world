@@ -1,0 +1,28 @@
+{
+  "id": "household-evening",
+  "location": "north-housing",
+  "zone": "shared-kitchen",
+  "time": {
+    "year": 2070,
+    "phase": "late-afternoon",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "resident",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "household-time"
+  ],
+  "anchors": [],
+  "subject": "帰宅した住人と家事の時間が合わない夕食前の居間。",
+  "detailIds": [
+    "d129",
+    "d130",
+    "d132",
+    "d133"
+  ]
+}

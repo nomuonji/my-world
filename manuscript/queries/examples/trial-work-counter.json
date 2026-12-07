@@ -1,0 +1,28 @@
+{
+  "id": "trial-work-counter",
+  "location": "station-south",
+  "zone": "job-counter",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "visitor",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "paid-entry"
+  ],
+  "anchors": [],
+  "subject": "試し手の求人見本、経験の少ない応募者、埋まった仕事枠。",
+  "detailIds": [
+    "d135",
+    "d136",
+    "d139",
+    "d140"
+  ]
+}

@@ -802,5 +802,360 @@
     "phases": [
       "night"
     ]
+  },
+  {
+    "id": "d135",
+    "location": "station-south",
+    "zone": "job-counter",
+    "system": "paid-entry",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W03",
+      "W07",
+      "C04"
+    ],
+    "fromYear": 2070,
+    "name": "試し手の求人見本",
+    "visible": "短時間仕事の求人票に、作業時間、支払額、安全上必要な技能、採用とは別の契約である旨。隣に検品する金具の実物見本。応募者の人格点はない。",
+    "cause": "経済参加の入口は見学だけでなく有償の実作業にもなる。",
+    "keywords": [
+      "試し手",
+      "求人",
+      "賃金"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "無給の体験を長く続けて採用を期待させると仕事と教育の境界が曖昧になる。短時間でも契約と支払いを明示し、採用は別判断にする。"
+    }
+  },
+  {
+    "id": "d136",
+    "location": "station-south",
+    "zone": "job-counter",
+    "system": "paid-entry",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "技能を見せる人",
+    "visible": "応募者が職務見本の金具を手に取り、適合する穴を指す。担当者は実物を見ながら安全説明をする。別の求人では経験を必須とし、応募が通らない人もいる。",
+    "cause": "見下される立場の人が実際の行為で評価を変える機会と、技能による制約が共存する。",
+    "keywords": [
+      "技能",
+      "応募",
+      "金具"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "経歴書の肩書だけを比較する窓口では未経験者が何をできるか伝わらない。実物見本を使うが、危険な作業を能力確認のために無条件でさせない。"
+    }
+  },
+  {
+    "id": "d137",
+    "location": "station-south",
+    "zone": "job-counter",
+    "system": "paid-entry",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W02",
+      "C04",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "見学と仕事の札",
+    "visible": "入口で見学者用の紙札と、契約済み作業者用の洗える樹脂札を別の箱に入れる。樹脂札は安全区域を識別するもので、色による人間の格付けではない。",
+    "cause": "見学、雇用、安全責任を物理的に分ける。",
+    "keywords": [
+      "見学",
+      "作業札",
+      "安全"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "同じ札で職場へ入る方式では誰が作業を行ってよいか曖昧になる。作業札は清掃可能な素材とし、指定された作業時間の後に返却する。"
+    }
+  },
+  {
+    "id": "d138",
+    "location": "station-south",
+    "zone": "job-counter",
+    "system": "paid-entry",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W07",
+      "W08",
+      "N05"
+    ],
+    "fromYear": 2070,
+    "name": "給与の受領控え",
+    "visible": "完了した短時間業務について実働時間と支払額、交通費等の条件を記した控え。求人票の予定時間とは別の欄。振込先などの個人情報は写さない。",
+    "cause": "労働を称賛する文化ではなく、実際の対価で成立させる。",
+    "keywords": [
+      "給与",
+      "控え",
+      "実働"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "感謝カードだけを渡せば実際の賃金と労働の関係が見えない。予定と実働を別に記して支払いを確認する。"
+    }
+  },
+  {
+    "id": "d139",
+    "location": "station-south",
+    "zone": "job-counter",
+    "system": "paid-entry",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W07",
+      "W08",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "空欄の次の仕事",
+    "visible": "今週の求人が埋まった一覧を見て帰る成人、次週分を問い合わせる別の成人。担当者は空きのない欄を無理に埋めない。後ろの棚には取り下げた求人票の封筒。",
+    "cause": "参加の仕組みがあっても仕事不足と生活不安は残る。",
+    "keywords": [
+      "求人",
+      "空欄",
+      "仕事不足"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員に仕事を割り当てる理想郷では求人需要の変動が消える。埋まった枠と空欄、取り下げを残し、帰る人を失敗の象徴にしない。"
+    }
+  },
+  {
+    "id": "d140",
+    "location": "station-south",
+    "zone": "job-counter",
+    "system": "paid-entry",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C04",
+      "C07",
+      "M01",
+      "W02"
+    ],
+    "fromYear": 2070,
+    "name": "求人窓口の余白",
+    "visible": "狭い仲介店の表側には誰でも見られる求人棚と立ち読み台、奥に個別契約の確認机。小さな商品見本を載せる低い机は入口から届くが、個人書類は見えない。",
+    "cause": "仕事の情報を公開しても、個人の困窮や契約を見世物にしない。",
+    "keywords": [
+      "求人棚",
+      "契約",
+      "窓口"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全ての相談を街路側のガラス机に置けば募集の活気は出るが個人情報が露出する。公開見本と契約机の距離を分ける。"
+    }
+  },
+  {
+    "id": "d141",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "W05",
+      "W07",
+      "N04"
+    ],
+    "fromYear": 2070,
+    "name": "賞の違う札",
+    "visible": "同じ小さな陶製の架空生物の置物に、造形の精密さを評価した札と、遊び方の奇妙さを評価した別の札。価格は別の値札。札の色と大きさは主催者ごとに異なる。",
+    "cause": "作品の評価は一つの正しさでも、一つの金額でもない。",
+    "keywords": [
+      "賞札",
+      "造形",
+      "値札"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "総合順位だけを一枚貼る方式は異なる美意識を一つに畳む。複数の理由を別札として残し、売値とは別にする。"
+    }
+  },
+  {
+    "id": "d142",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "W07",
+      "N04",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "賞借りの包装",
+    "visible": "商品箱の片側に評価者の短い評を印刷した着脱式の帯。作者の署名は箱とは別の作品カード。許諾の期間と範囲は販売者の控えにあり、客に詳細な契約を公開しない。",
+    "cause": "評価が商品価値になると、作品そのものとは別の権利と取引が生まれる。",
+    "keywords": [
+      "賞借り",
+      "帯",
+      "許諾"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "評判を本体に永久印刷するより、期限と範囲のある帯にすれば広告契約が終わった後も作品は販売できる。無断使用の可能性は残る。"
+    }
+  },
+  {
+    "id": "d143",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W02",
+      "W03",
+      "W05",
+      "W07"
+    ],
+    "fromYear": 2070,
+    "name": "賞のない品を買う",
+    "visible": "買い手が賞札のない奇妙な小物を手に取る。隣に複数の賞を付けた高額品。作者は選ばれた小物の仕掛けを説明するが、賞の有無で買い手を評価しない。",
+    "cause": "大衆的な選択と批評家の美意識は不一致であり得る。",
+    "keywords": [
+      "無賞",
+      "小物",
+      "買い手"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "受賞品だけを売れる商品として描くと経済と評価が一対一になる。賞のない品の使い方を見て買う行為を同じ売場に置く。"
+    }
+  },
+  {
+    "id": "d144",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W07",
+      "W08",
+      "N04"
+    ],
+    "fromYear": 2070,
+    "name": "賞の裏側の会計",
+    "visible": "出展者の机に会場費、販売手数料、広告帯の利用料を分けた精算票。売れなかった在庫と、売れた品を包む紙。スポンサーの賞と主催者の会計は別帳票。",
+    "cause": "評価の制度にも費用と利害があり、名声がその負担を隠すことがある。",
+    "keywords": [
+      "手数料",
+      "会計",
+      "スポンサー"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "賞を純粋な名誉だけとして見せると出展者が払う費用が消える。会場費・手数料・広告の対価を別に記録し、売上と比較できる。"
+    }
+  },
+  {
+    "id": "d145",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W02",
+      "W07",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "目立つ棚と遠い棚",
+    "visible": "借りられる展示棚は入口側と奥側で人通りが違い、価格表にも差がある。主催者が同じ作品を別の位置に移した跡。公共通路は高額出展者が占有しない。",
+    "cause": "同じ権利があっても広告予算と立地による評価の偏りは残る。",
+    "keywords": [
+      "展示棚",
+      "立地",
+      "広告"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全棚の露出を完全に均等にすると商業上の空間価値が消える。棚の位置による価格差は残し、公共の通行経路は取引から外す。"
+    }
+  },
+  {
+    "id": "d146",
+    "location": "station-south",
+    "zone": "prize-shop",
+    "system": "taste-market",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "W07",
+      "N04"
+    ],
+    "fromYear": 2070,
+    "name": "引用された評の切れ目",
+    "visible": "評者の文章の一節を載せた帯と、元の文章を収めた公開用の小冊子が同じ棚にある。帯の短文の後には省略を示す小さな記号。元の評は好意だけでなく欠点も含む。",
+    "cause": "商業化された意味が元の意味を変える過程を辿れる。",
+    "keywords": [
+      "引用",
+      "評",
+      "小冊子"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "褒め言葉だけを切り出して作者の全評価にすれば虚飾が生じる。元の文章へ戻れる冊子を置くことで、引用された意味と全文を区別する。"
+    }
   }
 ]

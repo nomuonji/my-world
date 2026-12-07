@@ -1,0 +1,28 @@
+{
+  "id": "estate-buyer",
+  "location": "north-housing",
+  "zone": "estate-office",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "customer",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "shared-estate"
+  ],
+  "anchors": [],
+  "subject": "価格の安い住戸の管理費と引受け幅を比較する。",
+  "detailIds": [
+    "d123",
+    "d124",
+    "d125",
+    "d128"
+  ]
+}
