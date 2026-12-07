@@ -387,6 +387,25 @@
       ]
     },
     {
+      "id": "hillside-cemetery",
+      "title": "墓地と公園のある坂道",
+      "region": "north-housing",
+      "place": "斜面住宅街（位置未確定）",
+      "time": "未来の日本 · 秋 · 午後",
+      "actor": "通学路の通行者",
+      "description": "段状の土地に墓地、児童公園、住宅、通学路が隣接する。墓参りと放課後の遊びが同じ日常にある構想景観。",
+      "file": "hillside-cemetery.webp",
+      "query": null,
+      "source": null,
+      "status": "採用構想景観・位置未確定",
+      "unlocated": true,
+      "links": [
+        "mixed-housing-night",
+        "facing-windows",
+        "shipyard-beach"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
