@@ -425,6 +425,25 @@
       ]
     },
     {
+      "id": "sumo-housing",
+      "title": "土俵住宅",
+      "region": "north-housing",
+      "place": "土俵を囲む住宅街（位置未確定）",
+      "time": "未来の日本 · 夕暮れ",
+      "actor": "住宅の食卓からの観測",
+      "description": "土俵の眺望を求める需要が集合住宅の形を変え、住民の食事と相撲興行が同じ中庭に面する。採用構想景観。",
+      "file": "sumo-housing.webp",
+      "query": null,
+      "source": null,
+      "status": "採用構想景観・位置未確定",
+      "unlocated": true,
+      "links": [
+        "mixed-housing-night",
+        "favorite-portrait",
+        "livestock-gallery"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
