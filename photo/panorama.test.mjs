@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {validPanorama,projectRay} from './panorama.mjs';
+test('only actual 2:1 images qualify; ordinary landscape images are rejected',()=>{assert.ok(validPanorama(1774,887));assert.ok(!validPanorama(1536,1024));assert.ok(!validPanorama(512,256));});
+test('virtual camera center rotates around full circumference and pitch reaches poles',()=>{assert.deepEqual(projectRay(0,0,0,0),{u:.5,v:.5});assert.ok(Math.abs(projectRay(0,0,Math.PI/2,0).u-.75)<1e-8);assert.ok(Math.abs(projectRay(0,0,Math.PI*2,0).u-.5)<1e-8);assert.equal(projectRay(0,0,0,Math.PI/2).v,0);assert.equal(projectRay(0,0,0,-Math.PI/2).v,1);});
