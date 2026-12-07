@@ -1,0 +1,27 @@
+{
+  "id": "market-customer-day",
+  "location": "canal-market",
+  "zone": "sales",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "autumn",
+    "weather": "clear"
+  },
+  "observer": {
+    "actor": "customer",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "food",
+    "commerce"
+  ],
+  "anchors": [
+    {
+      "id": "K01"
+    }
+  ],
+  "subject": "客が安売り商品と来歴を強調する商品を比べる。"
+}

@@ -51,3 +51,29 @@ node --test manuscript/build.test.mjs
 ## 分離境界
 
 既存の docs/WORLD_DESIGN.md、DETAIL_CATALOG.md、scenes/、viewer.js、Blender は3D版の正本と実装。ここから自動同期・上書きしない。公開レポには架空世界の創作記述のみ。画像生成サービスへの直接API接続、ベクトル原本、本人の私的資料、定期稼働は含まない。
+
+## 動的観測（固定アトラスとは別経路）
+任意の有効な組合せの場所・区画・観測者・年代・時間帯・天候・焦点・撮影縮尺を指定して、一枚用の完成プロンプトを動的生成する。固定20場面は基準観測として維持する。共通思想・地理・アンカーの見た目は引き続き world.md が正本であり、分解データはそのIDを参照して具体的な観測条件を追加する。原稿の二重コピーは作らない。
+
+```sh
+# 選択肢（場所・区画・主体・レンズ・時代など）
+node manuscript/build/compile-query.mjs --catalog
+# 例から実行。任意のJSONファイルまたはstdin（-）も可
+node manuscript/build/compile-query.mjs manuscript/queries/examples/station-worker-evening.json
+# 選択した根拠・可視/不可視システムの追跡つきJSON
+node manuscript/build/compile-query.mjs manuscript/queries/examples/factory-worker-night.json --trace
+node --test manuscript/build.test.mjs manuscript/tests/query-compile.test.mjs
+```
+
+stdoutのMarkdownを画像生成器へ渡す。出力先を指定するならシェルで任意の場所へリダイレクトする（静的アトラスの prompts/ は派生物検査対象なので混ぜない）。自由クエリは examples を複製して変更するか stdin にJSONを送る。未知の場所や制度は設定追加が必要で、勝手に確定しない。subject は局所的な出来事の創作指示、既存データを上書きする権限ではない。
+
+- locations/：場所、内部区画、アクセス、活動時間、観測可能な制度と物体
+- systems/：可視的な形、不可視の制約、対立、供給依存、原稿の因果ID
+- actors/：主体の関心・観測可能範囲（架空類型であり個人の予測ではない）
+- timelines/：年代、日内活動、季節・天候
+- objects/：world.md C08の物体参照、使用可能年代、B01の修理前・中・後。K01/J01/F01は型の例、B01は特定個体。別画像間の同時所在を保証する時空間台帳は未実装。
+- lenses/：縮尺・目の高さ・撮影の制約
+- queries/examples/：7つの観測例（異なる主体・時刻・制度）
+- build/compile-query.mjs：因果参照の選択・依存関係の展開・区画の検証・完成プロンプト出力
+
+現段階は有限の構造化世界と、任意の有効なクエリに対する決定的な原稿コンパイラ。LLMによる自然文のクエリ化はチャット側で行えるが、自然文の矛盾を自動理解する機能、物理シミュレーション、時間をまたぐ主体の状態遷移、実画像の同一性保証、画像API呼び出しは未実装。未指定の細部は生成器の創作補完であり、自動的に世界の確定設定へ戻さない。

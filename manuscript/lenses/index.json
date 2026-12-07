@@ -1,0 +1,69 @@
+{
+  "overview": {
+    "scales": [
+      "wide"
+    ],
+    "height": [
+      "elevated",
+      "adult-eye"
+    ],
+    "direction": "28mm相当、広域の配置。人物の手元や文字の精読は不可。"
+  },
+  "documentary": {
+    "scales": [
+      "wide",
+      "mid"
+    ],
+    "height": [
+      "adult-eye",
+      "child-eye",
+      "seated",
+      "elevated"
+    ],
+    "direction": "35mm相当、一つの連続空間、行為と物の関係。"
+  },
+  "labor-closeup": {
+    "scales": [
+      "close"
+    ],
+    "height": [
+      "adult-eye",
+      "seated",
+      "workbench"
+    ],
+    "direction": "50–85mm相当、手・工具・物の接触。遠景の制度は背景または不可視の因果。"
+  },
+  "domestic": {
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "height": [
+      "adult-eye",
+      "child-eye",
+      "seated"
+    ],
+    "direction": "35–50mm相当、住戸の自然な生活痕。私的領域を尊重。"
+  },
+  "institutional": {
+    "scales": [
+      "mid"
+    ],
+    "height": [
+      "adult-eye",
+      "seated"
+    ],
+    "direction": "35mm相当、窓口の距離と待合の配置。"
+  },
+  "object": {
+    "scales": [
+      "close"
+    ],
+    "height": [
+      "workbench",
+      "seated",
+      "adult-eye"
+    ],
+    "direction": "70mm相当、材料・使用痕・接合。背景を主題より優先しない。"
+  }
+}

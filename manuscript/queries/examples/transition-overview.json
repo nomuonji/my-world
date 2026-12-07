@@ -1,0 +1,22 @@
+{
+  "id": "transition-overview",
+  "location": "region",
+  "zone": "overlook",
+  "time": {
+    "year": 2045,
+    "phase": "day",
+    "season": "spring",
+    "weather": "clear"
+  },
+  "observer": {
+    "actor": "visitor",
+    "lens": "overview",
+    "scale": "wide",
+    "height": "elevated"
+  },
+  "focus": [
+    "transit"
+  ],
+  "anchors": [],
+  "subject": "旧貨物線が部分的に転用され始めた都市の地形を見渡す。"
+}

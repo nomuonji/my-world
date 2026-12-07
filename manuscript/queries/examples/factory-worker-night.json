@@ -1,0 +1,26 @@
+{
+  "id": "factory-worker-night",
+  "location": "east-recycling",
+  "zone": "factory",
+  "time": {
+    "year": 2070,
+    "phase": "night",
+    "season": "summer",
+    "weather": "rain"
+  },
+  "observer": {
+    "actor": "worker",
+    "lens": "labor-closeup",
+    "scale": "close",
+    "height": "workbench"
+  },
+  "focus": [
+    "industry"
+  ],
+  "anchors": [
+    {
+      "id": "F01"
+    }
+  ],
+  "subject": "交替勤務の検査台で角金具の寸法を確認する。"
+}

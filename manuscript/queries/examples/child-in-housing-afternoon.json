@@ -1,0 +1,26 @@
+{
+  "id": "child-in-housing-afternoon",
+  "location": "north-housing",
+  "zone": "apartment",
+  "time": {
+    "year": 2070,
+    "phase": "late-afternoon",
+    "season": "early-winter",
+    "weather": "clear"
+  },
+  "observer": {
+    "actor": "student",
+    "lens": "domestic",
+    "scale": "mid",
+    "height": "child-eye"
+  },
+  "focus": [
+    "housing"
+  ],
+  "anchors": [
+    {
+      "id": "K01"
+    }
+  ],
+  "subject": "帰宅後、机の高さから家族の食事準備と修理された家具を見る。"
+}
