@@ -220,6 +220,23 @@
       ]
     },
     {
+      "id": "borrowed-monument",
+      "title": "貸し銅像",
+      "region": "city-hall",
+      "place": "市役所前・公開広場",
+      "time": "2070年 · 初冬 · 昼",
+      "actor": "通行者",
+      "description": "何でもない生活の功績を過剰に称える貸し銅像。",
+      "file": "borrowed-monument.webp",
+      "query": "borrowed-monument-customer",
+      "source": "565e7d48162b73de2cbd14b4231a64dbcc6712a8",
+      "status": "観測試作・位置未確定",
+      "links": [
+        "station",
+        "club"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
