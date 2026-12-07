@@ -1,0 +1,81 @@
+[
+  {
+    "id": "d029",
+    "location": "canal-market",
+    "zone": "sales",
+    "system": "food",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N01",
+      "N04",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "供給の裏面を持つ売場",
+    "visible": "肉や野菜の食品トレーに生産・搬入・調理の区別を示す簡単な図案。別の安価な品は価格を前面に出す。流血は描かない。",
+    "cause": "来歴と価格は別の価値として競合する。"
+  },
+  {
+    "id": "d030",
+    "location": "canal-market",
+    "zone": "loading",
+    "system": "logistics",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "C04",
+      "N01",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "洗浄前後の容器",
+    "visible": "未洗浄の返却品と洗浄済み容器を異なる台車に分ける。水滴と摩耗の差があり、混載しない。",
+    "cause": "循環の美しさは衛生の手順に支えられる。"
+  },
+  {
+    "id": "d031",
+    "location": "canal-market",
+    "zone": "dining",
+    "system": "hospitality",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W05",
+      "W04",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "話す席と話さない席",
+    "visible": "長卓と壁向き一人席、荷物を置く浅い棚、給水口。席の差は料金や人格の階級を示さない。",
+    "cause": "交流を強制しない食堂の構造。"
+  },
+  {
+    "id": "d032",
+    "location": "canal-market",
+    "zone": "dining",
+    "system": "hospitality",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "N03",
+      "W05",
+      "C04"
+    ],
+    "fromYear": 2070,
+    "name": "片付けの小さな遊び",
+    "visible": "返却口に皿の大きさで違う音が鳴る単純な金属受け。成人客が試して笑う一方、厨房職員は普通に回収し、使わない返却口もある。",
+    "cause": "必要作業を楽しくするが仕事を客に押し付けない。"
+  }
+]

@@ -96,7 +96,10 @@
       "logistics",
       "fashion",
       "play",
-      "media"
+      "media",
+      "publishing",
+      "performance",
+      "personal-services"
     ],
     "traits": "北に駅連絡橋、南に運河。旧架構の柱列と後から追加された庇。",
     "zones": {
@@ -167,6 +170,49 @@
           "late-afternoon"
         ],
         "detail": "小広場、通行余地、遊具の実際の操作面。"
+      },
+      "press": {
+        "systems": [
+          "publishing",
+          "media",
+          "commerce"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "旧貨物倉庫の小規模印刷・編集店。道路側は本棚と試読机、奥は防音された製本機。"
+      },
+      "stage": {
+        "systems": [
+          "performance",
+          "play"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "既存倉庫の一室を借りた小劇場。客席と舞台袖、退場できる通路。観客席から裏の私室は見えない。"
+      },
+      "salon": {
+        "systems": [
+          "personal-services",
+          "commerce"
+        ],
+        "access": "staff-or-customer",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "商業地の理美容店。鏡と施術台、受付、作業者用収納。"
       }
     }
   },
@@ -269,7 +315,8 @@
     "systems": [
       "food",
       "commerce",
-      "logistics"
+      "logistics",
+      "hospitality"
     ],
     "traits": "東西運河、荷場と公共食堂が隣接。",
     "zones": {
@@ -305,6 +352,23 @@
           "late-afternoon"
         ],
         "detail": "衛生区画の外側の検品と荷捌き。"
+      },
+      "dining": {
+        "systems": [
+          "hospitality",
+          "food"
+        ],
+        "access": "public",
+        "anchors": [
+          "K01"
+        ],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon",
+          "night"
+        ],
+        "detail": "市場に隣接する食堂。道路側に個席、中央に任意の相席、厨房との衛生区画。夜は営業時間に応じて片付けもある。"
       }
     }
   },
@@ -424,7 +488,8 @@
       "W02"
     ],
     "systems": [
-      "governance"
+      "governance",
+      "civic-debate"
     ],
     "traits": "市内の公共施設。具体的な街区は未確定で窓外の位置を断定しない。",
     "zones": {
@@ -440,6 +505,19 @@
           "late-afternoon"
         ],
         "detail": "施設利用相談窓口と公開待合。"
+      },
+      "hearing": {
+        "systems": [
+          "civic-debate",
+          "governance"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "day",
+          "late-afternoon"
+        ],
+        "detail": "市の公開協議室。議題と複数案の図面、傍聴席、退出口。"
       }
     }
   }

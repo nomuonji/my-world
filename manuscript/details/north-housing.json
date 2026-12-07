@@ -1,0 +1,140 @@
+[
+  {
+    "id": "d022",
+    "location": "north-housing",
+    "zone": "apartment",
+    "system": "housing",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N02",
+      "C07",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "祖父母世代からの椅子",
+    "visible": "古い椅子の一脚だけに交換脚、脚裏の床保護材の厚さで高さを合わせる。別の椅子は安価な新品。",
+    "cause": "使い続ける美と新品の実用が共存する。"
+  },
+  {
+    "id": "d023",
+    "location": "north-housing",
+    "zone": "apartment",
+    "system": "housing",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W05",
+      "W06",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "食事と違う時間",
+    "visible": "一人が夕食を取り分け、別の住人はイヤホンを着けて別の作業。食卓に空いた席があるが全員集合を要求しない。",
+    "cause": "生活の肯定は常に家族団らんを意味しない。"
+  },
+  {
+    "id": "d024",
+    "location": "north-housing",
+    "zone": "courtyard",
+    "system": "play",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W05",
+      "N03",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "遊ばなくても座れる場所",
+    "visible": "棟間の遊具に隣接した、背を向けても座れる椅子。遊具の動線と車椅子の経路を分け、影は庇の位置に従う。",
+    "cause": "参加と離脱の自由を家具の向きで表す。"
+  },
+  {
+    "id": "d025",
+    "location": "north-housing",
+    "zone": "clinic",
+    "system": "care",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "C04",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "器具の調整",
+    "visible": "歩行補助具の高さを測る目盛と清拭できる交換グリップ。使用者が自分で選んだ色のグリップと標準品の見本。",
+    "cause": "身体的な必要と美意識を同一視しない。"
+  },
+  {
+    "id": "d026",
+    "location": "north-housing",
+    "zone": "school",
+    "system": "education",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "N03",
+      "N06",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "失敗に名前をつける",
+    "visible": "測定を誤った試作品に生徒が仮の愛称を記した紙を置く。隣の生徒は笑い、教師は誤差の原因を実物で示す。",
+    "cause": "失敗と楽しさから新しい語が生まれる。"
+  },
+  {
+    "id": "d027",
+    "location": "north-housing",
+    "zone": "school",
+    "system": "education",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N02",
+      "C03",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "教材の断面",
+    "visible": "安全に切断された古い留め具の教材断面、寸法を記したノート、別の新しい見本。授業用の品は販売品と区別する。",
+    "cause": "物の背後の構造を具体的に学ぶ。"
+  },
+  {
+    "id": "d028",
+    "location": "north-housing",
+    "zone": "memorial",
+    "system": "ritual",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "N06",
+      "C05"
+    ],
+    "fromYear": 2070,
+    "name": "記念品の無名の修理",
+    "visible": "亡くなった人が使った茶碗の補修相談。記憶の持ち主が持ち込んだ紙袋と、現物の破片が安全な受け皿に置かれる。",
+    "cause": "死者との関係は物を通して更新される。"
+  }
+]

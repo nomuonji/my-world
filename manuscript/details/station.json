@@ -1,0 +1,139 @@
+[
+  {
+    "id": "d001",
+    "location": "station",
+    "zone": "concourse",
+    "system": "repair",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N02",
+      "C03",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "交換部品の寸法見本",
+    "visible": "同じ幅のバックル二つを、薄いステンレス製の穴幅ゲージに差し込んで客が互換性を確かめる。先端だけ磨耗したゲージと、異なる仕上げの部品。",
+    "cause": "互換性が店員の権威ではなく実物で比較できる。"
+  },
+  {
+    "id": "d002",
+    "location": "station",
+    "zone": "concourse",
+    "system": "repair",
+    "layer": "interaction",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W02",
+      "N05",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "選択のための見積り",
+    "visible": "受付側に部品代・工賃・受取時刻の三欄だけの小さな見積票。客は高い純正品を手に戻し、安い異色の部品を机へ置く。",
+    "cause": "経済と美の判断は一致する必要がない。"
+  },
+  {
+    "id": "d003",
+    "location": "station",
+    "zone": "concourse",
+    "system": "repair",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C04",
+      "C07",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "立ち止まる人のための奥行き",
+    "visible": "柱間の一スパンだけ凹ませた修理受付。待つ客の靴先は床の凹部内、通勤者の流れはまっすぐ残る。収納は古い柱から独立して固定。",
+    "cause": "人の滞在が通過の権利を侵食しないようにする。"
+  },
+  {
+    "id": "d004",
+    "location": "station",
+    "zone": "concourse",
+    "system": "repair",
+    "layer": "language",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N06",
+      "W06",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "部品の通称",
+    "visible": "一つだけ黄土色の見本箱。留め具の形に由来する店員の短い通称『えら』と規格番号が小さな手書き札に並ぶ。正式番号を消さない。",
+    "cause": "物の使用から言葉が生まれる。文字は読めなくても見本の形が対応する。"
+  },
+  {
+    "id": "d005",
+    "location": "station",
+    "zone": "concourse",
+    "system": "commerce",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "N05",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "すぐ帰る人の購入",
+    "visible": "行列に並ばず、交換不能だが安価な透明傘を購入する通勤客。修理受付の客と目を合わせず改札へ向かう。",
+    "cause": "修理文化に参加しない選択も普通に残る。"
+  },
+  {
+    "id": "d006",
+    "location": "station",
+    "zone": "concourse",
+    "system": "logistics",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C04",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "搬送の折り返し",
+    "visible": "台車の回転径に合わせた角の丸い柵。擦れは台車の車輪が接触する低い高さに限られる。歩行者用の入口と重ならない。",
+    "cause": "物流の物理が建築の形を決める。"
+  },
+  {
+    "id": "d007",
+    "location": "station",
+    "zone": "platform",
+    "system": "transit",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C01",
+      "C07",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "交換された乗降案内",
+    "visible": "旧式柱に新しい取付金具を介した案内板。旧穴を塞いだ跡、現在の行先表示と点検用の独立した小扉。",
+    "cause": "公共物の歴史が構造を介して読める。"
+  }
+]
