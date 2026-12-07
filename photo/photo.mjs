@@ -1,4 +1,4 @@
-import {validateCatalog,chooseScene,adjacent,knownFile} from './catalog.mjs';
+import {validateCatalog,chooseScene,adjacent,knownFile,unpackStoredPhotos} from './catalog.mjs';
 const $=id=>document.getElementById(id);
 const catalog=validateCatalog(await fetch('./scenes.json').then(r=>{if(!r.ok)throw Error('catalog');return r.json()}));
 let current,version=0,objectURL=null;const local=new Map();
@@ -15,7 +15,7 @@ async function show(s){current=s;const ticket=++version;const img=$('scene-image
  const blob=await saved(s.file);if(ticket!==version)return;
  const candidates=[];if(blob){objectURL=URL.createObjectURL(blob);candidates.push({url:objectURL,local:true});}candidates.push({url:'./images/'+s.file,local:false});
  for(const c of candidates){const loaded=await new Promise(resolve=>{const probe=new Image();probe.onload=()=>resolve(true);probe.onerror=()=>resolve(false);probe.src=c.url;});if(ticket!==version)return;if(loaded){img.src=c.url;img.alt=s.title+' — '+s.description;img.hidden=false;$('empty').hidden=true;text('source-status',s.status+(c.local?' · 端末内画像':''));return;}}
- text('image-status','この観測の写真はまだ公開されていません。素材パックの '+s.file+' を読み込むと、この端末で探索できます。');
+ text('image-status','この観測の写真はまだ公開されていません。素材パック（ZIP）または '+s.file+' を読み込むと、この端末で探索できます。');
 }
 function toggleMap(open){$('drawer').hidden=!open;$('map').setAttribute('aria-expanded',String(open));if(open)$('close-map').focus();}
 function quiet(on){$('hud').classList.toggle('quiet',on);$('return').hidden=!on;if(on)toggleMap(false);}
@@ -26,7 +26,8 @@ $('quiet').onclick=()=>quiet(true);$('return').onclick=()=>quiet(false);
 $('fit').onclick=()=>{const v=$('stage').classList.toggle('cover');$('fit').setAttribute('aria-pressed',String(v));$('fit').textContent=v?'全体を表示':'画面全体';};
 $('info').onclick=info;$('close-info').onclick=()=>$('record').close();
 $('load').onclick=$('load-empty').onclick=()=>$('files').click();
-$('files').onchange=async e=>{let n=0,persistent=0;for(const f of e.target.files){const s=knownFile(catalog,f.name);if(!s||!f.type.startsWith('image/')||f.size>15*1024*1024)continue;const url=URL.createObjectURL(f);let ok=false;try{ok=await new Promise(resolve=>{const i=new Image();i.onload=()=>resolve(true);i.onerror=()=>resolve(false);i.src=url;});}finally{URL.revokeObjectURL(url);}if(!ok)continue;if(await remember(s.file,f))persistent++;n++;}e.target.value='';notify(n?n+'点を読み込みました。'+(n===persistent?'この端末に保存済み。':'一部は今回の表示のみ。'):'対応する画像名のファイルがありません。');show(current);};
+$('files').onchange=async e=>{let n=0,persistent=0;const incoming=[];try{for(const f of e.target.files){if(f.name.toLowerCase().endsWith('.zip')){for(const a of unpackStoredPhotos(catalog,await f.arrayBuffer()))incoming.push(new File([a.bytes],a.name,{type:'image/webp'}));}else incoming.push(f);}}catch(error){notify(error.message);e.target.value='';return;}
+ for(const f of incoming){const s=knownFile(catalog,f.name);if(!s||!f.type.startsWith('image/')||f.size>15*1024*1024)continue;const url=URL.createObjectURL(f);let ok=false;try{ok=await new Promise(resolve=>{const i=new Image();i.onload=()=>resolve(true);i.onerror=()=>resolve(false);i.src=url;});}finally{URL.revokeObjectURL(url);}if(!ok)continue;if(await remember(s.file,f))persistent++;n++;}e.target.value='';notify(n?n+'点を読み込みました。'+(n===persistent?'この端末に保存済み。':'一部は今回の表示のみ。'):'対応する画像名のファイルがありません。');show(current);};
 window.addEventListener('popstate',()=>nav(selection(),false));
 window.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||$('record').open||['INPUT','BUTTON','A'].includes(document.activeElement?.tagName)&&e.key===' ')return;if(e.key==='ArrowLeft'){e.preventDefault();nav(adjacent(catalog,current.id,-1).id);}if(e.key==='ArrowRight'){e.preventDefault();nav(adjacent(catalog,current.id,1).id);}if(e.key==='Escape'){quiet(false);toggleMap(false);}});
 nav(selection(),false);
