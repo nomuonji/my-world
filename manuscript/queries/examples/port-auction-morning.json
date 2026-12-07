@@ -1,0 +1,28 @@
+{
+  "id": "port-auction-morning",
+  "location": "coastal-port",
+  "zone": "auction",
+  "time": {
+    "year": 2070,
+    "phase": "morning",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "worker",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "coastal-fishery"
+  ],
+  "anchors": [],
+  "subject": "早朝、港の荷札と選別、都市向けの販促外套の違い。",
+  "detailIds": [
+    "d099",
+    "d101",
+    "d103",
+    "d104"
+  ]
+}

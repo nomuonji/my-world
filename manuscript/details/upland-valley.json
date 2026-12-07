@@ -1,0 +1,179 @@
+[
+  {
+    "id": "d105",
+    "location": "upland-valley",
+    "zone": "mill",
+    "system": "upland-forestry",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W08",
+      "N01",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "木口に残る時期",
+    "visible": "木材の端面近くに水性の小さな出荷刻印。伐出の時期と乾燥開始を別欄で示し、乾燥後の含水確認は別の札。木目や節は塗り隠さない。",
+    "cause": "生産した時と使える状態になった時は同じではない。",
+    "keywords": [
+      "木口",
+      "乾燥",
+      "刻印"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "木材を一律に『新しい』『古い』と印刷すると生育・乾燥の時間が単純化される。工程別の記録を残し、都市の購入者が納期を理解できるようにする。"
+    }
+  },
+  {
+    "id": "d106",
+    "location": "upland-valley",
+    "zone": "mill",
+    "system": "upland-forestry",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W08",
+      "C07",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "風を通す乾燥棚",
+    "visible": "屋根の深い庇と側面の開放部。板材の間には厚みを揃えた細い桟を同じ位置に挟み、上の荷重を縦に伝える。雨が吹き込む側に着脱式の覆い。",
+    "cause": "材の乾燥と反りの防止が棚の寸法・屋根・風の経路を決める。",
+    "keywords": [
+      "桟",
+      "木材",
+      "乾燥棚"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "板を隙間なく重ねる方が収納効率は良いが乾燥むらや変形が増える。桟を揃えて通風と支持を両立する。"
+    }
+  },
+  {
+    "id": "d107",
+    "location": "upland-valley",
+    "zone": "mill",
+    "system": "upland-forestry",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N02",
+      "C03",
+      "M03",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "節を使う断面",
+    "visible": "節のある短い材を非構造用途の箱へ分け、長く無節の材と別の見本にする。木目方向と切断面を示した小さな板。強度用途には別の検査が必要。",
+    "cause": "美観上の欠点が用途によって別の価値になるが、強度は好みで決めない。",
+    "keywords": [
+      "節",
+      "短材",
+      "断面"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "節のある材を一律に低品質として捨てると短材の用途を逃す。逆に節を美の象徴として構造材に無条件採用するのも危険。用途別に扱う。"
+    }
+  },
+  {
+    "id": "d108",
+    "location": "upland-valley",
+    "zone": "mill",
+    "system": "upland-forestry",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W01",
+      "W07",
+      "W08",
+      "N05"
+    ],
+    "fromYear": 2070,
+    "name": "待てない発注",
+    "visible": "担当者が乾燥棚のまだ出荷できない材を指し、都市の発注者は納期票を見て別の材の見本を選ぶ。手付金と残額の条件は相談中で確定しない。",
+    "cause": "都市の理想の長寿命材と生産者の資金回転には時間の衝突がある。",
+    "keywords": [
+      "納期",
+      "乾燥",
+      "発注"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "高価な材を称賛して即納させる場面では乾燥と在庫資金の時間が消える。まだ出荷できない棚を見せ、代替材と納期を比較する行為にする。"
+    }
+  },
+  {
+    "id": "d109",
+    "location": "upland-valley",
+    "zone": "mill",
+    "system": "upland-forestry",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "W08",
+      "C06",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "斜面の未伐出区画",
+    "visible": "製材所の開口から谷の林道と、伐出した区画、木を残した沢沿いが遠景で区別できる。作業車は舗装されていないが排水溝のある道を走る。",
+    "cause": "伐出量は斜面保全、水路、道路の維持と切り離せない。",
+    "keywords": [
+      "山",
+      "沢",
+      "林道"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "山全体を均一に緑か裸地として描くと林業の時間差と地形制約が消える。沢の周囲と斜面の作業範囲を分ける。"
+    }
+  },
+  {
+    "id": "d110",
+    "location": "upland-valley",
+    "zone": "mill",
+    "system": "upland-forestry",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W08",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "長さの異なる端材棚",
+    "visible": "切断後の端材を長さ別の三段棚へ立てて保管。最短材は燃料・材料試験の箱へ。棚に重量制限を示し、木屑を床に散らしっぱなしにしない。",
+    "cause": "余剰材の使用にも長さ、保管費、作業安全の限界がある。",
+    "keywords": [
+      "端材",
+      "棚",
+      "木屑"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全端材を美しい再利用品として積み上げると置場が埋まり安全も損なう。用途のある寸法だけ棚に分け、処理が必要な分は別経路にする。"
+    }
+  }
+]

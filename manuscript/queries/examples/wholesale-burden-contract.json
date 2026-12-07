@@ -1,0 +1,28 @@
+{
+  "id": "wholesale-burden-contract",
+  "location": "canal-market",
+  "zone": "wholesale",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "worker",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "burden-contract"
+  ],
+  "anchors": [],
+  "subject": "残り持ちの条件を比較する仕入れ担当者。",
+  "detailIds": [
+    "d111",
+    "d112",
+    "d114",
+    "d115"
+  ]
+}

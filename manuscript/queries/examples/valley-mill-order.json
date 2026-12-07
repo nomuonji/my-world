@@ -1,0 +1,28 @@
+{
+  "id": "valley-mill-order",
+  "location": "upland-valley",
+  "zone": "mill",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "worker",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "upland-forestry"
+  ],
+  "anchors": [],
+  "subject": "乾燥中の木材と、納期を待てない都市の発注。",
+  "detailIds": [
+    "d105",
+    "d106",
+    "d108",
+    "d109"
+  ]
+}

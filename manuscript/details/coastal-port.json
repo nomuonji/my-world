@@ -1,0 +1,181 @@
+[
+  {
+    "id": "d099",
+    "location": "coastal-port",
+    "zone": "auction",
+    "system": "coastal-fishery",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "N01",
+      "C04",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "水揚げと加工の異なる札",
+    "visible": "魚の冷蔵箱の短辺に、濡れても読める白い樹脂札。水揚げ日と漁港の識別、次の加工先の欄だけを持つ。魚の写真や善悪の色分けはなく、加工先未定の欄は空白。",
+    "cause": "商品の由来を生産の工程として伝え、未確定の工程を先取りしない。",
+    "keywords": [
+      "水揚げ",
+      "荷札",
+      "加工"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "産地の美しい写真だけを貼ると出荷後の加工が見えなくなる。短い工程欄を別に設け、現場で確定した情報のみを記す。"
+    }
+  },
+  {
+    "id": "d100",
+    "location": "coastal-port",
+    "zone": "auction",
+    "system": "coastal-fishery",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W08",
+      "C04",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "氷を載せる底",
+    "visible": "冷蔵箱の底の小さな突起が魚を融けた氷水から少し離す。箱を傾けて排水する取っ手と、角の摩耗。蓋の内側には洗浄後に乾かすための支持部。",
+    "cause": "温度と衛生を輸送中に保つため、底と蓋に別の機能がある。",
+    "keywords": [
+      "氷",
+      "冷蔵箱",
+      "排水"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "平底の装飾箱は作りやすいが融水が食品に滞留しやすい。支持部と排水を分け、洗浄時にも水が溜まらないようにする。"
+    }
+  },
+  {
+    "id": "d101",
+    "location": "coastal-port",
+    "zone": "auction",
+    "system": "coastal-fishery",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W01",
+      "W08",
+      "N05",
+      "M04"
+    ],
+    "fromYear": 2070,
+    "name": "売れる形の外側",
+    "visible": "大きさが揃わない魚を担当者が別の低温容器へ移し、加工用と小売用の買い手が異なる重量票を確認する。価値がつかない分は別の処理経路へ。",
+    "cause": "食べ物の価値は見た目と用途で変わり、すべてが商品になるわけではない。",
+    "keywords": [
+      "規格外",
+      "選別",
+      "魚"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "大きさだけで全量を捨てる取引と全量同価格の取引では用途差が消える。加工用の別経路を残し、冷蔵と処理費を含む現実の選別を行う。"
+    }
+  },
+  {
+    "id": "d102",
+    "location": "coastal-port",
+    "zone": "auction",
+    "system": "coastal-fishery",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "W01",
+      "C04",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "乾いた帳場と濡れた出荷床",
+    "visible": "屋根の柱間に低い水返しと排水溝。水揚げ側は洗える床、秤と紙の伝票を扱う机は一段乾いた区画。古い柱の下部だけ防食材を補修。",
+    "cause": "水・塩・衛生と帳票の用途が同じ建物の断面を分ける。",
+    "keywords": [
+      "帳場",
+      "塩",
+      "床"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "帳場を濡れた床に置くと紙や電気機器の管理が難しい。設備を遠隔の別棟にせず、水返しで作業を分け、必要な受渡しを短くする。"
+    }
+  },
+  {
+    "id": "d103",
+    "location": "coastal-port",
+    "zone": "auction",
+    "system": "coastal-fishery",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W07",
+      "N04",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "来歴を売る箱の外套",
+    "visible": "無地の冷蔵箱の外に、取り外せる鮮やかな紙の販促スリーブ。都市店の商標は外套にだけ印刷し、港の元の荷札は隠さない位置。別の無地箱も並ぶ。",
+    "cause": "生産地の来歴が都市の商業価値に転換されるが、販促と元記録は別物。",
+    "keywords": [
+      "来歴",
+      "販促",
+      "スリーブ"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "箱本体に一体化した高級商標を印刷すると他店へ回せず、生産地の情報もブランドが独占する。外套を着脱式にして輸送機能と広告を独立させる。"
+    }
+  },
+  {
+    "id": "d104",
+    "location": "coastal-port",
+    "zone": "auction",
+    "system": "coastal-fishery",
+    "layer": "light",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C07",
+      "M06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "name": "選別棟の朝の色",
+    "visible": "海側の開口から低い朝光、屋根の下では魚の色を確認する中性色の作業灯。水たまりは開口と灯具だけを反射し、沖の空は天候に従う。",
+    "cause": "魚の鮮度や傷を確認する作業と、港の時間が光の見え方を決める。",
+    "keywords": [
+      "朝",
+      "魚",
+      "光"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "海の青を強く演出する色灯は検品の色判断を妨げる。屋根で日射を抑え、手元だけ色を偏らせない灯りを用いる。"
+    },
+    "phases": [
+      "morning"
+    ]
+  }
+]

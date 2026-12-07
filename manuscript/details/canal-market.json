@@ -180,5 +180,183 @@
       "role": "expression",
       "rationale": "音を鳴らすためだけに皿を硬い金属へ落とす遊具は破損と職員負担を増やす。弾性材で衝撃を吸収しながら音の違いを残し、交換可能にする。"
     }
+  },
+  {
+    "id": "d111",
+    "location": "canal-market",
+    "zone": "wholesale",
+    "system": "burden-contract",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W02",
+      "N05",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "残り持ちの伝票",
+    "visible": "一枚の伝票に品代と『残り持ち』の欄。後者は販売先、仕入先、処理委託のいずれが未販売品の運送・処理費を負うかを記す。金額は取引ごとに異なる。",
+    "cause": "値段の背後に残る負担を契約の具体的な責任として扱う。",
+    "keywords": [
+      "残り持ち",
+      "伝票",
+      "処理費"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "『環境にやさしい』の一語では売れ残りの費用を誰が負うか決まらない。品代と残りの処理負担を別欄にして商談の対象にする。"
+    }
+  },
+  {
+    "id": "d112",
+    "location": "canal-market",
+    "zone": "wholesale",
+    "system": "burden-contract",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W01",
+      "W07",
+      "W08",
+      "N05"
+    ],
+    "fromYear": 2070,
+    "name": "安いが返品できない荷",
+    "visible": "仕入担当者が二つの伝票を並べ、品代が安いが返品輸送費を自店で負う条件と、高いが一部引取りの条件を比較する。片方の荷物に手を置くが商談中。",
+    "cause": "負担を見せても安い選択は残り、契約の実利が異なる。",
+    "keywords": [
+      "返品",
+      "安い",
+      "商談"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "一律に高い商品を正しい品として選ばせれば商いの対立が消える。費用の分担が異なる実際の選択肢を並べる。"
+    }
+  },
+  {
+    "id": "d113",
+    "location": "canal-market",
+    "zone": "wholesale",
+    "system": "burden-contract",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N01",
+      "N04",
+      "W07",
+      "M03"
+    ],
+    "fromYear": 2070,
+    "name": "販促外套の保管棚",
+    "visible": "港の冷蔵箱から外した販促スリーブを乾いた事務室側の平棚へ置く。元の荷札は箱側に残り、宣伝用紙は別の廃棄・回収対象。",
+    "cause": "商品の工程記録と販売者の物語が物理的に分離される。",
+    "keywords": [
+      "外套",
+      "荷札",
+      "販促"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "販促印刷と元荷札を一緒に廃棄すれば後から供給記録を照会しにくい。着脱した外套と原記録を別管理する。"
+    }
+  },
+  {
+    "id": "d114",
+    "location": "canal-market",
+    "zone": "wholesale",
+    "system": "burden-contract",
+    "layer": "architecture",
+    "scales": [
+      "mid",
+      "wide"
+    ],
+    "refs": [
+      "C04",
+      "W08",
+      "M01"
+    ],
+    "fromYear": 2070,
+    "name": "冷たい荷と乾いた商談",
+    "visible": "冷蔵荷捌き室と事務室は断熱扉と小さな確認窓で隔てる。窓の下に伝票の受渡し台。木材見本は非食品側の別棚。",
+    "cause": "衛生、保冷、複数業種の商談の用途が空間を分ける。",
+    "keywords": [
+      "断熱",
+      "商談",
+      "検品"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "広い倉庫に魚・木材・紙を混載した写真では衛生と温度管理が成り立たない。冷蔵室を独立させ、取引情報だけを窓口で共有する。"
+    }
+  },
+  {
+    "id": "d115",
+    "location": "canal-market",
+    "zone": "wholesale",
+    "system": "burden-contract",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "N04",
+      "N05",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "処理済みと予定の違い",
+    "visible": "処理委託先から戻る確認票に処理実施日と受付量を記す。一方、未実施の荷は予定欄のみ。伝票棚に二種類を分けるクリップ。",
+    "cause": "予定された負担と実際に負担された費用を同じ証拠にしない。",
+    "keywords": [
+      "処理",
+      "予定",
+      "確認票"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "販売時の予定を処理完了として広告すれば来歴偽装が成立する。実施票が戻るまでは予定と区別して保存する。"
+    }
+  },
+  {
+    "id": "d116",
+    "location": "canal-market",
+    "zone": "wholesale",
+    "system": "burden-contract",
+    "layer": "language",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "N06",
+      "N04",
+      "W07",
+      "M02"
+    ],
+    "fromYear": 2070,
+    "name": "残り持ちの売り文句",
+    "visible": "事務室の掲示見本に『残り持ち込み』という短い商品案内と、その適用範囲の小さい条件欄。別業者の『品代のみ』も並ぶ。文字は必要最小限。",
+    "cause": "新しい契約語が消費者向けの価値へ変わり、誤解も生む。",
+    "keywords": [
+      "残り持ち",
+      "広告",
+      "条件"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "契約語を巨大な徳の印にすれば負担の範囲が読めない。売り文句と適用条件を分け、安い別契約も残す。"
+    }
   }
 ]
