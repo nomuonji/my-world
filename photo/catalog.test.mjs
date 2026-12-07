@@ -32,3 +32,5 @@ test('approved livestock gallery has a real image without fictitious coordinates
 test('approved sumo housing has an image and no invented coordinates',()=>{const s=chooseScene(c,'sumo-housing');assert.equal(s.id,'sumo-housing');assert.equal(s.unlocated,true);assert.equal(sceneNode(validateSpatial(c),s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
 
 test('approved truck market has an image and no invented map position',()=>{const s=chooseScene(c,'truck-market');assert.equal(s.id,'truck-market');assert.equal(s.unlocated,true);assert.equal(sceneNode(validateSpatial(c),s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
+
+test('approved used room market has an image and no invented coordinates',()=>{const s=chooseScene(c,'used-room-market');assert.equal(s.id,'used-room-market');assert.equal(s.unlocated,true);assert.equal(sceneNode(validateSpatial(c),s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
