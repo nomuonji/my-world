@@ -1,0 +1,562 @@
+[
+  {
+    "id": "d401",
+    "location": "north-housing",
+    "zone": "facing-court",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "object",
+    "coverage": [
+      "subject"
+    ],
+    "name": "帆と月",
+    "visible": "固定窓のガラス内に深紅の斜めの布帆、大小の乳白円板、黒い奥板。",
+    "cause": "向かいから大きな輪郭を読ませ、居室を公開せず景色を作る。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全面液晶広告より電力・まぶしさ・費用を抑え、手作業で重なりを作れる。"
+    }
+  },
+  {
+    "id": "d402",
+    "location": "north-housing",
+    "zone": "facing-court",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "魚列",
+    "visible": "別窓の群青の背景に白い魚形三枚、斜めに並ぶ。",
+    "cause": "同じ窓寸法でも作り手ごとに趣味が異なる。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "管理者の統一装飾より住民個人の造形選択が見える。"
+    }
+  },
+  {
+    "id": "d403",
+    "location": "north-housing",
+    "zone": "facing-court",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "interaction",
+    "coverage": [
+      "people"
+    ],
+    "name": "帰宅者",
+    "visible": "買い物袋の成人二人が窓を指さす。自転車を押す別人は通過する。",
+    "cause": "見物は生活のついでで参加を強制しない。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員が拍手する催事ではなく、関心の有無が共存する。"
+    }
+  },
+  {
+    "id": "d404",
+    "location": "north-housing",
+    "zone": "facing-court",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "architecture"
+    ],
+    "name": "旧団地",
+    "visible": "五階建てコンクリート棟、普通の手すり・排水・窓。舞台は腰窓の内側。",
+    "cause": "既存建物の改修費と避難安全の制約。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "外壁全面の舞台増築より、既存の窓枠の範囲を使う。"
+    }
+  },
+  {
+    "id": "d405",
+    "location": "north-housing",
+    "zone": "facing-court",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "object",
+    "coverage": [
+      "surfaces"
+    ],
+    "name": "奥板",
+    "visible": "舞台の窓は暗いマットな奥板と内側の留め具。外に物が出ない。",
+    "cause": "室内への視線と落下を防ぐ。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "透明な居室を展示する形式では住人の私生活が見える。"
+    }
+  },
+  {
+    "id": "d406",
+    "location": "north-housing",
+    "zone": "facing-court",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "light",
+    "coverage": [
+      "light"
+    ],
+    "name": "薄暮",
+    "visible": "曇った青灰の空、舞台内の低出力白色灯、外壁には弱い反射。",
+    "cause": "対向棟に過剰な光を照射しない。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全面ネオンより消費電力と苦情を抑える。"
+    }
+  },
+  {
+    "id": "d407",
+    "location": "north-housing",
+    "zone": "facing-court",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "background"
+    ],
+    "name": "普通の窓",
+    "visible": "多数の白いカーテン、暗い窓、室内灯、洗濯物。",
+    "cause": "非参加の自由、予算や時間の差。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全戸が同時に飾る祭りでは任意の習慣に見えない。"
+    }
+  },
+  {
+    "id": "d408",
+    "location": "north-housing",
+    "zone": "facing-court",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "木の行列",
+    "visible": "低い窓に鼻の大きい木製動物と小さな仲間の列。",
+    "cause": "くだらなさを本気で造形する趣味。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "精密な小玩具を大量に置くと遠目に読めない。"
+    }
+  },
+  {
+    "id": "d409",
+    "location": "north-housing",
+    "zone": "window-bench",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "object",
+    "coverage": [
+      "subject"
+    ],
+    "name": "試験窓",
+    "visible": "腰高の独立アルミ枠、黒い奥板、布帆と乳白円板、裏に工具で外す留め具。",
+    "cause": "寸法・遮光・遠目の見え方を販売前に試す。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "室内装飾品の棚だけでは対向棟からの輪郭を確認できない。"
+    }
+  },
+  {
+    "id": "d410",
+    "location": "north-housing",
+    "zone": "window-bench",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "interaction",
+    "coverage": [
+      "people"
+    ],
+    "name": "離れて見る客",
+    "visible": "成人客が数メートル離れて目を細め、作り手が返答を待つ。",
+    "cause": "買う対象は自分の手元の快適さではなく外からの景色。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "素材の豪華さを手元だけで比較する接客とは異なる。"
+    }
+  },
+  {
+    "id": "d411",
+    "location": "north-housing",
+    "zone": "window-bench",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "寸法枠",
+    "visible": "幅・厚さの違う無塗装枠と薄板。",
+    "cause": "既存窓に合わせ原状回復を容易にする。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全戸に同じ大型特注窓を施工するより安価。"
+    }
+  },
+  {
+    "id": "d412",
+    "location": "north-housing",
+    "zone": "window-bench",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "architecture"
+    ],
+    "name": "集会室",
+    "visible": "普通の集会室の片隅に作業台と試験窓、通路を確保。",
+    "cause": "需要が限られるので専用店舗でなく時間貸しを使う。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "大型ショールームでは受注量に対して固定費が重い。"
+    }
+  },
+  {
+    "id": "d413",
+    "location": "north-housing",
+    "zone": "window-bench",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "object",
+    "coverage": [
+      "surfaces"
+    ],
+    "name": "布の接合",
+    "visible": "赤布の端を細棒で張り、円板はボルト、奥板は着脱式。",
+    "cause": "軽量・遮光・交換性を成立させる。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "接着一体成形では試作や修理が困難。"
+    }
+  },
+  {
+    "id": "d414",
+    "location": "north-housing",
+    "zone": "window-bench",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "light",
+    "coverage": [
+      "light"
+    ],
+    "name": "点灯試験",
+    "visible": "白い作業灯と低出力の試験窓灯。",
+    "cause": "薄暮の見え方を試し光量を制限する。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "劇場用投光器は近隣への光量を過大にする。"
+    }
+  },
+  {
+    "id": "d415",
+    "location": "north-housing",
+    "zone": "window-bench",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "architecture",
+    "coverage": [
+      "background"
+    ],
+    "name": "通常利用",
+    "visible": "背景に折り畳み机、別の集会室利用者。",
+    "cause": "限られた受注が施設を独占しない。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "全室専用工場では維持費と他利用を無視する。"
+    }
+  },
+  {
+    "id": "d416",
+    "location": "north-housing",
+    "zone": "window-bench",
+    "system": "window-gift",
+    "scales": [
+      "mid"
+    ],
+    "fromYear": 2070,
+    "phases": [
+      "late-afternoon"
+    ],
+    "layer": "object",
+    "coverage": [
+      "nearby"
+    ],
+    "name": "廉価な魚形",
+    "visible": "青白い紙板の魚形と単純な黒枠、未注文の品。",
+    "cause": "低価格の選択も残る。",
+    "refs": [
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W08",
+      "N09",
+      "C10",
+      "M08"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "高価な動力仕掛けだけでは趣味の参加が階級化する。"
+    }
+  }
+]
