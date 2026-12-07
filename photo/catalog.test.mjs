@@ -22,3 +22,5 @@ test('leaving-home observation has a published raster without invented coordinat
 test('adopted mixed housing view has actual asset and no fictitious map pins',()=>{const g=validateSpatial(c);for(const id of ['mixed-housing-night']){const s=chooseScene(c,id);assert.equal(s.id,id);assert.equal(s.unlocated,true);assert.equal(sceneNode(g,id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);}assert.equal(g.edges.length,39);});
 
 test('rejected corridor is absent from the public catalog and all links',()=>{assert.ok(!c.scenes.some(s=>s.id==='mixed-housing-corridor'||s.links.includes('mixed-housing-corridor')));assert.ok(!fs.existsSync(new URL('./images/mixed-housing-corridor.webp',import.meta.url)));});
+
+test('adopted shipyard beach has a real asset without invented coordinates',()=>{const s=chooseScene(c,'shipyard-beach');assert.equal(s.id,'shipyard-beach');assert.equal(s.unlocated,true);assert.equal(sceneNode(validateSpatial(c),s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
