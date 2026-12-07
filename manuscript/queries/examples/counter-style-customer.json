@@ -1,0 +1,28 @@
+{
+  "id": "counter-style-customer",
+  "location": "station-south",
+  "zone": "counter-style-salon",
+  "time": {
+    "year": 2070,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "customer",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "counter-style"
+  ],
+  "anchors": [],
+  "subject": "鏡の翼を自分で回し、髪を耳に掛けて別の美意識を試す成人客。扇状の施術席と造形者の仕事が一つの美容サービスとして成立する瞬間。",
+  "detailIds": [
+    "d212",
+    "d213",
+    "d214",
+    "d222"
+  ]
+}
