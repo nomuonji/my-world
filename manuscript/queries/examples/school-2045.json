@@ -1,0 +1,27 @@
+{
+  "id": "school-2045",
+  "location": "north-housing",
+  "zone": "school",
+  "time": {
+    "year": 2045,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "student",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "education"
+  ],
+  "anchors": [],
+  "subject": "2045年、既存の技術室で地域の教材を試す授業。",
+  "detailIds": [
+    "d153",
+    "d154",
+    "d155"
+  ]
+}

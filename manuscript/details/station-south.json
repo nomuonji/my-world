@@ -1157,5 +1157,96 @@
       "role": "expression",
       "rationale": "褒め言葉だけを切り出して作者の全評価にすれば虚飾が生じる。元の文章へ戻れる冊子を置くことで、引用された意味と全文を区別する。"
     }
+  },
+  {
+    "id": "d147",
+    "location": "station-south",
+    "zone": "workshop",
+    "system": "repair",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "C01",
+      "C03",
+      "N02",
+      "M03"
+    ],
+    "fromYear": 2045,
+    "toYear": 2045,
+    "name": "まだ揃わない穴幅",
+    "visible": "作業台に幅の違う三つの金属留め具と方眼紙。削り出した試作ゲージは一つだけで、純正品は袋に入ったまま。穴幅の違いが手元で比較できる。",
+    "cause": "2045年には互換規格が成熟しておらず、個別採寸の工賃が高い。",
+    "keywords": [
+      "穴幅",
+      "試作",
+      "留め具"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "2070年のように同じゲージで全品を比較すると規格化の歴史が消える。未統一の現物を並べ、試作段階の労力を見せる。"
+    }
+  },
+  {
+    "id": "d148",
+    "location": "station-south",
+    "zone": "workshop",
+    "system": "repair",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W07",
+      "W08",
+      "C01",
+      "N02"
+    ],
+    "fromYear": 2045,
+    "toYear": 2045,
+    "name": "新品価格に負ける修理",
+    "visible": "客が修理の見積票と近くの量販店の新品の価格を端末で比べる。職人は分解済みの部品を指し、客はまだ注文票に署名しない。",
+    "cause": "修理市場が発展する前には、工賃と量産品の価格差が普及の障害になる。",
+    "keywords": [
+      "見積",
+      "新品",
+      "工賃"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "修理を美徳として即決させる場面では技術・商売の転換の理由が消える。工賃を払わず新品を買う選択が実際に競合する。"
+    }
+  },
+  {
+    "id": "d149",
+    "location": "station-south",
+    "zone": "workshop",
+    "system": "repair",
+    "layer": "language",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "N06",
+      "C01"
+    ],
+    "fromYear": 2045,
+    "toYear": 2045,
+    "name": "初期の通称メモ",
+    "visible": "引出しのテープに職人が留め具の形を短い俗称で記す。注文票にはメーカーの型番。引出しの呼び名はまだ店の外で通用しない。",
+    "cause": "後に異名が広がる前の、必要な現場語の発生。",
+    "keywords": [
+      "呼び名",
+      "型番",
+      "テープ"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "将来の文化用語を大きな看板で掲げれば歴史を遡って制度化してしまう。店内で取り違えを減らす私的な呼び名から始める。"
+    }
   }
 ]

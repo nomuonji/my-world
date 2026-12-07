@@ -1110,5 +1110,97 @@
       "role": "expression",
       "rationale": "全てを家族の物として無記録にすると同居解消時に費用負担が争点になる。高価な共同購入品だけ合意を残し、日用品全てを帳簿化しない。"
     }
+  },
+  {
+    "id": "d153",
+    "location": "north-housing",
+    "zone": "school",
+    "system": "education",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W06",
+      "N02",
+      "C01",
+      "M03"
+    ],
+    "fromYear": 2045,
+    "toYear": 2045,
+    "name": "修理店から来た一個の教材",
+    "visible": "地域の修理者が提供した切断済みの金属留め具を木の台に固定。学校の既製教材の箱は隣に残る。取付台に店の提供日と授業用途だけの小札。",
+    "cause": "外部の仕事の知識が学校へ入るが、既存の教材を全面置換しない。",
+    "keywords": [
+      "教材",
+      "断面",
+      "提供"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "教室全体を職人工房に変えると安全・授業時間・予算の変化を先取りする。既存教材に一個の断面見本を足した試行から始める。"
+    }
+  },
+  {
+    "id": "d154",
+    "location": "north-housing",
+    "zone": "school",
+    "system": "education",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W03",
+      "W04",
+      "N06",
+      "C01"
+    ],
+    "fromYear": 2045,
+    "toYear": 2045,
+    "name": "失敗品を捨てずに持ち帰る",
+    "visible": "生徒が寸法を間違えた小工作を廃棄箱へ持っていく途中、教員が原因を確認するため机へ戻す。別の生徒は通常の提出箱へ完成品を入れる。",
+    "cause": "失敗の意味を共有する慣習は、採点と廃棄の既存手順に対する小さな例外から生まれる。",
+    "keywords": [
+      "失敗",
+      "提出箱",
+      "寸法"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "最初から失敗標本棚を完備すると、その教育習慣が生まれた場面が消える。提出箱と廃棄箱の中間の一回の判断を描く。"
+    }
+  },
+  {
+    "id": "d155",
+    "location": "north-housing",
+    "zone": "school",
+    "system": "education",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "W08",
+      "C04",
+      "C01"
+    ],
+    "fromYear": 2045,
+    "toYear": 2045,
+    "name": "外部講師の費用欄",
+    "visible": "授業準備机に外部講師の予定と謝金、教材提供品の費用を記す匿名の見本票。児童の氏名や成績は写さない。通常の授業時間割と別紙。",
+    "cause": "地域の職人との交流には準備・指導の対価と学校予算が必要。",
+    "keywords": [
+      "講師",
+      "謝金",
+      "教材費"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "無償奉仕として外部講師を毎回招く設定では持続性が失われる。回数と謝金を予算上の別項目にする。"
+    }
   }
 ]

@@ -358,5 +358,97 @@
       "role": "expression",
       "rationale": "契約語を巨大な徳の印にすれば負担の範囲が読めない。売り文句と適用条件を分け、安い別契約も残す。"
     }
+  },
+  {
+    "id": "d150",
+    "location": "canal-market",
+    "zone": "sales",
+    "system": "food",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W01",
+      "N01",
+      "N05",
+      "C01"
+    ],
+    "fromYear": 2045,
+    "toYear": 2045,
+    "name": "値札からはみ出す処理費",
+    "visible": "通常の価格札の隣に試験的な別紙。昨月の未販売品を処理する費用の概算を店単位で記し、個々の商品にはまだ配賦していない。隣店は普通の値札だけ。",
+    "cause": "負担の可視化は統一制度ではなく、不完全な費用表示から試される。",
+    "keywords": [
+      "処理費",
+      "値札",
+      "概算"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "最初から商品単位の正確な処理費が印刷されていると計測・契約の成熟を先取りする。店単位の概算と従来価格を併存させる。"
+    }
+  },
+  {
+    "id": "d151",
+    "location": "canal-market",
+    "zone": "sales",
+    "system": "food",
+    "layer": "interaction",
+    "scales": [
+      "mid"
+    ],
+    "refs": [
+      "W01",
+      "W07",
+      "W08",
+      "C01"
+    ],
+    "fromYear": 2045,
+    "toYear": 2045,
+    "name": "返却しない容器",
+    "visible": "実験店の返却容器を持つ客が、洗って再び持参する説明紙を見て購入を見送る。通常の使い捨て包装を買う別の客。店員は回収棚の空きを確認する。",
+    "cause": "回収の手間が顧客に偏ると普及しないため、後の保守や回収契約が必要になる。",
+    "keywords": [
+      "返却",
+      "容器",
+      "手間"
+    ],
+    "accountability": {
+      "role": "expression",
+      "rationale": "全員が再利用容器を好む場面では制度改善の必要がない。面倒を避ける購買行動と空の返却棚を残す。"
+    }
+  },
+  {
+    "id": "d152",
+    "location": "canal-market",
+    "zone": "sales",
+    "system": "food",
+    "layer": "object",
+    "scales": [
+      "mid",
+      "close"
+    ],
+    "refs": [
+      "W08",
+      "C04",
+      "M03",
+      "C01"
+    ],
+    "fromYear": 2045,
+    "toYear": 2045,
+    "name": "暫定の回収台",
+    "visible": "普通のプラスチック棚に防水トレーを置き、戻った容器を一時隔離する。まだ専用の洗浄・搬送棚はなく、清潔な商品の棚と距離を取る。",
+    "cause": "少数店の実験では固定設備への投資をすぐに回収できない。",
+    "keywords": [
+      "回収台",
+      "トレー",
+      "暫定"
+    ],
+    "accountability": {
+      "role": "support",
+      "rationale": "2070年の専用設備を初期実験の店に置くと資本コストを無視する。汎用品の棚を暫定利用して衛生境界を設ける。"
+    }
   }
 ]

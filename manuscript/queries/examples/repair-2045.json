@@ -1,0 +1,27 @@
+{
+  "id": "repair-2045",
+  "location": "station-south",
+  "zone": "workshop",
+  "time": {
+    "year": 2045,
+    "phase": "day",
+    "season": "early-winter",
+    "weather": "overcast"
+  },
+  "observer": {
+    "actor": "worker",
+    "lens": "documentary",
+    "scale": "mid",
+    "height": "adult-eye"
+  },
+  "focus": [
+    "repair"
+  ],
+  "anchors": [],
+  "subject": "2045年、互換部品の試作と新品価格に負ける修理。",
+  "detailIds": [
+    "d147",
+    "d148",
+    "d149"
+  ]
+}
