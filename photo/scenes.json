@@ -80,7 +80,8 @@
         "club",
         "gallery",
         "station",
-        "salon"
+        "salon",
+        "idol-square"
       ]
     },
     {
@@ -99,7 +100,8 @@
         "meat",
         "gallery",
         "station",
-        "dining"
+        "dining",
+        "idol-square"
       ]
     },
     {
@@ -136,7 +138,8 @@
         "meat",
         "club",
         "gallery",
-        "dining"
+        "dining",
+        "idol-square"
       ]
     },
     {
@@ -155,7 +158,8 @@
         "meat",
         "club",
         "salon",
-        "station"
+        "station",
+        "idol-square"
       ]
     },
     {
@@ -175,6 +179,25 @@
         "gallery",
         "club",
         "station"
+      ]
+    },
+    {
+      "id": "idol-square",
+      "title": "南口の雨宿り公演",
+      "region": "station-south",
+      "place": "汐継駅南口・旧高架下の広場",
+      "time": "2070年 · 初冬 · 雨の夕方",
+      "actor": "通行人",
+      "description": "本気で踊る成人の出演者と、仕事帰りの人々。拍手する人も無関心に通り過ぎる人もいる。",
+      "file": "idol-square.webp",
+      "query": null,
+      "source": null,
+      "status": "観測試作・個別生成（原稿未照合）",
+      "links": [
+        "station",
+        "club",
+        "meat",
+        "gallery"
       ]
     },
     {
@@ -300,6 +323,13 @@
         "x": 663,
         "y": 375,
         "label": "展示販売室前"
+      },
+      {
+        "id": "idol-square",
+        "x": 551,
+        "y": 307,
+        "label": "高架下の小広場",
+        "scene": "idol-square"
       }
     ],
     "edges": [
@@ -358,6 +388,10 @@
       [
         "market-turn",
         "dining"
+      ],
+      [
+        "south-exit",
+        "idol-square"
       ]
     ],
     "facades": {
@@ -396,6 +430,12 @@
         "y": 464,
         "w": 136,
         "h": 91
+      },
+      "idol-square": {
+        "x": 509,
+        "y": 320,
+        "w": 130,
+        "h": 72
       }
     }
   }
