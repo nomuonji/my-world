@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "characters": [
+    {
+      "id": "mawarifuda",
+      "name": "回り札",
+      "story": "使い終わったレシートをつなぐ、どこにも所属しない街の記録係。",
+      "scene": "club",
+      "place": "貸し役の共同利用室",
+      "design": "紙の輪は一周すると裏表が入れ替わる。複写用紙、灰色の作業着、朱色の丸印。",
+      "portrait": "images/mawarifuda.webp",
+      "status": "draft",
+      "medium": "illustration"
+    },
+    {
+      "id": "kippu",
+      "name": "改札鋏",
+      "story": "切符を切る仕事がなくなったあと、駅の修理受付で部品を数えている。",
+      "scene": "station",
+      "place": "駅の修理受付",
+      "design": "左右で色の違う金属製の鋏、古い鉄道作業着。",
+      "portrait": "images/kippu.webp",
+      "status": "draft",
+      "medium": "illustration"
+    },
+    {
+      "id": "donburi",
+      "name": "残り汁",
+      "story": "食堂の閉店間際だけ現れる。まかないの量を毎日少しずつ間違える。",
+      "scene": "dining",
+      "place": "一日が交差する食堂",
+      "design": "ひびのある青い陶器、湯気、汚れた前掛け。",
+      "portrait": "images/donburi.webp",
+      "status": "draft",
+      "medium": "illustration"
+    },
+    {
+      "id": "kamishibai",
+      "name": "幕間",
+      "story": "客が一人でも幕を開ける紙芝居の役。雨の日の公演がいちばん得意。",
+      "scene": "idol-square",
+      "place": "南口の雨宿り公演",
+      "design": "木枠の小舞台、赤い幕、編み物の上着。",
+      "portrait": "images/kamishibai.webp",
+      "status": "draft",
+      "medium": "illustration"
+    },
+    {
+      "id": "tsugisara",
+      "name": "継ぎ皿",
+      "story": "捨てる予定だった皿の修理を引き受ける。継ぎ目が多いほど値段を高くする。",
+      "scene": "window-workshop",
+      "place": "向かい窓の工房",
+      "design": "花柄の破片、金属の継ぎ具、鋏の入った作業服。",
+      "portrait": "images/tsugisara.webp",
+      "status": "draft",
+      "medium": "illustration"
+    },
+    {
+      "id": "orikaeshi",
+      "name": "折り返し",
+      "story": "申請を処理するたびに自分の頭が一段増える。休憩中に紙を畳み直す。",
+      "scene": "borrowed-monument",
+      "place": "貸し銅像",
+      "design": "蛇腹の帳票、薄茶の制服、朱印。",
+      "portrait": "images/orikaeshi.webp",
+      "status": "draft",
+      "medium": "illustration"
+    },
+    {
+      "id": "kagamiro",
+      "name": "雨鏡",
+      "story": "通りに立ち、行き交う人が自分の背後を見るために働く。",
+      "scene": "canal-life",
+      "place": "運河街の夕暮れ",
+      "design": "橙色のカーブミラー、雨粒、反射された運河街。",
+      "portrait": "images/kagamiro.webp",
+      "status": "draft",
+      "medium": "illustration"
+    }
+  ]
+}
