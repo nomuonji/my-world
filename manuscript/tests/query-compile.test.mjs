@@ -70,3 +70,21 @@ test('first-rank lesson separates technical ability from age and preserves the o
 test('favorite portrait is voluntary local taste, not a public honor or spectacle',()=>{const q=sample('favorite-portrait-diner'),r=resolveQuery(q,w);assert.deepEqual(r.trace.missingSlots,[]);assert.equal(r.trace.details.length,9);assert.ok(r.prompt.includes('集団肖像')&&r.prompt.includes('食事だけ')&&r.prompt.includes('写真家への工賃'));assert.ok(r.trace.details.every(i=>w.details[i].zone===q.zone));q.time.year=2045;assert.throws(()=>resolveQuery(q,w),/era/);});
 
 test('leaving-home rite is optional and both ornaments remain independent',()=>{const q=sample('leaving-home-day'),r=resolveQuery(q,w);assert.deepEqual(r.trace.missingSlots,[]);assert.equal(r.trace.details.length,8);assert.ok(r.prompt.includes('単独でも台座に立つ')&&r.prompt.includes('参加を望まない場合は実施しない')&&r.prompt.includes('搬出路と避難経路'));assert.ok(r.trace.details.every(i=>w.details[i].zone===q.zone));q.time.year=2045;assert.throws(()=>resolveQuery(q,w),/era/);});
+
+test('approved resident identity, style and independent agency reach the actual local prompt',()=>{
+ const q={...sample('field-tasting-morning'),id:'canal-resident-view',zone:'residential-canal',time:{...sample('field-tasting-morning').time,phase:'day'},focus:['agriculture'],detailIds:[],subject:'住宅地の用水路'};
+ const r=resolveQuery(q,w);assert.deepEqual(r.trace.residents,['canal-creature']);assert.ok(r.prompt.includes('布の切り貼りと刺繍'));assert.ok(r.prompt.includes('人が通るための橋ではない'));assert.ok(r.prompt.includes('別の小橋'));assert.ok(r.prompt.includes('写真様式の背景と住人固有の描画文化'));assert.deepEqual(r.trace.residentReferences.map(x=>x.image),['photo/images/canal-creature.webp']);
+ const none=resolveQuery({...q,residentIds:[]},w);assert.deepEqual(none.trace.residents,[]);assert.ok(none.prompt.includes('別の小橋'));assert.ok(!none.prompt.includes('固有の描画文化：布'));
+ assert.throws(()=>resolveQuery({...q,residentIds:['collective-beast']},w),/Resident not observable/);
+ const morning={...q,time:{...q.time,phase:'morning'}};assert.deepEqual(resolveQuery(morning,w).trace.residents,[]);assert.throws(()=>resolveQuery({...morning,residentIds:['canal-creature']},w),/Resident not observable/);
+ assert.throws(()=>resolveQuery({...q,residentIds:['canal-creature','canal-creature']},w),/Invalid residentIds/);
+ assert.deepEqual(resolveQuery(station(),w).trace.residents,[]);
+});
+test('resident entries resolve in their separate approved-image locations without style homogenization',()=>{
+ const base=sample('field-tasting-morning');
+ for(const [id,location,zone,focus] of [['sideways-aunt','north-housing','courtyard','housing'],['reversed-suit','west-lowland','village-stop','logistics'],['collective-beast','west-lowland','levee-grass','agriculture']]){
+  const q={...base,id:'resident-'+id,location,zone,focus:[focus],detailIds:[],time:{...base.time,phase:'day'},residentIds:[id]};
+  const r=resolveQuery(q,w);assert.deepEqual(r.trace.residents,[id]);assert.ok(r.prompt.includes(w.residents[id].medium));assert.ok(r.prompt.includes(w.residents[id].agency));assert.ok(fs.existsSync(path.join(root,'..',r.trace.residentReferences[0].image)));
+ }
+ const bad=structuredClone(w);bad.residents['canal-creature'].zone='collection';assert.throws(()=>validateWorld(bad),/Invalid resident location/);
+});
