@@ -514,6 +514,23 @@
       "links": []
     },
     {
+      "id": "canal-creature",
+      "title": "用水路の住人",
+      "region": "west-lowland",
+      "place": "西低地・住宅地の用水路（詳細位置未確定）",
+      "time": "昼",
+      "actor": "用水路の住人",
+      "description": "住宅地の用水路を両岸にまたがって暮らす平たい生き物。橋に見えるほど大きいが、自分の都合で好きな場所に寝そべる。布の切り貼りと刺繍で描かれた住人。",
+      "file": "canal-creature.webp",
+      "query": null,
+      "source": null,
+      "status": "住人イラスト・採用・詳細位置未確定",
+      "unlocated": true,
+      "links": [
+        "reversed-suit"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
