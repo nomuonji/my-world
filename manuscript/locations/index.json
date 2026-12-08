@@ -770,6 +770,48 @@
         ],
         "fromYear": 2070,
         "detail": "西低地の集荷所の公道側に増設した小さな試食兼商談室。栽培者が栽培記録のある許諾済みの選抜系統を少量調理し、飲食店の仕入担当や一般客が味を比較する。産地の俗称『舌選び』。名称は味と共同の経験から商標・品種名とは別に流通する通称。新しい品種の完成を一回の投票で主張しない。通常出荷は別の屋根付き搬送面、試食は防塵・洗浄・加熱の分離された台で有償販売。観測者は公共の客側から、平たい試食皿と通常品の向こうに畑・堤防を見る。"
+      },
+      "village-stop": {
+        "systems": [
+          "logistics"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "fromYear": 2070,
+        "detail": "西低地の集落の公道側停留所。乗客の待機場所と車道を分離する。地図上の正確な座標は未確定。"
+      },
+      "residential-canal": {
+        "systems": [
+          "agriculture"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "fromYear": 2070,
+        "detail": "西低地の住宅地沿いの用水路の公共側。水の流れと点検用の余白、住宅側通路。地図上の正確な座標は未確定。"
+      },
+      "levee-grass": {
+        "systems": [
+          "agriculture"
+        ],
+        "access": "public",
+        "anchors": [],
+        "day": [
+          "morning",
+          "day",
+          "late-afternoon"
+        ],
+        "fromYear": 2070,
+        "detail": "西低地の堤防沿いの公共側草地。草地と堤防通路を区別し、農地への立入りを前提にしない。地図上の正確な座標は未確定。"
       }
     }
   },

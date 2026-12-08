@@ -1,0 +1,170 @@
+[
+  {
+    "id": "d901",
+    "location": "west-lowland",
+    "zone": "village-stop",
+    "system": "logistics",
+    "layer": "architecture",
+    "name": "停留所の待機面",
+    "visible": "公道側に一段下がった車寄せと歩道側の長椅子。背もたれの木は日焼けし、座面の端だけ交換されている。",
+    "cause": "乗降と農産物の小口配送が同じ道路を使うため、待つ人の位置を荷物の積み下ろしから分ける。",
+    "accountability": {
+      "role": "expression",
+      "rationale": "道路に面した立て看板だけの停留所なら待機者が車道へ張り出す。車寄せと長椅子により日常の移動と配送を両立する。"
+    },
+    "coverage": [
+      "architecture",
+      "surfaces"
+    ],
+    "refs": [
+      "N01",
+      "C04"
+    ],
+    "fromYear": 2070,
+    "scales": [
+      "mid",
+      "wide",
+      "close"
+    ]
+  },
+  {
+    "id": "d902",
+    "location": "west-lowland",
+    "zone": "village-stop",
+    "system": "logistics",
+    "layer": "object",
+    "name": "繕い会の掲示枠",
+    "visible": "時刻表とは別の小さな木枠に、布の見本を挟める紙製の差し込み板。掲示のない日には空欄。",
+    "cause": "服の繕いを共有する住人がいても、交通案内の明瞭さを損なわず地域の催しを任意に告知できる。",
+    "accountability": {
+      "role": "expression",
+      "rationale": "時刻表そのものに趣味の掲示を重ねると乗客の実用を損なうため別枠。晴れ着を全員に強制する記号にはしない。"
+    },
+    "coverage": [
+      "subject",
+      "nearby"
+    ],
+    "refs": [
+      "N01",
+      "C04"
+    ],
+    "fromYear": 2070,
+    "scales": [
+      "mid",
+      "wide",
+      "close"
+    ]
+  },
+  {
+    "id": "d903",
+    "location": "west-lowland",
+    "zone": "residential-canal",
+    "system": "agriculture",
+    "layer": "architecture",
+    "name": "独立した小橋",
+    "visible": "水路を横切る細い固定橋。歩道側の手すりと点検時に開閉できる岸の柵は別部材。",
+    "cause": "人の通行と水路維持は、生き物の所在や協力を前提としない。",
+    "accountability": {
+      "role": "expression",
+      "rationale": "住人を橋として利用する設計では生き物の移動を妨げる。独立橋なら住人が不在でも通行できる。"
+    },
+    "coverage": [
+      "subject",
+      "architecture"
+    ],
+    "refs": [
+      "C06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "scales": [
+      "mid",
+      "wide",
+      "close"
+    ]
+  },
+  {
+    "id": "d904",
+    "location": "west-lowland",
+    "zone": "residential-canal",
+    "system": "agriculture",
+    "layer": "object",
+    "name": "岸辺の休息区間",
+    "visible": "草が残る緩い岸の一部分と、泥の付いた細い点検踏面。草の区間には網や捕獲器具を設けない。",
+    "cause": "水流の点検と住人が自分で休む場所を選ぶことを共存させる。",
+    "accountability": {
+      "role": "expression",
+      "rationale": "全岸をコンクリートで固めれば管理しやすいが休める場所が減る。点検箇所のみ硬い踏面を残す局所案。"
+    },
+    "coverage": [
+      "nearby",
+      "surfaces"
+    ],
+    "refs": [
+      "C06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "scales": [
+      "mid",
+      "wide",
+      "close"
+    ]
+  },
+  {
+    "id": "d905",
+    "location": "west-lowland",
+    "zone": "levee-grass",
+    "system": "agriculture",
+    "layer": "architecture",
+    "name": "堤防の刈り分け",
+    "visible": "堤防通路に沿う低い草と、通行帯外の丈のある草が不規則に接する。",
+    "cause": "水路保全と歩行者の視認性を維持しながら小さな生き物が集まり離散する余地を残す。",
+    "accountability": {
+      "role": "expression",
+      "rationale": "全区画を一律に刈る案と異なり通行帯を明示し、それ以外の草地は保全の範囲で刈り残す。"
+    },
+    "coverage": [
+      "subject",
+      "background"
+    ],
+    "refs": [
+      "C06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "scales": [
+      "mid",
+      "wide",
+      "close"
+    ]
+  },
+  {
+    "id": "d906",
+    "location": "west-lowland",
+    "zone": "levee-grass",
+    "system": "agriculture",
+    "layer": "object",
+    "name": "草地の観察場所",
+    "visible": "通行帯の外に短い木の腰掛け。草地へ向かう柵や囲いはなく、生き物が去れば草だけが見える。",
+    "cause": "住人を観察したい人と、群体が分かれたり移動したりする自由を両立する。",
+    "accountability": {
+      "role": "expression",
+      "rationale": "展示用の囲いでは住人を固定する。腰掛けは人間側の滞在位置だけを規定し、群体の所在は規定しない。"
+    },
+    "coverage": [
+      "nearby",
+      "architecture"
+    ],
+    "refs": [
+      "C06",
+      "W08"
+    ],
+    "fromYear": 2070,
+    "scales": [
+      "mid",
+      "wide",
+      "close"
+    ]
+  }
+]

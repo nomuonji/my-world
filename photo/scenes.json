@@ -496,7 +496,24 @@
       "links": [
         "relay-gym",
         "facing-windows"
-      ]
+      ],
+      "resident": {
+        "zone": "courtyard",
+        "identity": "赤紫系の普段着、片手片足で身体を支える側転途中のような姿勢。",
+        "medium": "手製色粘土のストップモーション造形。指跡と丸みを保持し、写実的人体に置換しない。",
+        "agency": "自分の好きな姿勢で休憩し、菓子を食べる。演技を求められても応じるとは限らない。",
+        "action": "団地の通路脇で休憩していることがある。",
+        "impact": "ベンチ脇に腰掛ける人にも手足を地面につく人にも使える平坦な余白を残す。本人がいない時にも通路の余白は残る。",
+        "fromYear": 2070,
+        "phases": [
+          "day"
+        ],
+        "scales": [
+          "mid",
+          "wide"
+        ],
+        "settingStatus": "provisional"
+      }
     },
     {
       "id": "reversed-suit",
@@ -511,7 +528,24 @@
       "source": null,
       "status": "住人イラスト・採用・詳細位置未確定",
       "unlocated": true,
-      "links": []
+      "links": [],
+      "resident": {
+        "zone": "village-stop",
+        "identity": "古い背広の形と、長年縫い足した不揃いの布の裏地を外へ見せる晴れ着。",
+        "medium": "素朴な水彩と色鉛筆の輪郭。布の色のにじみ、紙地を残す。",
+        "agency": "誰かに褒められるためだけではなく、自分の晴れ着を自分で更新する。",
+        "action": "集落のバスを待つ。乗らずに散歩へ向かう日もある。",
+        "impact": "停留所の掲示には地域の繕い会の小さな開催案内があってもよい。本人の服を制服化せず、普通の乗客の服も残す。",
+        "fromYear": 2070,
+        "phases": [
+          "day"
+        ],
+        "scales": [
+          "mid",
+          "wide"
+        ],
+        "settingStatus": "provisional"
+      }
     },
     {
       "id": "canal-creature",
@@ -528,7 +562,24 @@
       "unlocated": true,
       "links": [
         "reversed-suit"
-      ]
+      ],
+      "resident": {
+        "zone": "residential-canal",
+        "identity": "両岸をまたぐ平たい胴、眠そうな片目、垂れた脚。",
+        "medium": "布の切り貼りと刺繍による平面アニメの質感。縫い目と布端を保持。",
+        "agency": "眠る場所と姿勢は自分で選ぶ。人が通るための橋ではない。",
+        "action": "水路の両岸に身体を預けることがあるが、不在でも自然。",
+        "impact": "人の通行は別の小橋で確保する。岸辺は生き物が休める区間と水路の点検用通路を分け、自由に立ち去れる余地を残す。",
+        "fromYear": 2070,
+        "phases": [
+          "day"
+        ],
+        "scales": [
+          "mid",
+          "wide"
+        ],
+        "settingStatus": "provisional"
+      }
     },
     {
       "id": "collective-beast",
@@ -545,7 +596,24 @@
       "unlocated": true,
       "links": [
         "canal-creature"
-      ]
+      ],
+      "resident": {
+        "zone": "levee-grass",
+        "identity": "多数の小さな生き物が折り合いで一つの四足獣の輪郭をなす。個々の輪郭を消さない。",
+        "medium": "旧児童科学雑誌風の四色印刷、網点と色の重なり。",
+        "agency": "各個体が独自の都合を持ち、集団の進路や休止は折り合いで決まる。分かれる自由もある。",
+        "action": "堤防草地で移動または休憩。集団の形は観測ごとに少し変わりうる。",
+        "impact": "草地の刈り残しと人の通路が並ぶ。人の移動や草地保全の都合と群体の自由を両立できる区画を試す。",
+        "fromYear": 2070,
+        "phases": [
+          "day"
+        ],
+        "scales": [
+          "mid",
+          "wide"
+        ],
+        "settingStatus": "provisional"
+      }
     },
     {
       "id": "overlook",
