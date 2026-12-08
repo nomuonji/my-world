@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "characters": [
+    {
+      "id": "self-barber",
+      "name": "ふたり床屋",
+      "story": "髪を切る側も切られる側も自分。どちらが本体なのかは、本人たちも気にしていない。",
+      "scene": "salon",
+      "place": "駅南・理美容店「裏晴れ」",
+      "design": "黒髪、黄色い散髪ケープ、青い服、背中から続く小さなもう一人、漫画本、細く揺れる描線と淡い色。",
+      "portrait": "images/self-barber.webp",
+      "status": "accepted",
+      "medium": "illustration",
+      "appearanceStatus": "associated-location; not embedded in existing photo"
+    }
+  ]
+}
