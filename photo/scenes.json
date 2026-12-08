@@ -481,6 +481,24 @@
       ]
     },
     {
+      "id": "sideways-aunt",
+      "title": "横向きのおばさん",
+      "region": "north-housing",
+      "place": "北台地・団地広場（詳細位置未確定）",
+      "time": "昼",
+      "actor": "横向きのおばさん",
+      "description": "側転の途中のような姿勢で暮らす女性。片手片足で身体を支え、空いた手で菓子を食べる。団地広場ではいつものこと。住人の造形は手製の色粘土によるストップモーション風。",
+      "file": "sideways-aunt.webp",
+      "query": null,
+      "source": null,
+      "status": "住人イラスト・採用・詳細位置未確定",
+      "unlocated": true,
+      "links": [
+        "relay-gym",
+        "facing-windows"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
