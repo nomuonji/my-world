@@ -12,6 +12,18 @@
       "status": "accepted",
       "medium": "illustration",
       "appearanceStatus": "associated-location; not embedded in existing photo"
+    },
+    {
+      "id": "cow-coat",
+      "name": "牛柄の子",
+      "story": "食肉の自販機の隣で飲み物を飲み、子豚が眠るのを待つ。",
+      "scene": "meat",
+      "place": "駅南・旧貨物線商業地",
+      "design": "牛柄のフード、耳のタグ、赤い飲み物、背中の容器、傍らの子豚。淡い色と擦れた漫画風の描線。",
+      "portrait": "images/cow-coat.webp",
+      "status": "accepted",
+      "medium": "illustration",
+      "appearanceStatus": "associated-location; not embedded in existing photo"
     }
   ]
 }
