@@ -36,3 +36,7 @@ test('approved truck market has an image and no invented map position',()=>{cons
 test('approved used room market has an image and no invented coordinates',()=>{const s=chooseScene(c,'used-room-market');assert.equal(s.id,'used-room-market');assert.equal(s.unlocated,true);assert.equal(sceneNode(validateSpatial(c),s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
 
  test('sideways aunt is a resident illustration with an actual asset and no invented coordinates',()=>{const s=chooseScene(c,'sideways-aunt');assert.equal(s.id,'sideways-aunt');assert.equal(s.region,'north-housing');assert.equal(s.unlocated,true);assert.equal(sceneNode(validateSpatial(c),s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
+
+test('reversed suit resident has an actual asset and no invented coordinates',()=>{const s=chooseScene(c,'reversed-suit');assert.equal(s.id,'reversed-suit');assert.equal(s.region,'west-lowland');assert.equal(s.unlocated,true);assert.equal(sceneNode(validateSpatial(c),s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
+
+test('canal creature resident has a real image and no invented coordinates',()=>{const s=chooseScene(c,'canal-creature');assert.equal(s.id,'canal-creature');assert.equal(s.region,'west-lowland');assert.equal(s.unlocated,true);assert.equal(sceneNode(validateSpatial(c),s.id),undefined);assert.ok(fs.statSync(new URL('./images/'+s.file,import.meta.url)).size>100000);});
