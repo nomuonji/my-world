@@ -531,6 +531,23 @@
       ]
     },
     {
+      "id": "collective-beast",
+      "title": "群体の獣",
+      "region": "west-lowland",
+      "place": "西低地・堤防沿いの草地（詳細位置未確定）",
+      "time": "昼",
+      "actor": "群体の獣",
+      "description": "小さな生き物が集まって四足獣の身体をつくる。歩く方向も休む場所も各々の都合の折り合いで決まり、ひとつの身体にひとつの意思があるとは限らない。旧児童科学雑誌風の四色印刷の住人イラスト。",
+      "file": "collective-beast.webp",
+      "query": null,
+      "source": null,
+      "status": "住人イラスト・採用・詳細位置未確定",
+      "unlocated": true,
+      "links": [
+        "canal-creature"
+      ]
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
