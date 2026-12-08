@@ -499,6 +499,21 @@
       ]
     },
     {
+      "id": "reversed-suit",
+      "title": "晴れ着の男",
+      "region": "west-lowland",
+      "place": "西低地・集落のバス停（詳細位置未確定）",
+      "time": "昼",
+      "actor": "晴れ着の男",
+      "description": "安い背広の裏地に何十年も布を縫い足して自分だけの晴れ着にした男。背広の形を保ったまま、ありふれた布切れが彼自身の装いになっている。素朴な水彩・色鉛筆の住人イラスト。",
+      "file": "reversed-suit.webp",
+      "query": null,
+      "source": null,
+      "status": "住人イラスト・採用・詳細位置未確定",
+      "unlocated": true,
+      "links": []
+    },
+    {
       "id": "overlook",
       "title": "汐継市の遠景",
       "region": "region",
