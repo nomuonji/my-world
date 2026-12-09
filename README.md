@@ -44,3 +44,6 @@ Outputs: dist/district-01.blend, district-01.glb and overview/study/forum PNGs. 
 
 ## 写真で世界に入る
 [写真探索モード](https://nomuonji.github.io/my-world/photo/) — 3Dとは別の一人称観測ビュー。世界原稿の観測地点を写真で切り替える。撮影済み・未撮影、時刻、視点、原稿リビジョンを区別する。画像管理は [photo/README.md](photo/README.md)。
+
+## 街の役たち
+[キャラクターアーカイブ](https://nomuonji.github.io/my-world/characters/) — 写真探索に関連づけた架空の役と造形資料。既存写真内の実登場とは区別する。
