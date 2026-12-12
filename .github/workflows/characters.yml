@@ -1,0 +1,28 @@
+name: Character library
+on:
+  pull_request:
+    paths:
+      - 'characters/**'
+      - 'photo/scenes.json'
+      - 'photo/images/**'
+      - 'index.html'
+      - 'photo/index.html'
+      - '.github/workflows/characters.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'characters/**'
+      - 'photo/scenes.json'
+      - 'photo/images/**'
+      - 'index.html'
+      - 'photo/index.html'
+      - '.github/workflows/characters.yml'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check characters/app.mjs && node --test characters/model.test.mjs
