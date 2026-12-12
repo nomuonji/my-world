@@ -12,3 +12,6 @@ export function groupPackages(items,packages=[]){
  for(const g of groups){const key=g.variants[0].packageId||"ungrouped";if(!sections.has(key))sections.set(key,{id:key,name:key==="ungrouped"?"単独キャラクター":key,groups:[]});sections.get(key).groups.push(g)}
  return [...sections.values()].filter(p=>p.groups.length);
 }
+
+export function collectionStats(items,packages=[]){return [{id:"",name:"すべてのキャラ",groups:groupVariants(items).length,designs:items.length},...groupPackages(items,packages).map(p=>({id:p.id,name:p.name,groups:p.groups.length,designs:p.groups.reduce((n,g)=>n+g.variants.length,0)}))]}
+export function galleryEntries(groups,compare=false,active=new Map()){return groups.flatMap(g=>compare?g.variants.map(c=>({c,group:g})): [{c:g.variants.find(v=>v.id===active.get(g.id))||g.variants[0],group:g}])}
