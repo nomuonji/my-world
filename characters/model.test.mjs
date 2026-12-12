@@ -1,4 +1,4 @@
-import test from "node:test";import assert from "node:assert/strict";import fs from "node:fs";import {combine,filter,readLocal,saveLocal,currentStatus,statuses,groupVariants,groupPackages} from "./model.mjs";
+import test from "node:test";import assert from "node:assert/strict";import fs from "node:fs";import {combine,filter,readLocal,saveLocal,currentStatus,statuses,groupVariants,groupPackages,collectionStats,galleryEntries} from "./model.mjs";
 const catalog=JSON.parse(fs.readFileSync(new URL("./catalog.json",import.meta.url)));const scenes=JSON.parse(fs.readFileSync(new URL("../photo/scenes.json",import.meta.url)));const items=combine(catalog,scenes);
 test("unique IDs, actual image bytes, resident sources and valid categories",()=>{assert.equal(new Set(items.map(c=>c.id)).size,items.length);assert.ok(items.some(c=>c.id==="brow-lift"));assert.ok(items.some(c=>c.id==="red-carpet"));for(const c of items){assert.ok(Object.hasOwn(statuses,c.status));assert.ok(["resident","animation"].includes(c.kind));const bytes=fs.readFileSync(new URL(c.portrait,import.meta.url));assert.equal(bytes.toString("ascii",0,4),"RIFF");assert.equal(bytes.toString("ascii",8,12),"WEBP");if(c.scene)assert.ok(scenes.scenes.some(s=>s.id===c.scene))}for(const s of scenes.scenes.filter(s=>s.resident))assert.ok(items.some(c=>c.id===s.id));});
 test("category, query, local status and empty result are independent",()=>{assert.deepEqual(filter(items,{}, {kind:"animation",query:"眉"}).map(c=>c.id),["brow-lift"]);const local={"brow-lift":{status:"accepted"}};assert.deepEqual(filter(items,local,{kind:"animation",status:"accepted"}).map(c=>c.id),["brow-lift"]);assert.equal(currentStatus(items.find(c=>c.id==="brow-lift"),{}),"draft");assert.equal(filter(items,{}, {query:"nonexistent-xyz"}).length,0)});
@@ -35,4 +35,11 @@ for(const c of catalog.characters)if(c.packageId)assert.ok(catalogIds.has(c.pack
 const images=new Set();
 for(const g of fresh.groups){const c=g.variants[0];assert.equal(c.assetStatus,"background reference crop");assert.ok(c.role&&c.expressionSheet);for(const path of [c.portrait,c.expressionSheet]){const b=fs.readFileSync(new URL(path,import.meta.url));assert.equal(b.toString("ascii",8,12),"WEBP");images.add(b.toString("base64"))}}
 assert.equal(images.size,12);const sheet=fs.readFileSync(new URL(fresh.sheet,import.meta.url));assert.equal(sheet.toString("ascii",8,12),"WEBP");assert.ok(!images.has(sheet.toString("base64")));
+});
+
+test("collection navigation and gallery comparison use the same filtered variants",()=>{
+const stats=collectionStats(items,catalog.packages);assert.equal(stats[0].designs,items.length);assert.equal(stats[0].groups,groupVariants(items).length);assert.deepEqual(stats.find(p=>p.id==="daily-absurdity"),{id:"daily-absurdity",name:"日常の異形",groups:6,designs:12});
+const groups=groupVariants(filter(items,{}, {packageId:"daily-absurdity"}));assert.equal(galleryEntries(groups).length,6);assert.equal(galleryEntries(groups,true).length,12);
+const active=new Map([["stamp-clerk","stamp-clerk-b"]]);assert.equal(galleryEntries(groups,false,active).find(x=>x.group.id==="stamp-clerk").c.id,"stamp-clerk-b");
+const filtered=groupVariants(filter(items,{"stamp-clerk":{status:"accepted"}},{packageId:"daily-absurdity",status:"accepted"}));assert.equal(galleryEntries(filtered,false,active)[0].c.id,"stamp-clerk");assert.equal(galleryEntries(filtered,true).length,1);
 });
