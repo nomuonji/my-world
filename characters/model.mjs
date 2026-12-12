@@ -1,0 +1,6 @@
+export const statuses={draft:"試作",accepted:"採用",hold:"保留",rejected:"不採用"};
+export function combine(catalog,scenes){const items=catalog.characters.map(c=>({...c}));const ids=new Set(items.map(c=>c.id));for(const s of scenes.scenes.filter(s=>s.resident)){if(ids.has(s.id))continue;items.push({id:s.id,name:s.title,story:s.description,design:s.resident.identity,portrait:"../photo/images/"+s.file,kind:"resident",medium:s.resident.medium,status:"accepted",scene:s.id,place:s.place});ids.add(s.id)}return items}
+export function currentStatus(c,local){const v=local[c.id]?.status;return Object.hasOwn(statuses,v)?v:c.status}
+export function filter(items,local,{query="",kind="",status=""}={}){const q=query.trim().toLowerCase();return items.filter(c=>(!kind||c.kind===kind)&&(!status||currentStatus(c,local)===status)&&(!q||[c.id,c.name,c.story,c.design,c.place,c.medium].filter(Boolean).join(" ").toLowerCase().includes(q)))}
+export function readLocal(storage){try{const data=JSON.parse(storage.getItem("my-world-characters-v1")||"{}");return data&&typeof data==="object"&&!Array.isArray(data)?data:{}}catch{return {}}}
+export function saveLocal(storage,data){try{storage.setItem("my-world-characters-v1",JSON.stringify(data));return true}catch{return false}}
