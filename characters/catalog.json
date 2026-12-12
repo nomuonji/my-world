@@ -73,7 +73,10 @@
       "medium": "2D sprite",
       "kind": "animation",
       "conceptStatus": "provisional",
-      "assetStatus": "transparent still"
+      "assetStatus": "transparent still",
+      "familyId": "oversized-bureaucrat",
+      "version": "A",
+      "versionLabel": "灰色の背広と三角の髪型"
     },
     {
       "id": "red-track-bob",
@@ -85,7 +88,10 @@
       "medium": "2D sprite",
       "kind": "animation",
       "conceptStatus": "provisional",
-      "assetStatus": "transparent still"
+      "assetStatus": "transparent still",
+      "familyId": "red-track-bob",
+      "version": "A",
+      "versionLabel": "丸いボブと細い目"
     },
     {
       "id": "grocery-philosopher",
@@ -97,7 +103,10 @@
       "medium": "2D sprite",
       "kind": "animation",
       "conceptStatus": "provisional",
-      "assetStatus": "transparent still"
+      "assetStatus": "transparent still",
+      "familyId": "grocery-philosopher",
+      "version": "A",
+      "versionLabel": "黄土色の上着"
     },
     {
       "id": "stamp-clerk",
@@ -109,7 +118,10 @@
       "medium": "2D sprite",
       "kind": "animation",
       "conceptStatus": "provisional",
-      "assetStatus": "transparent still"
+      "assetStatus": "transparent still",
+      "familyId": "stamp-clerk",
+      "version": "A",
+      "versionLabel": "黒い判子頭"
     },
     {
       "id": "striped-slacker",
@@ -121,11 +133,14 @@
       "medium": "2D sprite",
       "kind": "animation",
       "conceptStatus": "provisional",
-      "assetStatus": "transparent still"
+      "assetStatus": "transparent still",
+      "familyId": "striped-slacker",
+      "version": "A",
+      "versionLabel": "眠そうな目"
     },
     {
       "id": "red-coat-grandmother",
-      "name": "赤コートの老婦人",
+      "name": "コートの老婦人",
       "story": "上品な振る舞いのまま、誰よりも容赦のない一言を放つ。",
       "design": "三角形の朱色コート、巻いた白髪、黒いハンドバッグ。",
       "portrait": "images/red-coat-grandmother.webp",
@@ -133,7 +148,100 @@
       "medium": "2D sprite",
       "kind": "animation",
       "conceptStatus": "provisional",
-      "assetStatus": "transparent still"
+      "assetStatus": "transparent still",
+      "familyId": "red-coat-grandmother",
+      "version": "A",
+      "versionLabel": "赤いコート"
+    },
+    {
+      "id": "oversized-bureaucrat-b",
+      "name": "背広の抜け殻",
+      "story": "身体より大きな背広を着た、疲れ切った会社員。",
+      "design": "横長の白い筋入り黒髪、濃色の大きな背広、赤いネクタイ。",
+      "portrait": "images/oversized-bureaucrat-b.webp",
+      "status": "draft",
+      "medium": "2D sprite",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still",
+      "familyId": "oversized-bureaucrat",
+      "version": "B",
+      "versionLabel": "黒い背広と横長の髪型"
+    },
+    {
+      "id": "red-track-bob-b",
+      "name": "赤ジャージの無表情",
+      "story": "いつも無表情で、周囲の騒動を冷静に眺める。",
+      "design": "丸い黒いボブ、朱色ジャージ、腰に手を置いた姿。",
+      "portrait": "images/red-track-bob-b.webp",
+      "status": "draft",
+      "medium": "2D sprite",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still",
+      "familyId": "red-track-bob",
+      "version": "B",
+      "versionLabel": "丸いボブと横目"
+    },
+    {
+      "id": "grocery-philosopher-b",
+      "name": "買い物帰りの哲学者",
+      "story": "買い物袋を提げたまま、日常のことを妙に深く考える。",
+      "design": "黄土色の帽子とパンツ、灰色の上着、丸印の買い物袋。",
+      "portrait": "images/grocery-philosopher-b.webp",
+      "status": "draft",
+      "medium": "2D sprite",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still",
+      "familyId": "grocery-philosopher",
+      "version": "B",
+      "versionLabel": "黄色いパンツ"
+    },
+    {
+      "id": "stamp-clerk-b",
+      "name": "判子頭の事務員",
+      "story": "あらゆる出来事を事務手続きとして処理しようとする。",
+      "design": "赤い天面の判子形の髪、丸眼鏡、半袖シャツ。",
+      "portrait": "images/stamp-clerk-b.webp",
+      "status": "draft",
+      "medium": "2D sprite",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still",
+      "familyId": "stamp-clerk",
+      "version": "B",
+      "versionLabel": "朱肉色の判子頭"
+    },
+    {
+      "id": "striped-slacker-b",
+      "name": "しましまの居候",
+      "story": "何も急がず、なぜか毎回騒動の中心にいる。",
+      "design": "寝癖、丸い目、大きな前歯、縞のセーターと黒いパンツ。",
+      "portrait": "images/striped-slacker-b.webp",
+      "status": "draft",
+      "medium": "2D sprite",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still",
+      "familyId": "striped-slacker",
+      "version": "B",
+      "versionLabel": "丸い目と大きな笑顔"
+    },
+    {
+      "id": "red-coat-grandmother-b",
+      "name": "コートの老婦人",
+      "story": "上品な振る舞いのまま、誰よりも容赦のない一言を放つ。",
+      "design": "黄土色の三角コート、白髪のシニヨン、朱色のバッグ。",
+      "portrait": "images/red-coat-grandmother-b.webp",
+      "status": "draft",
+      "medium": "2D sprite",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still",
+      "familyId": "red-coat-grandmother",
+      "version": "B",
+      "versionLabel": "黄色いコート"
     }
   ]
 }
