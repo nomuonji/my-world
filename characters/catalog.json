@@ -344,6 +344,18 @@
       "kind": "animation",
       "conceptStatus": "provisional",
       "assetStatus": "background reference crop"
+    },
+    {
+      "id": "coupon-renegade",
+      "name": "クーポンの反逆者",
+      "story": "割引券の束をポケットに忍ばせ、日常の小さな損得を勝負に変える。",
+      "design": "稲妻のような黒髪、ピンクのヘアピン、挑発的な横目、オリーブ色の大きなコート、黄色の長靴。",
+      "portrait": "images/coupon-renegade.webp",
+      "status": "accepted",
+      "medium": "2D design reference",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "background reference crop"
     }
   ],
   "packages": [
