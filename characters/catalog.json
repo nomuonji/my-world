@@ -356,6 +356,102 @@
       "kind": "animation",
       "conceptStatus": "provisional",
       "assetStatus": "background reference crop"
+    },
+    {
+      "id": "lead-duo-hero-a",
+      "familyId": "lead-duo-hero",
+      "version": "A",
+      "versionLabel": "レトロ反逆者",
+      "name": "主人公",
+      "role": "主人公",
+      "design": "青緑の短い作業着、黒いワイドパンツ、白スニーカー。",
+      "portrait": "images/lead-duo-hero-a.webp",
+      "packageId": "lead-duo",
+      "status": "draft",
+      "medium": "2D animation design",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still"
+    },
+    {
+      "id": "lead-duo-heroine-a",
+      "familyId": "lead-duo-heroine",
+      "version": "A",
+      "versionLabel": "レトロ反逆者",
+      "name": "ヒロイン",
+      "role": "ヒロイン",
+      "design": "赤茶の三つ編み、紫のノースリーブ、クリーム色のワイドパンツ。",
+      "portrait": "images/lead-duo-heroine-a.webp",
+      "packageId": "lead-duo",
+      "status": "draft",
+      "medium": "2D animation design",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still"
+    },
+    {
+      "id": "lead-duo-hero-b",
+      "familyId": "lead-duo-hero",
+      "version": "B",
+      "versionLabel": "サブカル",
+      "name": "主人公",
+      "role": "主人公",
+      "design": "黒いヘッドホン、黒系ストリート服、バックパック。",
+      "portrait": "images/lead-duo-hero-b.webp",
+      "packageId": "lead-duo",
+      "status": "draft",
+      "medium": "2D animation design",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still"
+    },
+    {
+      "id": "lead-duo-heroine-b",
+      "familyId": "lead-duo-heroine",
+      "version": "B",
+      "versionLabel": "サブカル",
+      "name": "ヒロイン",
+      "role": "ヒロイン",
+      "design": "淡い金髪ツインテール、丸眼鏡、クリーム色のニット、チェック柄スカート。",
+      "portrait": "images/lead-duo-heroine-b.webp",
+      "packageId": "lead-duo",
+      "status": "draft",
+      "medium": "2D animation design",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still"
+    },
+    {
+      "id": "lead-duo-hero-c",
+      "familyId": "lead-duo-hero",
+      "version": "C",
+      "versionLabel": "電脳・深夜アニメ",
+      "name": "主人公",
+      "role": "主人公",
+      "design": "ゴーグル、白衣、ノートPC、カーゴパンツ。",
+      "portrait": "images/lead-duo-hero-c.webp",
+      "packageId": "lead-duo",
+      "status": "draft",
+      "medium": "2D animation design",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still"
+    },
+    {
+      "id": "lead-duo-heroine-c",
+      "familyId": "lead-duo-heroine",
+      "version": "C",
+      "versionLabel": "電脳・深夜アニメ",
+      "name": "ヒロイン",
+      "role": "ヒロイン",
+      "design": "くすみピンクのツイン団子、セーラー風パーカー、うさぎ型バッグ。",
+      "portrait": "images/lead-duo-heroine-c.webp",
+      "packageId": "lead-duo",
+      "status": "draft",
+      "medium": "2D animation design",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still"
     }
   ],
   "packages": [
@@ -369,6 +465,11 @@
       "name": "MY WORLD キャスト",
       "description": "解説・コント・社会観察のための6人組。集合原画と表情参照を収録。",
       "sheet": "images/cast02-sheet.webp"
+    },
+    {
+      "id": "lead-duo",
+      "name": "主人公・ヒロイン",
+      "description": "同一世界観の主役コンビ、A〜Cの3案。"
     }
   ]
 }
