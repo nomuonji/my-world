@@ -76,7 +76,8 @@
       "assetStatus": "transparent still",
       "familyId": "oversized-bureaucrat",
       "version": "A",
-      "versionLabel": "灰色の背広と三角の髪型"
+      "versionLabel": "灰色の背広と三角の髪型",
+      "packageId": "daily-absurdity"
     },
     {
       "id": "red-track-bob",
@@ -91,7 +92,8 @@
       "assetStatus": "transparent still",
       "familyId": "red-track-bob",
       "version": "A",
-      "versionLabel": "丸いボブと細い目"
+      "versionLabel": "丸いボブと細い目",
+      "packageId": "daily-absurdity"
     },
     {
       "id": "grocery-philosopher",
@@ -106,7 +108,8 @@
       "assetStatus": "transparent still",
       "familyId": "grocery-philosopher",
       "version": "A",
-      "versionLabel": "黄土色の上着"
+      "versionLabel": "黄土色の上着",
+      "packageId": "daily-absurdity"
     },
     {
       "id": "stamp-clerk",
@@ -121,7 +124,8 @@
       "assetStatus": "transparent still",
       "familyId": "stamp-clerk",
       "version": "A",
-      "versionLabel": "黒い判子頭"
+      "versionLabel": "黒い判子頭",
+      "packageId": "daily-absurdity"
     },
     {
       "id": "striped-slacker",
@@ -136,7 +140,8 @@
       "assetStatus": "transparent still",
       "familyId": "striped-slacker",
       "version": "A",
-      "versionLabel": "眠そうな目"
+      "versionLabel": "眠そうな目",
+      "packageId": "daily-absurdity"
     },
     {
       "id": "red-coat-grandmother",
@@ -151,7 +156,8 @@
       "assetStatus": "transparent still",
       "familyId": "red-coat-grandmother",
       "version": "A",
-      "versionLabel": "赤いコート"
+      "versionLabel": "赤いコート",
+      "packageId": "daily-absurdity"
     },
     {
       "id": "oversized-bureaucrat-b",
@@ -166,7 +172,8 @@
       "assetStatus": "transparent still",
       "familyId": "oversized-bureaucrat",
       "version": "B",
-      "versionLabel": "黒い背広と横長の髪型"
+      "versionLabel": "黒い背広と横長の髪型",
+      "packageId": "daily-absurdity"
     },
     {
       "id": "red-track-bob-b",
@@ -181,7 +188,8 @@
       "assetStatus": "transparent still",
       "familyId": "red-track-bob",
       "version": "B",
-      "versionLabel": "丸いボブと横目"
+      "versionLabel": "丸いボブと横目",
+      "packageId": "daily-absurdity"
     },
     {
       "id": "grocery-philosopher-b",
@@ -196,7 +204,8 @@
       "assetStatus": "transparent still",
       "familyId": "grocery-philosopher",
       "version": "B",
-      "versionLabel": "黄色いパンツ"
+      "versionLabel": "黄色いパンツ",
+      "packageId": "daily-absurdity"
     },
     {
       "id": "stamp-clerk-b",
@@ -211,7 +220,8 @@
       "assetStatus": "transparent still",
       "familyId": "stamp-clerk",
       "version": "B",
-      "versionLabel": "朱肉色の判子頭"
+      "versionLabel": "朱肉色の判子頭",
+      "packageId": "daily-absurdity"
     },
     {
       "id": "striped-slacker-b",
@@ -226,7 +236,8 @@
       "assetStatus": "transparent still",
       "familyId": "striped-slacker",
       "version": "B",
-      "versionLabel": "丸い目と大きな笑顔"
+      "versionLabel": "丸い目と大きな笑顔",
+      "packageId": "daily-absurdity"
     },
     {
       "id": "red-coat-grandmother-b",
@@ -241,7 +252,111 @@
       "assetStatus": "transparent still",
       "familyId": "red-coat-grandmother",
       "version": "B",
-      "versionLabel": "黄色いコート"
+      "versionLabel": "黄色いコート",
+      "packageId": "daily-absurdity"
+    },
+    {
+      "id": "cast02-nom",
+      "name": "ノム",
+      "role": "主人公・語り手",
+      "story": "この世界の観測者。だるくて皮肉屋だが、ときどき本気で狂う。",
+      "design": "黒い寝癖、白いコート、黒い服、椅子に座って煙草を持つ。",
+      "portrait": "images/cast02-nom.webp",
+      "expressionSheet": "images/cast02-nom-expressions.webp",
+      "packageId": "cast-02",
+      "status": "draft",
+      "medium": "2D design reference",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "background reference crop"
+    },
+    {
+      "id": "cast02-haru",
+      "name": "ハル",
+      "role": "ハッカー・技術担当",
+      "story": "情報とツールで世界をいじる。無口だが、キレると早い（そして有能）。",
+      "design": "白いボブ、十字のヘッドホン、黒いパーカー、ウサギのバッグ。",
+      "portrait": "images/cast02-haru.webp",
+      "expressionSheet": "images/cast02-haru-expressions.webp",
+      "packageId": "cast-02",
+      "status": "draft",
+      "medium": "2D design reference",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "background reference crop"
+    },
+    {
+      "id": "cast02-clown",
+      "name": "クラウン",
+      "role": "道化・攪乱担当",
+      "story": "常識をひっくり返す道化。バカに見えて、だいたい正しい。",
+      "design": "金髪、赤黒の道化帽とコート、ひし形柄のパンツ。",
+      "portrait": "images/cast02-clown.webp",
+      "expressionSheet": "images/cast02-clown-expressions.webp",
+      "packageId": "cast-02",
+      "status": "draft",
+      "medium": "2D design reference",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "background reference crop"
+    },
+    {
+      "id": "cast02-kanae",
+      "name": "カナエ",
+      "role": "法律・制度ウォッチャー",
+      "story": "制度とルールのプロ。冷徹に現実を突きつける、縁の下の暴力装置。",
+      "design": "黒髪のまとめ髪、眼鏡、ベージュのコート、法律書。",
+      "portrait": "images/cast02-kanae.webp",
+      "expressionSheet": "images/cast02-kanae-expressions.webp",
+      "packageId": "cast-02",
+      "status": "draft",
+      "medium": "2D design reference",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "background reference crop"
+    },
+    {
+      "id": "cast02-oyaji",
+      "name": "オヤジ",
+      "role": "現場・修理担当",
+      "story": "なんでも直す職人肌。口は悪いが面倒見がいい。世界のガタを黙って直している。",
+      "design": "白い鉢巻、作業用エプロン、工具、腕組み。",
+      "portrait": "images/cast02-oyaji.webp",
+      "expressionSheet": "images/cast02-oyaji-expressions.webp",
+      "packageId": "cast-02",
+      "status": "draft",
+      "medium": "2D design reference",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "background reference crop"
+    },
+    {
+      "id": "cast02-miu",
+      "name": "ミウ",
+      "role": "SNS・トレンド担当",
+      "story": "流行と欲望の翻訳者。承認欲求をバズに変える（たまに心が折れる）。",
+      "design": "ピンクのツイン団子、スマートフォン、黒い厚底ブーツ。",
+      "portrait": "images/cast02-miu.webp",
+      "expressionSheet": "images/cast02-miu-expressions.webp",
+      "packageId": "cast-02",
+      "status": "draft",
+      "medium": "2D design reference",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "background reference crop"
+    }
+  ],
+  "packages": [
+    {
+      "id": "daily-absurdity",
+      "name": "日常の異形",
+      "description": "日常風刺・コント向けの6人組。キャラクターごとにA・Bのデザインを収録。"
+    },
+    {
+      "id": "cast-02",
+      "name": "MY WORLD キャスト",
+      "description": "解説・コント・社会観察のための6人組。集合原画と表情参照を収録。",
+      "sheet": "images/cast02-sheet.webp"
     }
   ]
 }

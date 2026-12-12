@@ -1,4 +1,4 @@
-import test from "node:test";import assert from "node:assert/strict";import fs from "node:fs";import {combine,filter,readLocal,saveLocal,currentStatus,statuses,groupVariants} from "./model.mjs";
+import test from "node:test";import assert from "node:assert/strict";import fs from "node:fs";import {combine,filter,readLocal,saveLocal,currentStatus,statuses,groupVariants,groupPackages} from "./model.mjs";
 const catalog=JSON.parse(fs.readFileSync(new URL("./catalog.json",import.meta.url)));const scenes=JSON.parse(fs.readFileSync(new URL("../photo/scenes.json",import.meta.url)));const items=combine(catalog,scenes);
 test("unique IDs, actual image bytes, resident sources and valid categories",()=>{assert.equal(new Set(items.map(c=>c.id)).size,items.length);assert.ok(items.some(c=>c.id==="brow-lift"));assert.ok(items.some(c=>c.id==="red-carpet"));for(const c of items){assert.ok(Object.hasOwn(statuses,c.status));assert.ok(["resident","animation"].includes(c.kind));const bytes=fs.readFileSync(new URL(c.portrait,import.meta.url));assert.equal(bytes.toString("ascii",0,4),"RIFF");assert.equal(bytes.toString("ascii",8,12),"WEBP");if(c.scene)assert.ok(scenes.scenes.some(s=>s.id===c.scene))}for(const s of scenes.scenes.filter(s=>s.resident))assert.ok(items.some(c=>c.id===s.id));});
 test("category, query, local status and empty result are independent",()=>{assert.deepEqual(filter(items,{}, {kind:"animation",query:"眉"}).map(c=>c.id),["brow-lift"]);const local={"brow-lift":{status:"accepted"}};assert.deepEqual(filter(items,local,{kind:"animation",status:"accepted"}).map(c=>c.id),["brow-lift"]);assert.equal(currentStatus(items.find(c=>c.id==="brow-lift"),{}),"draft");assert.equal(filter(items,{}, {query:"nonexistent-xyz"}).length,0)});
@@ -18,4 +18,21 @@ const local={[id]:{status:"accepted",note:"A only"}};assert.equal(currentStatus(
 }assert.equal(digests.size,12);
 assert.equal(groupVariants(filter(items,{}, {query:"黄色いコート"}))[0].variants[0].id,"red-coat-grandmother-b");
 assert.equal(groups.find(x=>x.id==="brow-lift").variants.length,1);
+});
+
+test("packages retain independent characters, six two-version families and six new design references",()=>{
+const sections=groupPackages(items,catalog.packages);
+assert.deepEqual(sections.map(p=>p.id),["daily-absurdity","cast-02","ungrouped"]);
+const [old,fresh,ungrouped]=sections;
+assert.equal(old.groups.length,6);assert.equal(old.groups.reduce((n,g)=>n+g.variants.length,0),12);
+assert.equal(fresh.groups.length,6);assert.equal(fresh.groups.reduce((n,g)=>n+g.variants.length,0),6);
+assert.ok(ungrouped.groups.some(g=>g.id==="brow-lift"));assert.ok(ungrouped.groups.some(g=>g.id==="line-beast"));
+assert.equal(groupVariants(filter(items,{}, {packageId:"cast-02"})).length,6);
+assert.equal(groupVariants(filter(items,{}, {query:"MY WORLD キャスト"})).length,6);
+assert.equal(groupPackages(filter(items,{}, {query:"nonexistent"}),catalog.packages).length,0);
+const catalogIds=new Set(catalog.packages.map(p=>p.id));
+for(const c of catalog.characters)if(c.packageId)assert.ok(catalogIds.has(c.packageId));
+const images=new Set();
+for(const g of fresh.groups){const c=g.variants[0];assert.equal(c.assetStatus,"background reference crop");assert.ok(c.role&&c.expressionSheet);for(const path of [c.portrait,c.expressionSheet]){const b=fs.readFileSync(new URL(path,import.meta.url));assert.equal(b.toString("ascii",8,12),"WEBP");images.add(b.toString("base64"))}}
+assert.equal(images.size,12);const sheet=fs.readFileSync(new URL(fresh.sheet,import.meta.url));assert.equal(sheet.toString("ascii",8,12),"WEBP");assert.ok(!images.has(sheet.toString("base64")));
 });
