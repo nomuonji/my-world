@@ -50,6 +50,18 @@
       "medium": "illustration",
       "appearanceStatus": "associated-location; not embedded in existing photo",
       "kind": "resident"
+    },
+    {
+      "id": "line-beast",
+      "name": "線の獣",
+      "story": "進む方向にだけ地面を描き足す、一筆描きの生き物。",
+      "design": "古びた紙に粗い鉛筆線で描かれた四足の身体。身体の線が足元の地面へ続く。",
+      "place": "西低地・農道の途切れる先（仮設定）",
+      "portrait": "images/line-beast.webp",
+      "status": "accepted",
+      "medium": "pencil illustration",
+      "kind": "resident",
+      "appearanceStatus": "provisional location; not embedded in existing photo"
     }
   ]
 }
