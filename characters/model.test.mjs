@@ -1,4 +1,4 @@
-import test from "node:test";import assert from "node:assert/strict";import fs from "node:fs";import {combine,filter,readLocal,saveLocal,currentStatus,statuses} from "./model.mjs";
+import test from "node:test";import assert from "node:assert/strict";import fs from "node:fs";import {combine,filter,readLocal,saveLocal,currentStatus,statuses,groupVariants} from "./model.mjs";
 const catalog=JSON.parse(fs.readFileSync(new URL("./catalog.json",import.meta.url)));const scenes=JSON.parse(fs.readFileSync(new URL("../photo/scenes.json",import.meta.url)));const items=combine(catalog,scenes);
 test("unique IDs, actual image bytes, resident sources and valid categories",()=>{assert.equal(new Set(items.map(c=>c.id)).size,items.length);assert.ok(items.some(c=>c.id==="brow-lift"));assert.ok(items.some(c=>c.id==="red-carpet"));for(const c of items){assert.ok(Object.hasOwn(statuses,c.status));assert.ok(["resident","animation"].includes(c.kind));const bytes=fs.readFileSync(new URL(c.portrait,import.meta.url));assert.equal(bytes.toString("ascii",0,4),"RIFF");assert.equal(bytes.toString("ascii",8,12),"WEBP");if(c.scene)assert.ok(scenes.scenes.some(s=>s.id===c.scene))}for(const s of scenes.scenes.filter(s=>s.resident))assert.ok(items.some(c=>c.id===s.id));});
 test("category, query, local status and empty result are independent",()=>{assert.deepEqual(filter(items,{}, {kind:"animation",query:"眉"}).map(c=>c.id),["brow-lift"]);const local={"brow-lift":{status:"accepted"}};assert.deepEqual(filter(items,local,{kind:"animation",status:"accepted"}).map(c=>c.id),["brow-lift"]);assert.equal(currentStatus(items.find(c=>c.id==="brow-lift"),{}),"draft");assert.equal(filter(items,{}, {query:"nonexistent-xyz"}).length,0)});
@@ -8,3 +8,14 @@ test("line beast is retained as an accepted searchable resident with its origina
 
 
 test("six human animation portraits are independently selectable and have distinct alpha-enabled lossless WebP assets",()=>{const ids=["oversized-bureaucrat","red-track-bob","grocery-philosopher","stamp-clerk","striped-slacker","red-coat-grandmother"];const found=filter(items,{}, {kind:"animation",status:"draft"});const digests=new Set();for(const id of ids){const c=found.find(x=>x.id===id);assert.ok(c,id);assert.equal(c.portrait,`images/${id}.webp`);assert.equal(c.assetStatus,"transparent still");const bytes=fs.readFileSync(new URL(c.portrait,import.meta.url));assert.equal(bytes.toString("ascii",12,16),"VP8L");assert.equal(bytes[20],0x2f);assert.ok(bytes.readUInt32LE(21)&0x10000000,"alpha bit missing");digests.add(bytes.toString("base64"));}assert.equal(digests.size,ids.length);});
+
+test("human families group 12 distinct versions, retaining existing IDs and independent local evaluation",()=>{
+const ids=["oversized-bureaucrat","red-track-bob","grocery-philosopher","stamp-clerk","striped-slacker","red-coat-grandmother"];
+const groups=groupVariants(items);const digests=new Set();
+for(const id of ids){const g=groups.find(x=>x.id===id);assert.ok(g,id);assert.deepEqual(g.variants.map(v=>v.version),["A","B"]);assert.deepEqual(g.variants.map(v=>v.id),[id,id+"-b"]);
+for(const v of g.variants){assert.ok(v.versionLabel);assert.equal(v.familyId,id);const bytes=fs.readFileSync(new URL(v.portrait,import.meta.url));assert.equal(bytes.toString("ascii",12,16),"VP8L");assert.ok(bytes.readUInt32LE(21)&0x10000000);digests.add(bytes.toString("base64"))}
+const local={[id]:{status:"accepted",note:"A only"}};assert.equal(currentStatus(g.variants[0],local),"accepted");assert.equal(currentStatus(g.variants[1],local),"draft");assert.equal(local[id+"-b"],undefined);assert.deepEqual(groupVariants(filter(g.variants,local,{status:"accepted"}))[0].variants.map(v=>v.id),[id]);
+}assert.equal(digests.size,12);
+assert.equal(groupVariants(filter(items,{}, {query:"黄色いコート"}))[0].variants[0].id,"red-coat-grandmother-b");
+assert.equal(groups.find(x=>x.id==="brow-lift").variants.length,1);
+});
