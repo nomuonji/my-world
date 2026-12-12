@@ -62,6 +62,78 @@
       "medium": "pencil illustration",
       "kind": "resident",
       "appearanceStatus": "provisional location; not embedded in existing photo"
+    },
+    {
+      "id": "oversized-bureaucrat",
+      "name": "背広の抜け殻",
+      "story": "身体より大きな背広を着た、疲れ切った会社員。",
+      "design": "角張った髪、幅広の灰色スーツ、朱色のネクタイ。",
+      "portrait": "images/oversized-bureaucrat.webp",
+      "status": "draft",
+      "medium": "2D sprite",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still"
+    },
+    {
+      "id": "red-track-bob",
+      "name": "赤ジャージの無表情",
+      "story": "いつも無表情で、周囲の騒動を冷静に眺める。",
+      "design": "大きな黒いボブ、赤いジャージ、細い目。",
+      "portrait": "images/red-track-bob.webp",
+      "status": "draft",
+      "medium": "2D sprite",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still"
+    },
+    {
+      "id": "grocery-philosopher",
+      "name": "買い物帰りの哲学者",
+      "story": "買い物袋を提げたまま、日常のことを妙に深く考える。",
+      "design": "長い鼻、ニット帽、黄土色の上着、買い物袋。",
+      "portrait": "images/grocery-philosopher.webp",
+      "status": "draft",
+      "medium": "2D sprite",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still"
+    },
+    {
+      "id": "stamp-clerk",
+      "name": "判子頭の事務員",
+      "story": "あらゆる出来事を事務手続きとして処理しようとする。",
+      "design": "判子形の黒髪、四角眼鏡、半袖シャツとネクタイ。",
+      "portrait": "images/stamp-clerk.webp",
+      "status": "draft",
+      "medium": "2D sprite",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still"
+    },
+    {
+      "id": "striped-slacker",
+      "name": "しましまの居候",
+      "story": "何も急がず、なぜか毎回騒動の中心にいる。",
+      "design": "寝癖、出っ歯、黄土色と灰色の縞セーター。",
+      "portrait": "images/striped-slacker.webp",
+      "status": "draft",
+      "medium": "2D sprite",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still"
+    },
+    {
+      "id": "red-coat-grandmother",
+      "name": "赤コートの老婦人",
+      "story": "上品な振る舞いのまま、誰よりも容赦のない一言を放つ。",
+      "design": "三角形の朱色コート、巻いた白髪、黒いハンドバッグ。",
+      "portrait": "images/red-coat-grandmother.webp",
+      "status": "draft",
+      "medium": "2D sprite",
+      "kind": "animation",
+      "conceptStatus": "provisional",
+      "assetStatus": "transparent still"
     }
   ]
 }
